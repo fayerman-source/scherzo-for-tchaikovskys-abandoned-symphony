@@ -1,0 +1,217 @@
+PIECE section3/N3.py: 'Scherzo: bars 1 to 170 (first section, middle, return, the trap held, the trio)', 170 bars 6/8, 26 lines, 3190 line notes
+
+================ REFERENCE theme_pizz: MIDI, 3 tracks, 42 notes, 6 s; 2 lines, 42 line notes
+
+### theme_pizz: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### theme_pizz: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE theme_arco: MIDI, 2 tracks, 14 notes, 6 s; 1 lines, 14 line notes
+
+### theme_arco: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### theme_arco: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE second: MIDI, 3 tracks, 12 notes, 2 s; 2 lines, 12 line notes
+
+### second: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### second: shared runs of >= 7 intervals, rhythm ignored
+groups by class: repeated notes: 1 (longest 7)
+
+-- repeated notes: 1 distinct runs, longest 3 shown
+  * 7 intervals / 8 notes: +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 155 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 3 -> bar 156 8th 2 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 5 -> bar 156 8th 3 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 6 -> bar 156 8th 5 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 155 8th 2 -> bar 156 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 155 8th 3 -> bar 157 8th 2 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      ... and 34 more places in the piece
+      ref   track 1 'cl1' [top] file bar 1 (0:00.0) -> file bar 4 (0:01.9): G4 G4 G4 G4 G4 G4 G4 G4
+
+================ REFERENCE held: MIDI, 4 tracks, 117 notes, 31 s; 3 lines, 117 line notes
+
+### held: shared runs of >= 5 intervals WITH matching length ratios
+groups by class: repeated notes: 18 (longest 19)
+
+-- repeated notes: 18 distinct runs, longest 3 shown
+  * 19 intervals / 20 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0   ratios 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+      piece cl1 bar 154 8th 2 -> bar 158 8th 6 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 6 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 3 'vc' [top] file bar 27 (0:16.5) -> file bar 33 (0:20.4): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 27 (0:16.7) -> file bar 34 (0:20.6): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 28 (0:16.9) -> file bar 34 (0:20.8): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 28 (0:17.1) -> file bar 34 (0:21.0): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ... and 36+ more places in the reference
+  * 18 intervals / 19 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0   ratios 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+      piece cl1 bar 154 8th 2 -> bar 158 8th 5 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 3 -> bar 158 8th 6 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 5 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 3 -> bar 158 8th 6 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 3 'vc' [top] file bar 36 (0:22.3) -> file bar 42 (0:26.0): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 47 (0:29.3) -> file bar 50 (0:31.1): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 27 (0:16.5) -> file bar 33 (0:20.2): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 43 (0:26.2) -> file bar 46 (0:28.1): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+  * 17 intervals / 18 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0   ratios 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+      piece cl1 bar 154 8th 2 -> bar 158 8th 3 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 5 -> bar 158 8th 6 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 3 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 5 -> bar 158 8th 6 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 3 'vc' [top] file bar 37 (0:22.5) -> file bar 42 (0:26.0): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 48 (0:29.4) -> file bar 50 (0:31.1): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 27 (0:16.5) -> file bar 33 (0:20.0): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 43 (0:26.2) -> file bar 45 (0:28.0): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+
+### held: shared runs of >= 7 intervals, rhythm ignored
+groups by class: oscillation: 1 (longest 8), repeated notes: 13 (longest 19)
+
+-- oscillation: 1 distinct runs, longest 3 shown
+  * 8 intervals / 9 notes: +0 +0 -1 +0 +0 +1 +0 +0
+      piece va bar 17 8th 1 -> bar 18 8th 3 [ioi]: G4 G4 G4 F#4 F#4 F#4 G4 G4 G4
+      ref   track 3 'vc' [top] file bar 19 (0:11.5) -> file bar 24 (0:14.4): G2 G2 G2 F#2 F#2 F#2 G2 G2 G2
+
+-- repeated notes: 13 distinct runs, longest 3 shown
+  * 19 intervals / 20 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 158 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 6 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 3 'vc' [top] file bar 27 (0:16.5) -> file bar 33 (0:20.4): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 27 (0:16.7) -> file bar 34 (0:20.6): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 28 (0:16.9) -> file bar 34 (0:20.8): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 28 (0:17.1) -> file bar 34 (0:21.0): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ... and 36+ more places in the reference
+  * 18 intervals / 19 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 158 8th 5 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 3 -> bar 158 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 5 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 3 -> bar 158 8th 6 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 3 'vc' [top] file bar 47 (0:29.3) -> file bar 50 (0:31.1): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 27 (0:16.5) -> file bar 33 (0:20.2): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+  * 17 intervals / 18 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 158 8th 3 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 5 -> bar 158 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 3 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 5 -> bar 158 8th 6 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 3 'vc' [top] file bar 48 (0:29.4) -> file bar 50 (0:31.1): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 27 (0:16.5) -> file bar 33 (0:20.0): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+
+================ REFERENCE timp: MIDI, 2 tracks, 158 notes, 31 s; 1 lines, 158 line notes
+
+### timp: shared runs of >= 5 intervals WITH matching length ratios
+groups by class: repeated notes: 22 (longest 19)
+
+-- repeated notes: 22 distinct runs, longest 3 shown
+  * 19 intervals / 20 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0   ratios 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+      piece cl1 bar 154 8th 2 -> bar 158 8th 6 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 6 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'timp' [top] file bar 12 (0:07.3) -> file bar 19 (0:11.2): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 13 (0:07.5) -> file bar 19 (0:11.5): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 13 (0:07.7) -> file bar 19 (0:11.7): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 13 (0:07.9) -> file bar 20 (0:11.9): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ... and 36+ more places in the reference
+  * 18 intervals / 19 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0   ratios 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+      piece cl1 bar 154 8th 2 -> bar 158 8th 5 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 3 -> bar 158 8th 6 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 5 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 3 -> bar 158 8th 6 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'timp' [top] file bar 36 (0:22.3) -> file bar 42 (0:26.0): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 47 (0:29.3) -> file bar 50 (0:31.1): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 12 (0:07.3) -> file bar 18 (0:11.0): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 43 (0:26.2) -> file bar 46 (0:28.1): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+  * 17 intervals / 18 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0   ratios 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+      piece cl1 bar 154 8th 2 -> bar 158 8th 3 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 5 -> bar 158 8th 6 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 3 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 5 -> bar 158 8th 6 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'timp' [top] file bar 37 (0:22.5) -> file bar 42 (0:26.0): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 48 (0:29.4) -> file bar 50 (0:31.1): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 12 (0:07.3) -> file bar 18 (0:10.8): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 43 (0:26.2) -> file bar 45 (0:28.0): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+
+### timp: shared runs of >= 7 intervals, rhythm ignored
+groups by class: repeated notes: 13 (longest 19)
+
+-- repeated notes: 13 distinct runs, longest 3 shown
+  * 19 intervals / 20 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 158 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 6 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'timp' [top] file bar 1 (0:00.0) -> file bar 12 (0:07.3): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 2 (0:00.6) -> file bar 13 (0:07.5): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 2 (0:00.8) -> file bar 13 (0:07.7): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 2 (0:01.0) -> file bar 13 (0:07.9): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ... and 36+ more places in the reference
+  * 18 intervals / 19 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 158 8th 5 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 3 -> bar 158 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 5 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 3 -> bar 158 8th 6 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'timp' [top] file bar 47 (0:29.3) -> file bar 50 (0:31.1): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 1 (0:00.0) -> file bar 12 (0:06.9): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+  * 17 intervals / 18 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 158 8th 3 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 5 -> bar 158 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 3 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 5 -> bar 158 8th 6 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'timp' [top] file bar 48 (0:29.4) -> file bar 50 (0:31.1): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+      ref   track 1 'timp' [top] file bar 1 (0:00.0) -> file bar 11 (0:06.7): C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3 C3
+
+================ REFERENCE trvn1: MIDI, 2 tracks, 95 notes, 31 s; 1 lines, 95 line notes
+
+### trvn1: shared runs of >= 5 intervals WITH matching length ratios
+groups by class: repeated notes: 15 (longest 19)
+
+-- repeated notes: 15 distinct runs, longest 3 shown
+  * 19 intervals / 20 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0   ratios 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+      piece cl1 bar 154 8th 2 -> bar 158 8th 6 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 6 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'vn1' [top] file bar 44 (0:26.9) -> file bar 47 (0:28.9): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:27.0) -> file bar 47 (0:29.0): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:27.1) -> file bar 47 (0:29.1): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:27.2) -> file bar 47 (0:29.2): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ... and 19 more places in the reference
+  * 18 intervals / 19 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0   ratios 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+      piece cl1 bar 154 8th 2 -> bar 158 8th 5 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 3 -> bar 158 8th 6 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 5 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 3 -> bar 158 8th 6 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'vn1' [top] file bar 47 (0:29.3) -> file bar 50 (0:31.1): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:26.9) -> file bar 47 (0:28.7): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+  * 17 intervals / 18 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0   ratios 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+      piece cl1 bar 154 8th 2 -> bar 158 8th 3 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 5 -> bar 158 8th 6 [len]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 3 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 5 -> bar 158 8th 6 [len]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'vn1' [top] file bar 48 (0:29.4) -> file bar 50 (0:31.1): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:26.9) -> file bar 46 (0:28.6): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+
+### trvn1: shared runs of >= 7 intervals, rhythm ignored
+groups by class: repeated notes: 13 (longest 19)
+
+-- repeated notes: 13 distinct runs, longest 3 shown
+  * 19 intervals / 20 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 158 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 6 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'vn1' [top] file bar 44 (0:26.9) -> file bar 47 (0:28.9): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:27.0) -> file bar 47 (0:29.0): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:27.1) -> file bar 47 (0:29.1): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:27.2) -> file bar 47 (0:29.2): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ... and 19 more places in the reference
+  * 18 intervals / 19 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 158 8th 5 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 3 -> bar 158 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 5 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 3 -> bar 158 8th 6 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'vn1' [top] file bar 47 (0:29.3) -> file bar 50 (0:31.1): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:26.9) -> file bar 47 (0:28.7): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+  * 17 intervals / 18 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece cl1 bar 154 8th 2 -> bar 158 8th 3 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl1 bar 154 8th 5 -> bar 158 8th 6 [ioi]: Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4 Ab4
+      piece cl2 bar 154 8th 2 -> bar 158 8th 3 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      piece cl2 bar 154 8th 5 -> bar 158 8th 6 [ioi]: Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3 Ab3
+      ref   track 1 'vn1' [top] file bar 48 (0:29.4) -> file bar 50 (0:31.1): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6
+      ref   track 1 'vn1' [top] file bar 44 (0:26.9) -> file bar 46 (0:28.6): F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6 F6

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#0f6288">
+<title>A new scherzo, argued bar by bar</title>
+<style>/*FONTS*/
+:root{color-scheme:light;--ink:#06293c;--blue:#0f6288;--deep:#0b4c6e;--gold:#ffd25a;--c1:#ff9838;--c2:#a6dcf7;--c3:#d6c8ff;--g:16px}
+body{--sbg:#0f6288;--sfg:#fff;--S:#fff;--W:#ffd25a;--B:#ffb3c3;--P:#d6c8ff;--idle:#8fc3d9;--hole:#0b4c6e}
+body[data-view=listen]{--sbg:#f6b4c1;--sfg:#38081c;--S:#1b36b4;--W:#0b6b4f;--B:#d0170f;--P:#38081c}
+body[data-view=read]{--sbg:#fff;--sfg:#06293c}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.45 Sofia,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p,figure,ul,ol,blockquote,table{margin:0;padding:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--c1);outline-offset:2px}[hidden]{display:none!important}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--g)}
+header{background:var(--blue);color:#fff;padding:18px 0 14px}
+h1{font:800 clamp(34px,6vw,58px)/.95 'Sofia Condensed',Impact,sans-serif;letter-spacing:.005em}
+header p{font-size:18px;line-height:1.3;margin-top:8px;max-width:46em}header p b{color:var(--gold);font-weight:700}
+#bar{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+#bar .wrap{display:flex;align-items:center;gap:14px;min-height:64px}
+#play{flex:none;width:52px;height:52px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center}
+#play svg{width:22px;height:22px;fill:currentColor}#play .pa{display:none}body.playing #play .pl{display:none}body.playing #play .pa{display:block}
+#now{flex:1;line-height:1.15}#now b{display:block;font:800 26px/1 'Sofia Condensed',sans-serif}#now span{font-size:14px;opacity:.9}
+#clock{font:700 22px/1 'Sofia Condensed',sans-serif;font-variant-numeric:tabular-nums}
+#sc{overflow-x:auto;overflow-y:hidden;background:#fff;border-bottom:2px solid var(--ink);cursor:pointer;overscroll-behavior-x:contain}
+#roll{position:relative;height:var(--h,max(480px,calc(100vh - 330px)));aspect-ratio:SCORE_RATIO}
+#roll{display:grid}#roll img{display:block;height:100%;user-select:none;-webkit-user-drag:none}#tiles{grid-area:1/1;position:relative;overflow:hidden}.tile{position:absolute;top:0}#names{grid-area:1/1;position:sticky;left:0;width:NAMES_W;z-index:1;background:#fff;box-shadow:2px 0 0 #06293c26}
+#cur{position:absolute;top:0;bottom:0;left:0;width:3px;background:#d0170f;margin-left:-1px;pointer-events:none;box-shadow:0 0 0 9px #d0170f1f}
+.tint{position:absolute;top:0;bottom:0;background:#ff983826;pointer-events:none;border-inline:2px solid var(--c1)}
+.flag{position:absolute;top:0;height:34px;display:block;text-align:left;z-index:2;min-width:44px}
+.flag span{display:inline-grid;place-items:center;width:34px;height:34px;background:var(--c1);color:var(--ink);font:800 20px/1 'Sofia Condensed',sans-serif;border-radius:0 0 8px 0}
+#map{position:relative;height:22px;margin-top:10px;background:var(--c2);cursor:pointer;border:2px solid var(--ink)}
+#map i{position:absolute;top:0;bottom:0;border-left:2px solid var(--ink)}#map i:first-child{border-left:0}#map i.on{background:var(--ink)}
+#map b{position:absolute;top:0;height:6px;min-width:4px;background:var(--c1);pointer-events:none}
+#mk{position:absolute;top:-4px;bottom:-4px;left:0;width:3px;margin-left:-1px;background:#d0170f;pointer-events:none}
+#line{display:flex;flex-wrap:wrap;gap:6px;padding-top:8px}
+#line button{text-align:left;font:700 15px/1.05 'Sofia Condensed',sans-serif;padding:5px 8px;border:2px solid var(--ink);min-height:40px;white-space:nowrap}
+#line small{display:block;font:400 12px/1.2 Sofia,sans-serif;opacity:.75}
+#line button.on{background:var(--ink);color:#fff}
+q{quotes:'"' '"'}
+#size{display:flex;gap:14px;justify-content:flex-end;font-size:14px;padding:6px 0 0}#size button{text-decoration:underline;text-underline-offset:3px;min-height:36px}
+section{padding:34px 0 6px}
+h2{font:800 34px/1 'Sofia Condensed',Impact,sans-serif;margin-bottom:6px}
+.sub{max-width:44em;margin-bottom:16px}
+#tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:2px solid var(--ink)}
+#tabs button{text-align:left;padding:10px 12px;display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:start;min-height:70px}
+#tabs button+button{border-left:2px solid var(--ink)}
+#tabs b{grid-row:span 2;display:grid;place-items:center;width:34px;height:34px;background:var(--c1);font:800 20px/1 'Sofia Condensed',sans-serif}
+#tabs span{font:800 19px/1.1 'Sofia Condensed',sans-serif}#tabs small{font-size:13.5px;line-height:1.2}
+#tabs [aria-selected=true]{background:var(--ink);color:#fff}#tabs [aria-selected=true] b{color:var(--ink)}
+.case{border:2px solid var(--ink);border-top:0;padding:18px var(--g) 8px}
+.case h3{font:800 28px/1.05 'Sofia Condensed',sans-serif}.lead{font-size:18px;max-width:44em;margin-top:6px}
+.act{margin:12px 0 4px}.pb{background:var(--ink);color:#fff;font-weight:700;padding:10px 16px;min-height:44px;border-radius:999px}
+.steps{list-style:none;counter-reset:s;margin-top:10px}
+.st{display:grid;grid-template-columns:104px 1fr;gap:0 14px;padding:14px 0;border-top:1px solid #06293c40}
+.k{font:800 17px/1.1 'Sofia Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;padding-top:3px}
+.k::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;margin-right:7px;font-size:15px}
+.b h4{font:700 17px/1.25 Sofia,sans-serif}
+blockquote{margin:6px 0 2px;padding:8px 12px;background:#eef7fc;border-left:5px solid var(--blue);font-size:17px;line-height:1.4}
+blockquote[lang=ru]{font:italic 400 21px/1.3 Display,Georgia,serif;background:#fff6e0;border-color:var(--gold)}
+.src{display:block;text-align:left;font:400 12.5px/1.3 ui-monospace,Menlo,Consolas,monospace;color:#0f6288;margin:2px 0 6px;padding:4px 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
+#rec{border:2px solid var(--ink);padding:0;width:min(900px,94vw);max-height:88vh;color:var(--ink)}#rec::backdrop{background:#06293c99}#rec header{position:sticky;top:0;background:var(--ink);color:#fff;padding:10px 14px;display:flex;gap:12px;align-items:center;justify-content:space-between}#rec header b{font:400 13px/1.3 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}#rx{background:#fff;color:var(--ink);font-weight:700;padding:8px 14px;border-radius:999px;min-height:40px;flex:none}
+#rt{margin:0;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:400 14px/1.5 ui-monospace,Menlo,Consolas,monospace}#rt mark{background:var(--gold);color:var(--ink);padding:2px 0}#rn{padding:8px 14px 0;font-size:14px}
+.b>p{max-width:46em;margin-top:4px}
+.nt{border-collapse:collapse;margin:6px 0;font-size:15px;width:100%;max-width:820px}.nt th{text-align:left;font-weight:700;padding:5px 10px 5px 0;vertical-align:top;white-space:nowrap}
+.nt td{padding:5px 10px 5px 0;vertical-align:top}.nt code{font:400 14.5px/1.3 ui-monospace,Menlo,Consolas,monospace;background:#f1f1f1;padding:2px 5px;overflow-wrap:anywhere}
+.nt tr+tr{border-top:1px solid #06293c26}
+.nt img.eng{display:block;margin:0 0 5px;max-width:100%;height:auto}
+figure{margin-top:10px}figure img{max-width:100%;border:1px solid #06293c40;display:block}figcaption{font-size:13.5px;margin-top:3px}
+table.v{border-collapse:collapse;width:100%;font-size:16px}table.v th,table.v td{text-align:left;padding:9px 12px 9px 0;vertical-align:top;border-top:1px solid #06293c40}
+table.v thead th{border-top:0;font:800 15px/1 'Sofia Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em}table.v tbody th{font:800 22px/1 'Sofia Condensed',sans-serif;white-space:nowrap}
+table.v b{font-weight:800;white-space:nowrap}
+ul.plain{list-style:none}ul.plain li{padding:10px 0 8px 22px;border-top:1px solid #06293c40;position:relative;max-width:50em}ul.plain li::before{content:"";position:absolute;left:0;top:18px;width:10px;height:10px;background:var(--c1)}
+#howto{margin:0 0 18px;border-bottom:1px solid #06293c40}#howto li{max-width:none}#howto b{font:800 19px/1.1 'Sofia Condensed',sans-serif}#tabs button{align-content:start}#tabs i{grid-column:2;font:400 13.5px/1.25 Sofia,Arial,sans-serif;margin-top:6px;opacity:.92}#who{margin:0 0 16px;max-width:50em}#who dl{margin-top:8px}#who dt{font-weight:800;margin-top:9px}#who dd{margin:1px 0 0}
+#log{margin-top:16px}#about{margin:6px 0 4px}#about[open] summary{margin-bottom:10px}
+#log summary,#who summary,#about summary{cursor:pointer;display:inline-block;min-height:36px;padding:8px 12px;border:2px solid currentColor;font:800 18px/1.1 'Sofia Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;list-style:none}#log summary::-webkit-details-marker,#who summary::-webkit-details-marker,#about summary::-webkit-details-marker{display:none}#log summary::before,#who summary::before,#about summary::before{content:"+ "}#log[open] summary::before,#who[open] summary::before,#about[open] summary::before{content:"\2212  "}#log h3{margin:22px 0 6px}
+#goal blockquote{font-size:18px;background:var(--blue);color:#fff;border:0;padding:16px 18px;max-width:50em}
+footer{margin-top:34px;background:var(--ink);color:#fff;padding:18px 0 26px;font-size:14.5px}footer p{max-width:50em;margin-top:6px}
+/* ---------- the three views ---------- */
+#stage{background:var(--sbg);color:var(--sfg);padding-top:12px}
+#snd{margin-top:8px;color:var(--sfg);font-size:13px}#snd>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px}#snd span{min-width:64px;font:800 15px/1 'Sofia Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em}#snd button{min-height:36px;padding:4px 10px;border:2px solid var(--sfg);color:var(--sfg);font-size:13px}#snd button b{font:800 18px/1 'Sofia Condensed',sans-serif;margin-right:4px}#snd button:disabled{opacity:.4;cursor:default}#snd small{font-size:12px}#snd [aria-pressed=true]{background:var(--sfg);color:var(--sbg)}#snd :focus-visible{outline-offset:-5px;outline-color:currentColor}
+#views{display:grid;grid-template-columns:1fr 1.25fr 1fr;border:2px solid var(--sfg)}
+#views button{min-height:52px;padding:6px 4px 6px 9px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;line-height:1.15;font-size:13px;color:var(--sfg)}
+#views button+button{border-left:2px solid var(--sfg)}#views b{display:block;font:800 22px/1 'Sofia Condensed',sans-serif}
+#views [aria-pressed=true]{background:var(--sfg);color:var(--sbg)}#views :focus-visible{outline-offset:-6px;outline-color:currentColor}
+#stage :focus-visible{outline-color:var(--sfg)}
+.view{padding:0}
+.fam{list-style:none;display:flex;flex-wrap:wrap;gap:2px 13px;font:800 21px/1.15 'Sofia Condensed',sans-serif}
+.fam li{display:flex;align-items:center;gap:5px;white-space:nowrap;opacity:.42}.fam li.on{opacity:1}
+.fam i{width:15px;height:11px;border-radius:50%;transform:rotate(-24deg);border:2px solid var(--c);flex:none}.fam li.on i{background:var(--c)}
+.cap{font-size:13.5px;line-height:1.3;padding:7px 0 9px;max-width:52em}
+.ruler{position:relative;overflow:hidden;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.rc{position:absolute;top:0;bottom:0;left:0;border-left:1px solid var(--rl);font:700 15px/1 'Sofia Condensed',sans-serif;font-variant-numeric:tabular-nums;pointer-events:none;display:flex;align-items:flex-end;padding:0 0 6px 5px}
+.rt{position:absolute;top:0;bottom:0;left:0;background:var(--tint);border-inline:2px solid var(--c1);pointer-events:none}
+.rf{position:absolute;top:0;left:0;height:44px;min-width:44px;display:block;text-align:left;z-index:2}
+.rf span{display:inline-grid;place-items:center;width:34px;height:34px;background:var(--c1);color:var(--ink);font:800 20px/1 'Sofia Condensed',sans-serif;border-radius:0 0 8px 0}
+.ph{position:absolute;top:0;bottom:0;left:0;pointer-events:none;z-index:1}
+/* watch */
+.now{padding:10px var(--g) 4px}.now>span{display:block;font-size:14.5px;line-height:1.2;margin-bottom:2px}
+#hall{display:block;width:100%;height:auto;max-height:var(--vh,none);margin-top:2px}
+#hall text{font:400 14.5px Sofia,Arial,sans-serif;fill:#fff;opacity:.94}.sec.live text{opacity:1;font-weight:700}#hall #cond rect{fill:var(--gold)}#hall #cond circle{fill:var(--gold);stroke:#0b4c6e;stroke-width:2}#hall #cond path{stroke:var(--gold);stroke-width:3;stroke-linecap:round;fill:none}#hall #cond text{fill:var(--gold);opacity:1;font-weight:800;font-size:15px}#hall .pz{display:none}#hall .sec.pizz .pz{display:inline}
+.hd{color:var(--idle);fill:currentColor}.hd .z{transform-box:fill-box;transform-origin:center;scale:.8}.hd .hole{fill:var(--hole)}
+.hd.on[data-f=S]{color:var(--S)}.hd.on[data-f=W]{color:var(--W)}.hd.on[data-f=B]{color:var(--B)}.hd.on[data-f=P]{color:var(--P)}
+#strip{height:58px;background:#fff;color:var(--ink);--rl:#06293c40;--tint:#ff983826}
+#strip .ph{width:3px;margin-left:-1px;background:#d0170f;box-shadow:0 0 0 9px #d0170f1f}
+/* listen */
+#lname{padding-top:8px}#lname b{display:block;font:italic 400 36px/1.05 Display,Georgia,serif;letter-spacing:-.015em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lname .fam{font-size:19px;margin-top:3px}
+#lst{height:var(--lh,350px);margin-top:6px;--rl:#38081c38;--tint:#ff983830;cursor:grab;border-top:2px solid var(--sfg)}
+#rib{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#lst .ph{width:2px;margin-left:-1px;background:var(--sfg)}
+.n{opacity:.6}.n.on{opacity:1}#dots ellipse{fill:#fff1f1;stroke:#38081c;stroke-width:1.2}#env{fill:#fbd3da;stroke:#fbd3da;stroke-width:7;stroke-linejoin:round}
+.fS{fill:var(--S)}.fW{fill:var(--W)}.fB{fill:var(--B)}.fP{fill:var(--P)}
+/* read */
+#rd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:center;padding-top:8px;padding-bottom:6px}
+#num{font:900 78px/.72 'Sofia Condensed',Impact,sans-serif;letter-spacing:-.025em;font-variant-numeric:tabular-nums;margin:6px 0 4px -2px;min-width:1.25em}
+#bt{font-size:14.5px;line-height:1.15}#bt b{display:block;font:800 24px/1 'Sofia Condensed',sans-serif;margin:2px 0 7px}
+#beats{display:grid;grid-template-columns:repeat(2,1fr);gap:3px;max-width:220px}#beats i{height:10px;background:#d4d4d4}#beats i.on{background:var(--ink)}
+#v-read #sc{border-top:2px solid var(--ink)}
+body:not([data-view=read]) #size{display:none}
+@media (min-width:700px){#views button{padding-left:14px;font-size:16px;min-height:58px}#views b{font-size:25px}#views{max-width:640px}
+ .fam{font-size:26px;gap:2px 20px}#lname b{font-size:60px}#lname .fam{font-size:22px}#lst{--lh:max(380px,calc(100vh - 400px))}#strip{height:64px}
+ #num{font-size:104px}#bt b{font-size:34px}#beats i{height:12px}#hall{--vh:max(380px,calc(100vh - 330px))}}
+@media (min-width:1000px){#v-watch .top{display:grid;grid-template-columns:minmax(250px,28%) minmax(0,1fr);align-items:center;gap:0 24px;max-width:1180px;margin:0 auto;padding:0 var(--g)}.now{padding-inline:0}
+ #stage{position:relative}#rd{position:absolute;top:8px;left:max(680px,calc(50% + 86px));padding:0}#num{font-size:84px;margin:6px 0 0}#bt b{font-size:28px;margin-bottom:5px}#beats{width:220px}#roll{--h:max(500px,calc(100vh - 232px))}
+ .now>span{font-size:19px;margin-bottom:8px}#v-watch .fam{flex-direction:column;font-size:clamp(46px,5vw,76px);line-height:.98;gap:4px}#v-watch .fam i{width:.36em;height:.27em;border-width:3px;margin-right:4px}
+ #lname{display:flex;align-items:baseline;gap:8px 36px;flex-wrap:wrap}#lname b{font-size:clamp(60px,6.4vw,104px);line-height:1}}
+@media (prefers-reduced-motion:no-preference){#stage{transition:background-color .4s ease,color .4s ease}}
+@media (max-width:374px){#views button{font-size:12px;padding-left:7px}.fam{font-size:18px;gap:2px 10px}#lname b{font-size:31px}}
+@media (max-width:700px){body{font-size:16px}#roll{--h:max(430px,calc(100svh - 330px))}#tabs{grid-template-columns:1fr}#tabs button+button{border-left:0;border-top:2px solid var(--ink)}#tabs button{min-height:56px}
+ .st{grid-template-columns:1fr}.k{margin-bottom:6px}.nt,.nt tbody,.nt tr,.nt th,.nt td{display:block;white-space:normal}.nt tr{padding:6px 0}.nt th,.nt td{padding:1px 0}
+ table.v thead{display:none}table.v,table.v tbody,table.v tr,table.v th,table.v td{display:block}table.v tr{border-top:1px solid #06293c40;padding:8px 0}table.v th,table.v td{border:0;padding:1px 0}
+ #now span{display:none}}
+@media (max-width:1000px) and (min-width:701px){#tabs{grid-template-columns:repeat(3,1fr)}#tabs button:nth-child(n+4){border-top:2px solid var(--ink)}#tabs button:nth-child(4){border-left:0}}
+</style></head>
+<body data-view="watch">
+<header><div class="wrap"><h1>A new scherzo, argued bar by bar</h1>
+<p>Tchaikovsky abandoned a symphony and said he had destroyed it. This page holds <b>new music</b> for the place of its scherzo: 217 bars, three and a half minutes. It is not by Tchaikovsky, and no agent is modelled on him. An AI agent modelled on Rimsky-Korsakov composed it. Nine more agents judged it.</p>
+<p>Press play. Then open a case below to follow one objection to the notes it changed.</p>
+<details id="about"><summary>Who the agents are, and what they worked from</summary>
+<p>It is not a reconstruction and does not claim to be what he would have written: he gave that music up. The composer agent was told to write in his manner, from rules of craft in his own letters, and the judges hear that manner in places.</p>
+<p>Each judge is modelled on a real person of Tchaikovsky's time and circle: Balakirev, Borodin, Cui, Mussorgsky and Rimsky-Korsakov, the composers known as the Mighty Five; the critic Stasov; Tchaikovsky's former student Taneyev; the pianist Siloti; and Tchaikovsky's brother Modest.</p>
+<p>None of them was simply asked to write music or to give an opinion. Each works from a file built from that person's own words in letters, memoirs and articles. A script looks up every quotation in its source: the nine judges' files hold 274 quotations, of which it finds 227 exactly and 47 closely, in rough scans, and none is missing. Each file keeps apart what the person said, what we infer from it, and what is unknown.</p>
+<p>Each judge read the score alone and wrote objections. When five of the nine demanded a change, the composer had to make it. After nine rounds the nine accepted the score on paper, 9 to 0. The agents cannot hear. Every objection, vote and ruling is on the record below, and each historical claim names its source.</p></details></div></header>
+<div id="bar"><div class="wrap"><button id="play" aria-label="Play"><svg class="pl" viewBox="0 0 20 20"><path d="M4 2l14 8-14 8z"/></svg><svg class="pa" viewBox="0 0 20 20"><path d="M3 2h5v16H3zM12 2h5v16h-5z"/></svg></button>
+<div id="now"><b id="nb">Bar 1</b><span>The whole scherzo. G minor ending in G major, 6/8, 217 bars, 3 minutes 27 seconds.</span></div><div id="clock">0:00</div></div></div>
+<main>
+<div id="stage"><div class="wrap"><div id="views" role="group" aria-label="View"><button data-go="watch" aria-pressed="true"><b>Watch</b>who is playing</button><button data-go="listen" aria-pressed="false"><b>Listen</b>every note as a line</button><button data-go="read" aria-pressed="false"><b>Read</b>the full score</button></div>
+<div id="snd"><div role="group" aria-label="Samples"><span>Samples</span><button data-lib="vsco" aria-pressed="true"><b>VSCO</b></button><button data-lib="bbc" aria-pressed="false"><b>BBC SO</b></button><button data-lib="berlin" aria-pressed="false"><b>Berlin</b></button></div><div role="group" aria-label="Seat"><span>Seat</span><button data-seat="hall" aria-pressed="true"><b>Hall</b></button><button data-seat="podium" aria-pressed="false"><b>Conductor's place</b> headphones</button><small id="sndn" hidden>The podium seat is made for the VSCO samples only, so far.</small></div></div></div>
+<div id="box">
+<section class="view" id="v-watch" aria-label="Watch: who is playing"><div class="top"><div class="now"><span>Playing now</span><ul class="fam"><li data-fam="S" style="--c:var(--S)"><i></i>Strings</li><li data-fam="W" style="--c:var(--W)"><i></i>Woodwind</li><li data-fam="B" style="--c:var(--B)"><i></i>Brass</li><li data-fam="P" style="--c:var(--P)"><i></i>Percussion</li></ul></div><!--HALL--></div><div id="strip" class="ruler" role="group" aria-label="Bar numbers. A marked bar opens its case."><div class="ph"></div></div><div class="wrap"><p class="cap">A shape lights up while its part has a note. In the row of bar numbers, the orange bars were argued over; the orange number opens the case.</p></div></section>
+<section class="view" id="v-listen" aria-label="Listen: every note as a line" hidden><div class="wrap"><div id="lname"><b id="ln"></b><ul class="fam"><li data-fam="S" style="--c:var(--S)"><i></i>Strings</li><li data-fam="W" style="--c:var(--W)"><i></i>Woodwind</li><li data-fam="B" style="--c:var(--B)"><i></i>Brass</li><li data-fam="P" style="--c:var(--P)"><i></i>Percussion</li></ul></div></div><div id="lst" class="ruler" role="group" aria-label="Every note as a line, moving with the music. A marked bar opens its case."><svg id="rib" aria-hidden="true"><g id="rw"><path id="env"/><g id="rn"></g></g><g id="dots"></g></svg><div class="ph"></div></div><div class="wrap"><p class="cap">Higher on the page is higher in pitch. The pale band runs from the lowest note to the highest. A thicker line means more parts on the same note. A dot on the upright line marks a note sounding now. The orange bars were argued over; the orange number opens the case.</p></div></section>
+<section class="view" id="v-read" aria-label="Read: the full score" hidden><div class="wrap" id="rd"><div id="num" aria-hidden="true">1</div><div id="bt"><b id="rs"></b><div id="beats" aria-hidden="true"><i></i><i></i></div></div></div>
+<div id="sc" tabindex="0" aria-label="Full score of the whole scherzo; scrolls with the music"><div id="roll"><div id="tiles"><!--TILES--></div><img id="names" alt="" src="NAMES_PNG"><!--FLAGS--><div id="cur"></div></div></div></section>
+</div></div>
+<div class="wrap"><div id="map" aria-hidden="true"><!--MAP--><div id="mk"></div></div><div id="line"><!--SECS--></div>
+<div id="size"><button id="fit">Whole score height</button><button id="big">Larger notes</button></div></div>
+
+<section id="cases"><div class="wrap"><h2>Five cases</h2>
+<p class="sub">A case is one objection, followed to its end: what a judge wrote, how the nine voted, what the composer ruled, and the bars before and after. Pick one below.</p>
+<ul class="plain" id="howto"><li><b>Why these five?</b> The record holds many more objections. Each of these five shows something different, named on its tab.</li><li>Cases 1 to 3 are from the first minute; cases 4 and 5 are from the last return, after the trio.</li><li>In the score the orange marks 1, 2, 4 and 5 open their cases; case 3 concerns the same bars as case 2 and has no mark of its own.</li><li>Every quotation names the file it comes from. Click the file name to read it with the quoted words marked.</li></ul>
+<details id="who"><summary>Who is who, and what the words mean</summary><dl><dt>The composer</dt><dd>The AI agent that writes the notes. Modelled on Rimsky-Korsakov. In round 1 six composer agents wrote two themes each; the court chose one, and its author composed the rest.</dd><dt>The nine judges, or the court</dt><dd>Nine AI agents, modelled on Balakirev, Borodin, Cui, Mussorgsky and Rimsky-Korsakov (the Mighty Five), the critic Stasov, Taneyev, Siloti and Modest Tchaikovsky.</dd><dt>Modelled on</dt><dd>Built from what that person wrote about music. No agent speaks as the person, and none may invent a quotation.</dd><dt>Conductor's place</dt><dd>The sound as it would reach the conductor on the podium, who stands at the front of the orchestra facing the players, marked in yellow on the plan. For headphones. The other seat, Hall, is a listener's seat out in the hall.</dd><dt>The builder</dt><dd>The AI session that ran the court, counted the votes and kept the log. Modelled on nobody.</dd><dt>The checkers</dt><dd>Separate AI agents that recount the builder's figures and look for drift from the goal. Modelled on nobody.</dd><dt>A draft, a round</dt><dd>A draft is one version of the notes. A round is one sitting of the court on a draft. There were nine rounds.</dd><dt>Five voices</dt><dd>A demand binds the composer when five of the nine judges make it.</dd><dt>On paper, unheard</dt><dd>Judged from the written score. No agent was given sound.</dd><dt>QUOTED, INFERRED, UNKNOWN</dt><dd>How an agent marks each thing it says about its person: found in a source word for word; reasoned from the sources; not known.</dd><dt>WATCH</dt><dd>The borrowing check's finding for a likeness to another piece that stops short of a borrowed tune. BORROWED would be the stronger finding.</dd><dt>The song, the trap</dt><dd>The song is the slow melody the cellos begin in bar 9. The trap is bars 20 to 22, where the orchestra lands on a wrong chord on purpose and falls silent.</dd><dt>A cure, a mend</dt><dd>A cure is a change a judge proposes. A mend is the change the composer makes.</dd><dt>Trap, The door, Last catch</dt><dd>Names from the composer's plan for places in the piece. They stand on the map under the score.</dd><dt>M1 to M4, N1 to N8</dt><dd>File names of the drafts. M1 to M4 are drafts 1 to 4 of the first minute. N1 to N8 are the piece as it grew; N8 is the whole scherzo.</dd><dt>Names ending in .md</dt><dd>Text files of the record: each verdict, result and ruling is one file. Click a name to read it.</dd><dt>The letters and figures under an engraved bar</dt><dd>The same bar as the composer typed it. The letter is the note, the marks after it the octave, the figure its length: c'''8 is a high C, an eighth note.</dd></dl></details>
+<div id="tabs" role="tablist"><!--TABS--></div><!--CASES--></div></section>
+
+<section><div class="wrap"><h2>The votes</h2>
+<p class="sub">Nine judges. "The builder" is the AI session that ran the court, counted the votes and kept the log; it is modelled on nobody and works for the project's owner. A demand binds the composer when five make it; that rule is ours, not the court's. The composer agent is modelled on Rimsky-Korsakov. Without the judge modelled on the same person, rounds 3, 4, 5, 6 and 8 stand at 8 to 0 and round 7 at 4 to 4. Nobody on the court can hear: every result below is a reading of the page.</p>
+<table class="v"><thead><tr><th>Round</th><th>Judged</th><th>Result</th><th>What happened</th></tr></thead><tbody><!--VOTES--></tbody></table></div></section>
+
+<section id="know"><div class="wrap"><h2>Six things to know</h2><ul class="plain" id="key"><!--KEY--></ul>
+<details id="log"><summary>Full build log: N_MIST things that went wrong, N_LIM limits</summary><h3>What went wrong</h3><ul class="plain" id="mist"><!--MISTAKES--></ul><h3>Limits, in full</h3><ul class="plain" id="lim"><!--LIMITS--></ul></details></div></section>
+
+<section id="how"><div class="wrap"><h2>How it was run</h2><ul class="plain">
+<li>Every agent is a Claude model started as a separate agent with its own brief and its own person's file. There is no orchestration code: one more AI session, "the builder", started the agents, counted the votes and kept the log.</li>
+<li>Blind means this: in round 1 the 12 themes carried letters, not names, and the key was opened only after all nine verdicts were in. In rounds 3 to 8 each judge wrote without seeing the others. Twice the nine read each other and answered by name: in round 2, and in the conference on bars 161 to 181 after round 7.</li>
+<li>The judges had three things: the notes as text, a print-out of the harmony bar by bar, and the engraved pages. No sound.</li>
+<li>The borrowing check covered the one piece ruled out from the start and the works named as nearest during the rounds. They are Tchaikovsky's Op. 72 no. 10, Lensky's aria, the scherzo of his Symphony no. 1, Mozart's Symphony no. 40, Strauss's Till Eulenspiegel and a Mendelssohn scherzo. Nine themes were typed from printed scores and compared by a script and by hand. As the piece grew, more was read in print before the court was asked. That was Beethoven's Fifth Symphony, the second subject and the third movement of Tchaikovsky's Sixth, Mendelssohn's scherzo from A Midsummer Night's Dream and the close of Schubert's String Quintet. By the end the script compared the piece with 26 typed files. It is not a search of all music.</li>
+<li>What a person did: the owner set the goal and its limits, chose the samples and what this page shows, and listened. What a second outside listener said of the first minute reopened two places (case 2). No person changed a note.</li>
+</ul></div></section>
+
+<section id="goal"><div class="wrap"><h2>The goal</h2><blockquote><!--GOAL--></blockquote></div></section>
+</main>
+<footer><div class="wrap"><p>The idea of AI agents composing as composer and critic comes from Dan Price's AI-composed symphony. No code or text of his is used here.</p>
+<p>Sound: VSCO 2 Community Edition samples (Versilian Studios), a free open library, with piccolo, triangle, cymbals, bass drum and 11 top notes of the first violins from Sonatina Symphonic Orchestra samples, played by our own player. The sound at the conductor's place uses ear measurements of the KEMAR dummy head (Gardner and Martin, MIT Media Lab, 1994). The other two sample libraries are BBC Symphony Orchestra Discover (Spitfire Audio) and Berlin Free Orchestra (Orchestral Tools), each with triangle, cymbals and bass drum from Sonatina. Agents: Claude models, each run as a separate agent; the builder that counted the votes is modelled on nobody. Draft.</p></div></footer>
+<dialog id="rec"><header><b id="rf"></b><button id="rx">Close</button></header><p id="rn">The record as written, in Markdown. The quoted words are marked.</p><pre id="rt"></pre></dialog>
+<audio id="au" data-k="hall" preload="auto" src="SOUND_MP3"></audio>
+<script type="text/plain" id="snd2">SOUND2_MP3</script>
+<script type="text/plain" id="snd3">SOUND3_MP3</script>
+<script type="text/plain" id="snd4">SOUND4_MP3</script>
+<script type="text/plain" id="snd5">SOUND5_MP3</script>
+<script type="text/plain" id="snd6">SOUND6_MP3</script>
+<script>const DATA=/*DATA*/;
+/*APP*/
+</script></body></html>

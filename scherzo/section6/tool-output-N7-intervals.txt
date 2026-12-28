@@ -1,0 +1,9 @@
+hn1 top bars 35 - 36 ['D4', 'B3', 'A3', 'F#3'] m3 tone m3
+hn1 bottom bars 35 - 36 ['D4', 'B3', 'A3', 'F#3'] m3 tone m3
+hn2 top bars 35 - 36 ['D4', 'B3', 'A3', 'F#3'] m3 tone m3
+hn2 bottom bars 35 - 36 ['D4', 'B3', 'A3', 'F#3'] m3 tone m3
+vc top bars 14 - 15 ['F4', 'D4', 'C4', 'A3'] m3 tone m3
+vc top bars 35 - 36 ['D4', 'B3', 'A3', 'F#3'] m3 tone m3
+vc bottom bars 14 - 15 ['F4', 'D4', 'C4', 'A3'] m3 tone m3
+vc bottom bars 35 - 36 ['D4', 'B3', 'A3', 'F#3'] m3 tone m3
+found 8

@@ -1,0 +1,73 @@
+PIECE minute/M4.py: 'Scherzo: first minute, draft 4', 51 bars 6/8, 26 lines, 1046 line notes
+
+================ REFERENCE lensky_intro: MIDI, 3 tracks, 55 notes, 19 s; 2 lines, 55 line notes
+
+### lensky_intro: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### lensky_intro: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE lensky_voice: MIDI, 2 tracks, 117 notes, 138 s; 1 lines, 117 line notes
+
+### lensky_voice: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### lensky_voice: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE mozart40_i_bars1-10: MIDI, 2 tracks, 46 notes, 11 s; 1 lines, 46 line notes
+
+### mozart40_i_bars1-10: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### mozart40_i_bars1-10: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE op72no10_A_opening: MIDI, 3 tracks, 191 notes, 42 s; 2 lines, 191 line notes
+
+### op72no10_A_opening: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### op72no10_A_opening: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE op72no10_B_neighbour: MIDI, 2 tracks, 99 notes, 22 s; 1 lines, 99 line notes
+
+### op72no10_B_neighbour: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### op72no10_B_neighbour: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE op72no10_C_middle: MIDI, 2 tracks, 14 notes, 15 s; 1 lines, 14 line notes
+
+### op72no10_C_middle: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### op72no10_C_middle: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE op72no10_D_sixfour: MIDI, 3 tracks, 41 notes, 10 s; 2 lines, 41 line notes
+
+### op72no10_D_sixfour: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### op72no10_D_sixfour: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE sym1_scherzo_main: MIDI, 3 tracks, 70 notes, 10 s; 2 lines, 70 line notes
+
+### sym1_scherzo_main: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### sym1_scherzo_main: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE sym1_scherzo_trio: MIDI, 2 tracks, 20 notes, 16 s; 1 lines, 20 line notes
+
+### sym1_scherzo_trio: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### sym1_scherzo_trio: shared runs of >= 7 intervals, rhythm ignored
+none

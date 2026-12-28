@@ -1,0 +1,287 @@
+{
+ "picc/sus": {
+  "gain": -12.45,
+  "cents": -6.3,
+  "measured": -32.1
+ },
+ "picc/sho": {
+  "gain": -16.64,
+  "cents": 0,
+  "measured": -25.9
+ },
+ "fl1/sus": {
+  "gain": -6.73,
+  "cents": 0,
+  "measured": -36.8
+ },
+ "fl1/sho": {
+  "gain": 3.73,
+  "cents": 0,
+  "measured": -45.2
+ },
+ "fl2/sus": {
+  "gain": -6.73,
+  "cents": 0,
+  "measured": -36.8
+ },
+ "fl2/sho": {
+  "gain": 3.73,
+  "cents": 0,
+  "measured": -45.2
+ },
+ "ob1/sus": {
+  "gain": -7.49,
+  "cents": 0,
+  "measured": -36.0
+ },
+ "ob1/sho": {
+  "gain": -4.1,
+  "cents": 0,
+  "measured": -37.4
+ },
+ "ob2/sus": {
+  "gain": -8.49,
+  "cents": 0,
+  "measured": -36.0
+ },
+ "ob2/sho": {
+  "gain": -5.1,
+  "cents": 0,
+  "measured": -37.4
+ },
+ "cl1/sus": {
+  "gain": -9.99,
+  "cents": 0,
+  "measured": -33.5
+ },
+ "cl1/sho": {
+  "gain": -4.62,
+  "cents": 0,
+  "measured": -36.9
+ },
+ "cl2/sus": {
+  "gain": -9.99,
+  "cents": 0,
+  "measured": -33.5
+ },
+ "cl2/sho": {
+  "gain": -4.62,
+  "cents": 0,
+  "measured": -36.9
+ },
+ "fg1/sus": {
+  "gain": -11.65,
+  "cents": 0,
+  "measured": -31.9
+ },
+ "fg1/sho": {
+  "gain": -4.98,
+  "cents": 0,
+  "measured": -36.5
+ },
+ "fg2/sus": {
+  "gain": -11.65,
+  "cents": 0,
+  "measured": -31.9
+ },
+ "fg2/sho": {
+  "gain": -4.98,
+  "cents": 0,
+  "measured": -36.5
+ },
+ "hn1/sus": {
+  "gain": -9.6,
+  "cents": 0,
+  "measured": -32.9
+ },
+ "hn1/sho": {
+  "gain": -10.13,
+  "cents": 0,
+  "measured": -30.4
+ },
+ "hn2/sus": {
+  "gain": -9.6,
+  "cents": 0,
+  "measured": -32.9
+ },
+ "hn2/sho": {
+  "gain": -10.13,
+  "cents": 0,
+  "measured": -30.4
+ },
+ "hn3/sus": {
+  "gain": -9.6,
+  "cents": 0,
+  "measured": -32.9
+ },
+ "hn3/sho": {
+  "gain": -10.13,
+  "cents": 0,
+  "measured": -30.4
+ },
+ "hn4/sus": {
+  "gain": -9.6,
+  "cents": 0,
+  "measured": -32.9
+ },
+ "hn4/sho": {
+  "gain": -10.13,
+  "cents": 0,
+  "measured": -30.4
+ },
+ "tp1/sus": {
+  "gain": -17.81,
+  "cents": -3.1,
+  "measured": -23.7
+ },
+ "tp1/sho": {
+  "gain": 0.16,
+  "cents": 0,
+  "measured": -39.7
+ },
+ "tp2/sus": {
+  "gain": -17.81,
+  "cents": -3.1,
+  "measured": -23.7
+ },
+ "tp2/sho": {
+  "gain": 0.16,
+  "cents": 0,
+  "measured": -39.7
+ },
+ "tb1/sus": {
+  "gain": -2.13,
+  "cents": 0,
+  "measured": -39.4
+ },
+ "tb1/sho": {
+  "gain": 1.7,
+  "cents": 0,
+  "measured": -41.2
+ },
+ "tb2/sus": {
+  "gain": -2.13,
+  "cents": 0,
+  "measured": -39.4
+ },
+ "tb2/sho": {
+  "gain": 1.7,
+  "cents": 0,
+  "measured": -41.2
+ },
+ "tb3/sus": {
+  "gain": -2.13,
+  "cents": 0,
+  "measured": -39.4
+ },
+ "tb3/sho": {
+  "gain": 1.7,
+  "cents": 0,
+  "measured": -41.2
+ },
+ "tu/sus": {
+  "gain": -4.83,
+  "cents": -3.4,
+  "measured": -36.7
+ },
+ "tu/sho": {
+  "gain": 2.25,
+  "cents": 0,
+  "measured": -41.8
+ },
+ "vn1/sus": {
+  "gain": 0.0,
+  "cents": 0,
+  "measured": -37.5
+ },
+ "vn1/sho": {
+  "gain": 2.11,
+  "cents": 0,
+  "measured": -37.6
+ },
+ "vn2/sus": {
+  "gain": -1.0,
+  "cents": 0,
+  "measured": -37.5
+ },
+ "vn2/sho": {
+  "gain": 1.11,
+  "cents": 0,
+  "measured": -37.6
+ },
+ "va/sus": {
+  "gain": -11.87,
+  "cents": -3.1,
+  "measured": -26.6
+ },
+ "va/sho": {
+  "gain": -2.45,
+  "cents": 0,
+  "measured": -34.1
+ },
+ "vc/sus": {
+  "gain": -9.92,
+  "cents": 0,
+  "measured": -28.6
+ },
+ "vc/sho": {
+  "gain": 1.62,
+  "cents": 0,
+  "measured": -38.1
+ },
+ "cb/sus": {
+  "gain": -3.11,
+  "cents": 3.5,
+  "measured": -35.4
+ },
+ "cb/sho": {
+  "gain": 3.69,
+  "cents": 0,
+  "measured": -40.2
+ },
+ "vn1pz/sho": {
+  "gain": -8.14,
+  "cents": 0,
+  "measured": -33.4
+ },
+ "vn2pz/sho": {
+  "gain": -8.14,
+  "cents": 0,
+  "measured": -33.4
+ },
+ "vapz/sho": {
+  "gain": -11.31,
+  "cents": 0,
+  "measured": -30.2
+ },
+ "vcpz/sho": {
+  "gain": -5.1,
+  "cents": 0,
+  "measured": -36.4
+ },
+ "cbpz/sho": {
+  "gain": -0.06,
+  "cents": 0,
+  "measured": -40.4
+ },
+ "timp/sho": {
+  "gain": 6.2,
+  "cents": 0,
+  "measured": -41.7
+ },
+ "tri/sho": {
+  "gain": -15.11,
+  "cents": 0,
+  "measured": -34.4
+ },
+ "cym/sho": {
+  "gain": -0.35,
+  "cents": 0,
+  "measured": -35.2
+ },
+ "bd/sho": {
+  "gain": -1.72,
+  "cents": 0,
+  "measured": -33.8
+ }
+}

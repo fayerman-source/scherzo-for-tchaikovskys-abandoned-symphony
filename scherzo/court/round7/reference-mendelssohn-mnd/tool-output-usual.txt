@@ -1,0 +1,77 @@
+PIECE section5/N6.py: 'Scherzo: the whole, bars 1 to 208 (first section, middle, return, the trap held, the trio, the last return, the coda)', 208 bars 6/8, 30 lines, 4142 line notes
+
+================ REFERENCE open: MIDI, 5 tracks, 65 notes, 5 s; 4 lines, 65 line notes
+
+### open: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### open: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE oboe: MIDI, 3 tracks, 32 notes, 3 s; 2 lines, 32 line notes
+
+### oboe: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### oboe: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE str17: MIDI, 4 tracks, 60 notes, 5 s; 3 lines, 60 line notes
+
+### str17: shared runs of >= 5 intervals WITH matching length ratios
+groups by class: repeated notes: 1 (longest 6)
+
+-- repeated notes: 1 distinct runs, longest 3 shown
+  * 6 intervals / 7 notes: +0 +0 +0 +0 +0 +0   ratios 1 1 1/2 1 1 1
+      piece timp bar 73 8th 1 -> bar 76 8th 4 [len]: D3 D3 D3 D3 D3 D3 D3
+      ref   track 3 'vc' [top] file bar 2 (0:00.9) -> file bar 3 (0:01.9): G2 G2 G2 G2 G2 G2 G2
+
+### str17: shared runs of >= 7 intervals, rhythm ignored
+groups by class: repeated notes: 3 (longest 9)
+
+-- repeated notes: 3 distinct runs
+  * 9 intervals / 10 notes: +0 +0 +0 +0 +0 +0 +0 +0 +0
+      piece timp bar 71 8th 4 -> bar 78 8th 4 [ioi]: D3 D3 D3 D3 D3 D3 D3 D3 D3 D3
+      ref   track 3 'vc' [top] file bar 1 (0:00.0) -> file bar 3 (0:01.6): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 1 (0:00.2) -> file bar 3 (0:01.7): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 1 (0:00.3) -> file bar 3 (0:01.8): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 1 (0:00.5) -> file bar 3 (0:01.9): G2 G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ... and 9 more places in the reference
+  * 8 intervals / 9 notes: +0 +0 +0 +0 +0 +0 +0 +0
+      piece timp bar 71 8th 4 -> bar 76 8th 4 [ioi]: D3 D3 D3 D3 D3 D3 D3 D3 D3
+      piece timp bar 72 8th 1 -> bar 78 8th 4 [ioi]: D3 D3 D3 D3 D3 D3 D3 D3 D3
+      piece va bar 38 8th 4 -> bar 39 8th 6 [ioi]: Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4
+      ref   track 3 'vc' [top] file bar 4 (0:02.0) -> file bar 7 (0:04.5): G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 1 (0:00.0) -> file bar 3 (0:01.4): G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 1 (0:00.2) -> file bar 3 (0:01.6): G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 1 (0:00.3) -> file bar 3 (0:01.7): G2 G2 G2 G2 G2 G2 G2 G2 G2
+      ... and 10 more places in the reference
+  * 7 intervals / 8 notes: +0 +0 +0 +0 +0 +0 +0
+      piece timp bar 71 8th 4 -> bar 75 8th 4 [ioi]: D3 D3 D3 D3 D3 D3 D3 D3
+      piece timp bar 73 8th 1 -> bar 78 8th 4 [ioi]: D3 D3 D3 D3 D3 D3 D3 D3
+      piece va bar 38 8th 4 -> bar 39 8th 5 [ioi]: Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4
+      piece va bar 38 8th 5 -> bar 39 8th 6 [ioi]: Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4
+      ref   track 3 'vc' [top] file bar 4 (0:02.3) -> file bar 7 (0:04.5): G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 3 'vc' [top] file bar 1 (0:00.0) -> file bar 2 (0:01.1): G2 G2 G2 G2 G2 G2 G2 G2
+
+================ REFERENCE close: MIDI, 7 tracks, 38 notes, 4 s; 6 lines, 38 line notes
+
+### close: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### close: shared runs of >= 7 intervals, rhythm ignored
+groups by class: repeated notes: 2 (longest 8)
+
+-- repeated notes: 2 distinct runs, longest 3 shown
+  * 8 intervals / 9 notes: +0 +0 +0 +0 +0 +0 +0 +0
+      piece timp bar 71 8th 4 -> bar 76 8th 4 [ioi]: D3 D3 D3 D3 D3 D3 D3 D3 D3
+      piece timp bar 72 8th 1 -> bar 78 8th 4 [ioi]: D3 D3 D3 D3 D3 D3 D3 D3 D3
+      piece va bar 38 8th 4 -> bar 39 8th 6 [ioi]: Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4
+      ref   track 5 'vc' [top] file bar 3 (0:01.4) -> file bar 5 (0:02.7): G2 G2 G2 G2 G2 G2 G2 G2 G2
+  * 7 intervals / 8 notes: +0 +0 +0 +0 +0 +0 +0
+      piece timp bar 71 8th 4 -> bar 75 8th 4 [ioi]: D3 D3 D3 D3 D3 D3 D3 D3
+      piece timp bar 73 8th 1 -> bar 78 8th 4 [ioi]: D3 D3 D3 D3 D3 D3 D3 D3
+      piece va bar 38 8th 4 -> bar 39 8th 5 [ioi]: Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4
+      piece va bar 38 8th 5 -> bar 39 8th 6 [ioi]: Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4 Eb4
+      ref   track 5 'vc' [top] file bar 3 (0:01.6) -> file bar 5 (0:02.7): G2 G2 G2 G2 G2 G2 G2 G2
+      ref   track 5 'vc' [top] file bar 3 (0:01.4) -> file bar 4 (0:02.5): G2 G2 G2 G2 G2 G2 G2 G2

@@ -1,0 +1,23 @@
+Every bar that differs between M3.py and M4.py (made by the builder with a script; bar, part, M3 => M4). 51 bars in both; no bar moved.
+
+bar  3  vn1   fs''8( g''8-.) d''8-. a''4( bf''8)   =>   fs''8( g''8-.) g'8-. a''4( bf''8)
+bar 20  hn1   r4. af'4.\fp\>~   =>   r4. af'4.\f~
+bar 20  hn2   r4. ef'4.\fp\>~   =>   r4. ef'4.\f~
+bar 20  hn3   r4. cf'4.\fp\>~   =>   r4. cf'4.\f~
+bar 20  hn4   r4. af4.\fp\>~   =>   r4. af4.\f~
+bar 20  ob1   r4. ef''8->\f r4   =>   r4. af''8->\f r4
+bar 21  hn1   af'4.\pp~ af'8 r4   =>   af'4.\>~ af'8\pp r4
+bar 21  hn2   ef'4.\pp~ ef'8 r4   =>   ef'4.\>~ ef'8\pp r4
+bar 21  hn3   cf'4.\pp~ cf'8 r4   =>   cf'4.\>~ cf'8\pp r4
+bar 21  hn4   af4.\pp~ af8 r4   =>   af4.\>~ af8\pp r4
+bar 21  vn1   R   =>   r4 g'8-.\p r4.
+bar 25  cl1   r4. fs'8\pp( g'8-.) d'8-.   =>   r4. fs'8\pp( g'8-.) g8-.
+bar 25  vn1   fs''8( g''8-.) d''8-. a''4( bf''8)   =>   fs''8( g''8-.) g'8-. a''4( bf''8)
+bar 35  hn1   e'4( d'4 c'4)   =>   e'4( c'4 d'4)
+bar 35  hn2   e'4( d'4 c'4)   =>   e'4( c'4 d'4)
+bar 35  vc    e'4( d'4 c'4)   =>   e'4( c'4 d'4)
+bar 36  fl1   d'''8\<( b''8-.) g''8-. cs'''8( d'''8-.) c'''8-.   =>   g''8\<( b''8-.) d'''8-. cs'''8( d'''8-.) c'''8-.
+bar 36  fl2   d'''8\<( b''8-.) g''8-. cs'''8( d'''8-.) c'''8-.   =>   g''8\<( b''8-.) d'''8-. cs'''8( d'''8-.) c'''8-.
+bar 36  vn1   d'''8\<( b''8-.) g''8-. cs'''8( d'''8-.) c'''8-.   =>   g''8\<( b''8-.) d'''8-. cs'''8( d'''8-.) c'''8-.
+bar 38  va    <g bf>8-. <g bf>8-. <g bf>8-. <bf ef'>8-. <bf ef'>8-. <bf ef'>8-.   =>   <ef bf>8-. <ef bf>8-. <ef bf>8-. <bf ef'>8-. <bf ef'>8-. <bf ef'>8-.
+bar 42  vn1   r4 g'8-.\pp r4.   =>   r4 g''8-.\pp r4.

@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How the scherzo was built</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:17px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b3550;color:#06293c;padding:22px 18px 26px;max-width:720px;margin:0 auto}html{background:#0b3550}
+h1{color:#fff;font-size:34px;line-height:1.05;margin-bottom:4px}
+.lead{color:#cfe3ee;margin-bottom:16px}
+.st{background:#fff;border-radius:10px;padding:12px 14px 13px;position:relative}
+.st h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#0b6a8f;margin-bottom:5px}
+.st h2 b{display:inline-block;background:#f5b82e;color:#06293c;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;letter-spacing:0}
+.st p{margin-top:2px}
+.st .big{font-size:20px;font-weight:700}
+.note{font-size:15px;color:#35566a}
+.ar{color:#f5b82e;text-align:center;font-size:26px;line-height:28px;height:30px}
+.row{display:flex;gap:8px;margin-top:8px}
+.card{flex:1;background:#e6f1f6;border-radius:8px;padding:8px 9px;font-size:15px}
+.card b{display:block;font-size:16px;margin-bottom:2px}
+.loop{background:#fff7e0;border:3px solid #f5b82e}
+ol{list-style:none;margin-top:6px}
+ol li{display:flex;gap:10px;padding:6px 0;border-top:1px solid #f0dca0;align-items:flex-start}
+ol li:first-child{border-top:0}
+ol li i{flex:0 0 26px;height:26px;border-radius:50%;background:#06293c;color:#fff;font-style:normal;font-weight:700;text-align:center;line-height:26px;font-size:15px}
+ol li span b{display:block}
+.back{margin-top:6px;font-weight:700;color:#8a5a00}
+.rec{margin-top:8px;background:#06293c;color:#fff;border-radius:8px;padding:8px 10px;font-size:15px}
+.rec b{color:#f5b82e}
+.foot{margin-top:14px;color:#fff;font-size:16px;border-top:1px solid #ffffff55;padding-top:10px}
+.foot b{color:#f5b82e}
+</style></head><body>
+<h1>How the scherzo was built</h1>
+<p class="lead">New music by AI agents, argued and voted on like a court case. Read top to bottom.</p>
+
+<div class="st"><h2><b>1</b>Sources</h2><p class="big">Letters, memoirs and reviews, in Russian and French</p><p class="note">What the people around Tchaikovsky wrote. A script checks every quotation against its source, word for word. Some quotations are at second hand; the French sources are one letter.</p></div>
+<div class="ar">&#9660;</div>
+<div class="st"><h2><b>2</b>Person files</h2><p class="big">One file for each real person</p><p class="note">What they said is kept apart in three kinds: quoted, inferred, unknown. No invented quotations.</p></div>
+<div class="ar">&#9660;</div>
+<div class="st"><h2><b>3</b>The agents</h2><p class="note">Every agent is a Claude model, started separately with its own brief. No orchestration framework.</p>
+<div class="row"><div class="card"><b>Composer</b>writes the notes. Six composer agents in round 1; then one, modelled on Rimsky-Korsakov.</div><div class="card"><b>Nine judges</b>the Mighty Five, Stasov, Taneyev, Siloti, Modest.</div></div>
+<div class="row"><div class="card"><b>Builder</b>runs the court, counts votes, keeps the log. Modelled on nobody.</div><div class="card"><b>Checkers</b>separate agents that recount the votes and look for drift from the goal.</div></div></div>
+<div class="ar">&#9660;</div>
+<div class="st loop"><h2><b>4</b>The court loop: nine rounds</h2>
+<ol>
+<li><i>a</i><span><b>The composer types the music as text, bar by bar.</b>Round 1: six composer agents wrote two themes each, 12 in all, and the court chose one. After that one composer wrote the first minute, then the whole piece.</span></li>
+<li><i>b</i><span><b>Scripts prepare the evidence.</b>Engraved score, harmony bar by bar, part-writing check, borrowing check against printed scores.</span></li>
+<li><i>c</i><span><b>Nine judges read it, each alone. No sound.</b>Each writes objections, a mark and a vote. In round 1 the 12 themes carried letters, not names.</span></li>
+<li><i>d</i><span><b>The builder counts and rules.</b>A demand binds the composer when five judges make it.</span></li>
+<li><i>e</i><span><b>A checker recounts from the nine files.</b>Wrong counts are corrected in place and marked.</span></li>
+</ol>
+<p class="back">&#8635; The composer revises, and the next round begins.</p>
+<div class="rec"><b>On the record every round:</b> the brief, nine verdicts, the count, the rulings, and a decision log that includes our own mistakes.</div></div>
+<div class="ar">&#9660;</div>
+<div class="st"><h2><b>5</b>The score</h2><p class="big">217 bars, 32 parts, 3 minutes 27 seconds</p><p class="note">Accepted on paper, 9 to 0, unheard. The agents cannot hear.</p></div>
+<div class="ar">&#9660;</div>
+<div class="st"><h2><b>6</b>The sound</h2><p class="big">Free sample libraries, played from the score</p><p class="note">The score file is played note by note through VSCO samples by our own player, and through BBC SO and Berlin samples by their makers' players. It is not a performance by an orchestra.</p></div>
+<div class="ar">&#9660;</div>
+<div class="st"><h2><b>7</b>The page</h2><p class="big">One file: Watch, Listen, Read</p><p class="note">Five cases run from source to objection to vote to the notes that changed. Every quotation opens its file. About 1,500 automatic checks run before each release.</p></div>
+
+<p class="foot"><b>What a person did:</b> set the goal and its limits, chose the samples and what the page shows, and listened. No person changed a note.</p>
+</body></html>

@@ -1,0 +1,33 @@
+PIECE section3/N3.py: 'Scherzo: bars 1 to 170 (first section, middle, return, the trap held, the trio)', 170 bars 6/8, 26 lines, 3190 line notes
+
+================ REFERENCE first: MIDI, 3 tracks, 40 notes, 16 s; 2 lines, 40 line notes
+
+### first: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### first: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE cont: MIDI, 3 tracks, 80 notes, 28 s; 2 lines, 80 line notes
+
+### cont: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### cont: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE mosso: MIDI, 5 tracks, 125 notes, 29 s; 4 lines, 125 line notes
+
+### mosso: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### mosso: shared runs of >= 7 intervals, rhythm ignored
+none
+
+================ REFERENCE return: MIDI, 4 tracks, 57 notes, 14 s; 3 lines, 57 line notes
+
+### return: shared runs of >= 5 intervals WITH matching length ratios
+none
+
+### return: shared runs of >= 7 intervals, rhythm ignored
+none

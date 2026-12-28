@@ -1,0 +1,525 @@
+fl1    b161 vs andante_continuation/vn1  refbar 3  4 notes as written          Ab5 C6 Bb5 Ab5 ~ D5 F#5 E5 D5
+fl1    b167 vs andante_continuation/vn1  refbar 2  4 notes as written          C#6 C6 Bb5 Ab5 ~ G5 F#5 E5 D5  (stepwise)
+fl1    b166 vs andante_continuation/vn1  refbar 7  4 notes backwards           Eb5 F5 G5 Ab5 ~ D5 E5 F#5 G5  (stepwise)
+fl1    b161 vs andante_continuation/vn1  refbar 7  5 notes backwards+inverted  Ab5 C6 Bb5 Ab5 G5 ~ F#5 D5 E5 F#5 G5
+fl2    b161 vs andante_continuation/vn1  refbar 3  4 notes as written          Ab5 C6 Bb5 Ab5 ~ D5 F#5 E5 D5
+fl2    b161 vs andante_continuation/vn1  refbar 7  5 notes backwards+inverted  Ab5 C6 Bb5 Ab5 G5 ~ F#5 D5 E5 F#5 G5
+ob1    b143 vs andante_continuation/vn1  refbar 2  4 notes as written          Ab5 G5 F5 Eb5 ~ G5 F#5 E5 D5  (stepwise)
+ob1    b142 vs andante_continuation/vn1  refbar 7  4 notes backwards           Bb4 C5 D5 Eb5 ~ D5 E5 F#5 G5  (stepwise)
+cl1    b147 vs andante_continuation/vn1  refbar 2  4 notes as written          C#5 C5 Bb4 Ab4 ~ G5 F#5 E5 D5  (stepwise)
+cl1    b167 vs andante_continuation/vn1  refbar 2  4 notes as written          C#5 C5 Bb4 Ab4 ~ G5 F#5 E5 D5  (stepwise)
+cl1    b142 vs andante_continuation/vn1  refbar 1  4 notes inverted            G4 Ab4 Bb4 G4 ~ G5 F#5 E5 G5
+cl1    b145 vs andante_continuation/vn1  refbar 3  4 notes inverted            G4 Eb4 F4 G4 ~ D5 F#5 E5 D5
+cl1    b145 vs andante_continuation/vn1  refbar 7  5 notes backwards           G4 Eb4 F4 G4 Ab4 ~ F#5 D5 E5 F#5 G5
+cl1    b166 vs andante_continuation/vn1  refbar 7  4 notes backwards           Eb4 F4 G4 Ab4 ~ D5 E5 F#5 G5  (stepwise)
+fg1    b146 vs andante_continuation/vn1  refbar 2  5 notes as written          C4 Bb3 Ab3 C4 Bb3 ~ F#5 E5 D5 F#5 E5
+fg1    b120 vs andante_continuation/vn1  refbar 3  4 notes inverted            C4 Ab3 Bb3 C4 ~ D5 F#5 E5 D5
+fg1    b124 vs andante_continuation/vn1  refbar 1  4 notes inverted            Bb3 C4 C#4 Eb4 ~ A5 G5 F#5 E5  (stepwise)
+fg1    b130 vs andante_continuation/vn1  refbar 2  4 notes inverted            G3 Ab3 Bb3 C4 ~ G5 F#5 E5 D5  (stepwise)
+fg1    b120 vs andante_continuation/vn1  refbar 7  5 notes backwards           C4 Ab3 Bb3 C4 C#4 ~ F#5 D5 E5 F#5 G5
+fg1    b124 vs andante_continuation/vn1  refbar 6  4 notes backwards           Bb3 C4 C#4 Eb4 ~ E5 F#5 G5 A5  (stepwise)
+fg1    b146 vs andante_continuation/vn1  refbar 7  5 notes backwards+inverted  C4 Bb3 Ab3 C4 Bb3 ~ D5 E5 F#5 D5 E5
+fg1    b157 vs andante_continuation/vn1  refbar 7  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ D5 E5 F#5 G5  (stepwise)
+fg2    b120 vs andante_continuation/vn1  refbar 3  4 notes as written          Eb3 G3 F3 Eb3 ~ D5 F#5 E5 D5
+fg2    b156 vs andante_continuation/vn1  refbar 2  6 notes inverted            C3 C#3 Eb3 F3 C#3 Eb3 ~ G5 F#5 E5 D5 F#5 E5
+fg2    b157 vs andante_continuation/vn1  refbar 7  5 notes backwards           C#3 Eb3 F3 C#3 Eb3 ~ D5 E5 F#5 D5 E5
+fg2    b120 vs andante_continuation/vn1  refbar 7  4 notes backwards+inverted  Eb3 G3 F3 Eb3 ~ F#5 D5 E5 F#5
+fg2    b128 vs andante_continuation/vn1  refbar 6  4 notes backwards+inverted  C3 Eb3 C#3 C3 ~ G5 E5 F#5 G5
+hn1    b157 vs andante_continuation/vn1  refbar 7  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ D5 E5 F#5 G5  (stepwise)
+hn2    b135 vs andante_continuation/vn1  refbar 1  4 notes inverted            F3 G3 Ab3 Bb3 ~ A5 G5 F#5 E5  (stepwise)
+hn2    b134 vs andante_continuation/vn1  refbar 6  5 notes backwards           Ab3 F3 G3 Ab3 Bb3 ~ G5 E5 F#5 G5 A5
+vn1    b161 vs andante_continuation/vn1  refbar 3  4 notes as written          Ab5 C6 Bb5 Ab5 ~ D5 F#5 E5 D5
+vn1    b120 vs andante_continuation/vn1  refbar 2  4 notes inverted            Eb5 C5 C#5 Eb5 ~ E5 G5 F#5 E5
+vn1    b152 vs andante_continuation/vn1  refbar 7  4 notes backwards           Bb4 C5 D5 Eb5 ~ D5 E5 F#5 G5  (stepwise)
+vn1    b155 vs andante_continuation/vn1  refbar 7  4 notes backwards+inverted  F6 Eb6 C#6 C6 ~ D5 E5 F#5 G5  (stepwise)
+vn1    b161 vs andante_continuation/vn1  refbar 7  5 notes backwards+inverted  Ab5 C6 Bb5 Ab5 G5 ~ F#5 D5 E5 F#5 G5
+vn2    b161 vs andante_continuation/vn1  refbar 3  4 notes as written          Ab4 C5 Bb4 Ab4 ~ D5 F#5 E5 D5
+vn2    b152 vs andante_continuation/vn1  refbar 7  4 notes backwards           Bb3 C4 D4 Eb4 ~ D5 E5 F#5 G5  (stepwise)
+vn2    b155 vs andante_continuation/vn1  refbar 7  4 notes backwards+inverted  F5 Eb5 C#5 C5 ~ D5 E5 F#5 G5  (stepwise)
+vn2    b161 vs andante_continuation/vn1  refbar 7  5 notes backwards+inverted  Ab4 C5 Bb4 Ab4 G4 ~ F#5 D5 E5 F#5 G5
+va     b122 vs andante_continuation/vn1  refbar 3  4 notes as written          Ab4 C5 Bb4 Ab4 ~ D5 F#5 E5 D5
+va     b124 vs andante_continuation/vn1  refbar 2  4 notes inverted            F4 G4 Eb4 F4 ~ E5 D5 F#5 E5
+va     b124 vs andante_continuation/vn1  refbar 7  4 notes backwards           F4 G4 Eb4 F4 ~ E5 F#5 D5 E5
+va     b135 vs andante_continuation/vn1  refbar 6  4 notes backwards           Bb3 C4 C#4 Bb3 ~ E5 F#5 G5 E5
+va     b152 vs andante_continuation/vn1  refbar 7  4 notes backwards           Bb3 C4 D4 Eb4 ~ D5 E5 F#5 G5  (stepwise)
+va     b122 vs andante_continuation/vn1  refbar 7  4 notes backwards+inverted  Ab4 C5 Bb4 Ab4 ~ F#5 D5 E5 F#5
+vc     b122 vs andante_continuation/vn1  refbar 3  4 notes as written          Ab4 C5 Bb4 Ab4 ~ D5 F#5 E5 D5
+vc     b126 vs andante_continuation/vn1  refbar 1  4 notes as written          Eb4 C#4 C4 Bb3 ~ A5 G5 F#5 E5  (stepwise)
+vc     b122 vs andante_continuation/vn1  refbar 7  4 notes backwards+inverted  Ab4 C5 Bb4 Ab4 ~ F#5 D5 E5 F#5
+vc     b126 vs andante_continuation/vn1  refbar 6  4 notes backwards+inverted  Eb4 C#4 C4 Bb3 ~ E5 F#5 G5 A5  (stepwise)
+vc     b157 vs andante_continuation/vn1  refbar 7  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ D5 E5 F#5 G5  (stepwise)
+cb     b156 vs andante_continuation/vn1  refbar 2  6 notes inverted            C2 C#2 Eb2 F2 C#2 Eb2 ~ G5 F#5 E5 D5 F#5 E5
+cb     b117 vs andante_continuation/vn1  refbar 6  4 notes backwards           Eb2 C2 D2 Eb2 ~ G5 E5 F#5 G5
+cb     b157 vs andante_continuation/vn1  refbar 7  5 notes backwards           C#2 Eb2 F2 C#2 Eb2 ~ D5 E5 F#5 D5 E5
+cbpz   b128 vs andante_continuation/vn1  refbar 6  4 notes backwards+inverted  C2 Eb2 C#2 C2 ~ G5 E5 F#5 G5
+fl1    b161 vs andante_continuation/vc   refbar 3  4 notes as written          Ab5 C6 Bb5 Ab5 ~ D4 F#4 E4 D4
+fl1    b167 vs andante_continuation/vc   refbar 2  4 notes as written          C#6 C6 Bb5 Ab5 ~ G4 F#4 E4 D4  (stepwise)
+fl1    b166 vs andante_continuation/vc   refbar 7  4 notes backwards           Eb5 F5 G5 Ab5 ~ D4 E4 F#4 G4  (stepwise)
+fl1    b161 vs andante_continuation/vc   refbar 7  5 notes backwards+inverted  Ab5 C6 Bb5 Ab5 G5 ~ F#4 D4 E4 F#4 G4
+fl2    b161 vs andante_continuation/vc   refbar 3  4 notes as written          Ab5 C6 Bb5 Ab5 ~ D4 F#4 E4 D4
+fl2    b161 vs andante_continuation/vc   refbar 7  5 notes backwards+inverted  Ab5 C6 Bb5 Ab5 G5 ~ F#4 D4 E4 F#4 G4
+ob1    b143 vs andante_continuation/vc   refbar 2  4 notes as written          Ab5 G5 F5 Eb5 ~ G4 F#4 E4 D4  (stepwise)
+ob1    b142 vs andante_continuation/vc   refbar 7  4 notes backwards           Bb4 C5 D5 Eb5 ~ D4 E4 F#4 G4  (stepwise)
+cl1    b147 vs andante_continuation/vc   refbar 2  4 notes as written          C#5 C5 Bb4 Ab4 ~ G4 F#4 E4 D4  (stepwise)
+cl1    b167 vs andante_continuation/vc   refbar 2  4 notes as written          C#5 C5 Bb4 Ab4 ~ G4 F#4 E4 D4  (stepwise)
+cl1    b142 vs andante_continuation/vc   refbar 1  4 notes inverted            G4 Ab4 Bb4 G4 ~ G4 F#4 E4 G4
+cl1    b145 vs andante_continuation/vc   refbar 3  4 notes inverted            G4 Eb4 F4 G4 ~ D4 F#4 E4 D4
+cl1    b145 vs andante_continuation/vc   refbar 7  5 notes backwards           G4 Eb4 F4 G4 Ab4 ~ F#4 D4 E4 F#4 G4
+cl1    b166 vs andante_continuation/vc   refbar 7  4 notes backwards           Eb4 F4 G4 Ab4 ~ D4 E4 F#4 G4  (stepwise)
+fg1    b146 vs andante_continuation/vc   refbar 2  5 notes as written          C4 Bb3 Ab3 C4 Bb3 ~ F#4 E4 D4 F#4 E4
+fg1    b120 vs andante_continuation/vc   refbar 3  4 notes inverted            C4 Ab3 Bb3 C4 ~ D4 F#4 E4 D4
+fg1    b124 vs andante_continuation/vc   refbar 1  4 notes inverted            Bb3 C4 C#4 Eb4 ~ A4 G4 F#4 E4  (stepwise)
+fg1    b130 vs andante_continuation/vc   refbar 2  4 notes inverted            G3 Ab3 Bb3 C4 ~ G4 F#4 E4 D4  (stepwise)
+fg1    b120 vs andante_continuation/vc   refbar 7  5 notes backwards           C4 Ab3 Bb3 C4 C#4 ~ F#4 D4 E4 F#4 G4
+fg1    b124 vs andante_continuation/vc   refbar 6  4 notes backwards           Bb3 C4 C#4 Eb4 ~ E4 F#4 G4 A4  (stepwise)
+fg1    b146 vs andante_continuation/vc   refbar 7  5 notes backwards+inverted  C4 Bb3 Ab3 C4 Bb3 ~ D4 E4 F#4 D4 E4
+fg1    b157 vs andante_continuation/vc   refbar 7  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ D4 E4 F#4 G4  (stepwise)
+fg2    b120 vs andante_continuation/vc   refbar 3  4 notes as written          Eb3 G3 F3 Eb3 ~ D4 F#4 E4 D4
+fg2    b156 vs andante_continuation/vc   refbar 2  6 notes inverted            C3 C#3 Eb3 F3 C#3 Eb3 ~ G4 F#4 E4 D4 F#4 E4
+fg2    b157 vs andante_continuation/vc   refbar 7  5 notes backwards           C#3 Eb3 F3 C#3 Eb3 ~ D4 E4 F#4 D4 E4
+fg2    b120 vs andante_continuation/vc   refbar 7  4 notes backwards+inverted  Eb3 G3 F3 Eb3 ~ F#4 D4 E4 F#4
+fg2    b128 vs andante_continuation/vc   refbar 6  4 notes backwards+inverted  C3 Eb3 C#3 C3 ~ G4 E4 F#4 G4
+hn1    b157 vs andante_continuation/vc   refbar 7  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ D4 E4 F#4 G4  (stepwise)
+hn2    b135 vs andante_continuation/vc   refbar 1  4 notes inverted            F3 G3 Ab3 Bb3 ~ A4 G4 F#4 E4  (stepwise)
+hn2    b134 vs andante_continuation/vc   refbar 6  5 notes backwards           Ab3 F3 G3 Ab3 Bb3 ~ G4 E4 F#4 G4 A4
+vn1    b161 vs andante_continuation/vc   refbar 3  4 notes as written          Ab5 C6 Bb5 Ab5 ~ D4 F#4 E4 D4
+vn1    b120 vs andante_continuation/vc   refbar 2  4 notes inverted            Eb5 C5 C#5 Eb5 ~ E4 G4 F#4 E4
+vn1    b152 vs andante_continuation/vc   refbar 7  4 notes backwards           Bb4 C5 D5 Eb5 ~ D4 E4 F#4 G4  (stepwise)
+vn1    b155 vs andante_continuation/vc   refbar 7  4 notes backwards+inverted  F6 Eb6 C#6 C6 ~ D4 E4 F#4 G4  (stepwise)
+vn1    b161 vs andante_continuation/vc   refbar 7  5 notes backwards+inverted  Ab5 C6 Bb5 Ab5 G5 ~ F#4 D4 E4 F#4 G4
+vn2    b161 vs andante_continuation/vc   refbar 3  4 notes as written          Ab4 C5 Bb4 Ab4 ~ D4 F#4 E4 D4
+vn2    b152 vs andante_continuation/vc   refbar 7  4 notes backwards           Bb3 C4 D4 Eb4 ~ D4 E4 F#4 G4  (stepwise)
+vn2    b155 vs andante_continuation/vc   refbar 7  4 notes backwards+inverted  F5 Eb5 C#5 C5 ~ D4 E4 F#4 G4  (stepwise)
+vn2    b161 vs andante_continuation/vc   refbar 7  5 notes backwards+inverted  Ab4 C5 Bb4 Ab4 G4 ~ F#4 D4 E4 F#4 G4
+va     b122 vs andante_continuation/vc   refbar 3  4 notes as written          Ab4 C5 Bb4 Ab4 ~ D4 F#4 E4 D4
+va     b124 vs andante_continuation/vc   refbar 2  4 notes inverted            F4 G4 Eb4 F4 ~ E4 D4 F#4 E4
+va     b124 vs andante_continuation/vc   refbar 7  4 notes backwards           F4 G4 Eb4 F4 ~ E4 F#4 D4 E4
+va     b135 vs andante_continuation/vc   refbar 6  4 notes backwards           Bb3 C4 C#4 Bb3 ~ E4 F#4 G4 E4
+va     b152 vs andante_continuation/vc   refbar 7  4 notes backwards           Bb3 C4 D4 Eb4 ~ D4 E4 F#4 G4  (stepwise)
+va     b122 vs andante_continuation/vc   refbar 7  4 notes backwards+inverted  Ab4 C5 Bb4 Ab4 ~ F#4 D4 E4 F#4
+vc     b122 vs andante_continuation/vc   refbar 3  4 notes as written          Ab4 C5 Bb4 Ab4 ~ D4 F#4 E4 D4
+vc     b126 vs andante_continuation/vc   refbar 1  4 notes as written          Eb4 C#4 C4 Bb3 ~ A4 G4 F#4 E4  (stepwise)
+vc     b122 vs andante_continuation/vc   refbar 7  4 notes backwards+inverted  Ab4 C5 Bb4 Ab4 ~ F#4 D4 E4 F#4
+vc     b126 vs andante_continuation/vc   refbar 6  4 notes backwards+inverted  Eb4 C#4 C4 Bb3 ~ E4 F#4 G4 A4  (stepwise)
+vc     b157 vs andante_continuation/vc   refbar 7  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ D4 E4 F#4 G4  (stepwise)
+cb     b156 vs andante_continuation/vc   refbar 2  6 notes inverted            C2 C#2 Eb2 F2 C#2 Eb2 ~ G4 F#4 E4 D4 F#4 E4
+cb     b117 vs andante_continuation/vc   refbar 6  4 notes backwards           Eb2 C2 D2 Eb2 ~ G4 E4 F#4 G4
+cb     b157 vs andante_continuation/vc   refbar 7  5 notes backwards           C#2 Eb2 F2 C#2 Eb2 ~ D4 E4 F#4 D4 E4
+cbpz   b128 vs andante_continuation/vc   refbar 6  4 notes backwards+inverted  C2 Eb2 C#2 C2 ~ G4 E4 F#4 G4
+cl1    b113 vs andante_first/vn1  refbar 2  4 notes as written          Eb5 Ab5 F5 Eb5 ~ A4 D5 B4 A4
+cl1    b116 vs andante_first/vn1  refbar 1  4 notes as written          Ab5 F5 Eb5 C5 ~ D5 B4 A4 F#4
+cl1    b116 vs andante_first/vn1  refbar 2  4 notes backwards+inverted  Ab5 F5 Eb5 C5 ~ F#4 A4 B4 D5
+fg2    b124 vs andante_first/vn1  refbar 2  4 notes as written          F3 Eb3 C3 Eb3 ~ B4 A4 F#4 A4
+vn1    b131 vs andante_first/vn1  refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#5 E5 D5 B4
+vn1    b132 vs andante_first/vn1  refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B4 A4 F#4 A4
+vn2    b131 vs andante_first/vn1  refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#5 E5 D5 B4
+vn2    b132 vs andante_first/vn1  refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B4 A4 F#4 A4
+va     b123 vs andante_first/vn1  refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#5 E5 D5 B4
+va     b126 vs andante_first/vn1  refbar 3  4 notes backwards           Eb4 F4 Ab4 Eb4 ~ A4 B4 D5 A4
+va     b138 vs andante_first/vn1  refbar 2  4 notes backwards           C#4 Bb3 C#4 Eb4 ~ A4 F#4 A4 B4
+va     b154 vs andante_first/vn1  refbar 2  4 notes backwards           Ab4 F4 Ab4 Bb4 ~ A4 F#4 A4 B4
+vc     b123 vs andante_first/vn1  refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#5 E5 D5 B4
+vc     b128 vs andante_first/vn1  refbar 1  4 notes as written          F4 Eb4 C#4 Bb3 ~ F#5 E5 D5 B4
+vc     b132 vs andante_first/vn1  refbar 1  5 notes as written          Ab4 F4 Eb4 C4 Eb4 ~ D5 B4 A4 F#4 A4
+vc     b132 vs andante_first/vn1  refbar 2  4 notes backwards+inverted  Ab4 F4 Eb4 C4 ~ F#4 A4 B4 D5
+cl1    b113 vs andante_first/vc   refbar 2  4 notes as written          Eb5 Ab5 F5 Eb5 ~ A3 D4 B3 A3
+cl1    b116 vs andante_first/vc   refbar 1  4 notes as written          Ab5 F5 Eb5 C5 ~ D4 B3 A3 F#3
+cl1    b116 vs andante_first/vc   refbar 2  4 notes backwards+inverted  Ab5 F5 Eb5 C5 ~ F#3 A3 B3 D4
+fg2    b124 vs andante_first/vc   refbar 2  4 notes as written          F3 Eb3 C3 Eb3 ~ B3 A3 F#3 A3
+vn1    b131 vs andante_first/vc   refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#4 E4 D4 B3
+vn1    b132 vs andante_first/vc   refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B3 A3 F#3 A3
+vn2    b131 vs andante_first/vc   refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#4 E4 D4 B3
+vn2    b132 vs andante_first/vc   refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B3 A3 F#3 A3
+va     b123 vs andante_first/vc   refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#4 E4 D4 B3
+va     b126 vs andante_first/vc   refbar 3  4 notes backwards           Eb4 F4 Ab4 Eb4 ~ A3 B3 D4 A3
+va     b138 vs andante_first/vc   refbar 2  4 notes backwards           C#4 Bb3 C#4 Eb4 ~ A3 F#3 A3 B3
+va     b154 vs andante_first/vc   refbar 2  4 notes backwards           Ab4 F4 Ab4 Bb4 ~ A3 F#3 A3 B3
+vc     b123 vs andante_first/vc   refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#4 E4 D4 B3
+vc     b128 vs andante_first/vc   refbar 1  4 notes as written          F4 Eb4 C#4 Bb3 ~ F#4 E4 D4 B3
+vc     b132 vs andante_first/vc   refbar 1  5 notes as written          Ab4 F4 Eb4 C4 Eb4 ~ D4 B3 A3 F#3 A3
+vc     b132 vs andante_first/vc   refbar 2  4 notes backwards+inverted  Ab4 F4 Eb4 C4 ~ F#3 A3 B3 D4
+cl1    b113 vs andante_return/vn1  refbar 2  4 notes as written          Eb5 Ab5 F5 Eb5 ~ A5 D6 B5 A5
+cl1    b116 vs andante_return/vn1  refbar 1  4 notes as written          Ab5 F5 Eb5 C5 ~ D6 B5 A5 F#5
+cl1    b116 vs andante_return/vn1  refbar 2  4 notes backwards+inverted  Ab5 F5 Eb5 C5 ~ F#5 A5 B5 D6
+fg2    b124 vs andante_return/vn1  refbar 2  4 notes as written          F3 Eb3 C3 Eb3 ~ B5 A5 F#5 A5
+vn1    b131 vs andante_return/vn1  refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#6 E6 D6 B5
+vn1    b132 vs andante_return/vn1  refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B5 A5 F#5 A5
+vn2    b131 vs andante_return/vn1  refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#6 E6 D6 B5
+vn2    b132 vs andante_return/vn1  refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B5 A5 F#5 A5
+va     b123 vs andante_return/vn1  refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#6 E6 D6 B5
+va     b126 vs andante_return/vn1  refbar 3  4 notes backwards           Eb4 F4 Ab4 Eb4 ~ A5 B5 D6 A5
+va     b138 vs andante_return/vn1  refbar 2  4 notes backwards           C#4 Bb3 C#4 Eb4 ~ A5 F#5 A5 B5
+va     b154 vs andante_return/vn1  refbar 2  4 notes backwards           Ab4 F4 Ab4 Bb4 ~ A5 F#5 A5 B5
+vc     b123 vs andante_return/vn1  refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#6 E6 D6 B5
+vc     b128 vs andante_return/vn1  refbar 1  4 notes as written          F4 Eb4 C#4 Bb3 ~ F#6 E6 D6 B5
+vc     b132 vs andante_return/vn1  refbar 1  5 notes as written          Ab4 F4 Eb4 C4 Eb4 ~ D6 B5 A5 F#5 A5
+vc     b132 vs andante_return/vn1  refbar 2  4 notes backwards+inverted  Ab4 F4 Eb4 C4 ~ F#5 A5 B5 D6
+cl1    b113 vs andante_return/vn2  refbar 2  4 notes as written          Eb5 Ab5 F5 Eb5 ~ A4 D5 B4 A4
+cl1    b116 vs andante_return/vn2  refbar 1  4 notes as written          Ab5 F5 Eb5 C5 ~ D5 B4 A4 F#4
+cl1    b116 vs andante_return/vn2  refbar 2  4 notes backwards+inverted  Ab5 F5 Eb5 C5 ~ F#4 A4 B4 D5
+fg2    b124 vs andante_return/vn2  refbar 2  4 notes as written          F3 Eb3 C3 Eb3 ~ B4 A4 F#4 A4
+vn1    b131 vs andante_return/vn2  refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#5 E5 D5 B4
+vn1    b132 vs andante_return/vn2  refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B4 A4 F#4 A4
+vn2    b131 vs andante_return/vn2  refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#5 E5 D5 B4
+vn2    b132 vs andante_return/vn2  refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B4 A4 F#4 A4
+va     b123 vs andante_return/vn2  refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#5 E5 D5 B4
+va     b126 vs andante_return/vn2  refbar 3  4 notes backwards           Eb4 F4 Ab4 Eb4 ~ A4 B4 D5 A4
+va     b138 vs andante_return/vn2  refbar 2  4 notes backwards           C#4 Bb3 C#4 Eb4 ~ A4 F#4 A4 B4
+va     b154 vs andante_return/vn2  refbar 2  4 notes backwards           Ab4 F4 Ab4 Bb4 ~ A4 F#4 A4 B4
+vc     b123 vs andante_return/vn2  refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#5 E5 D5 B4
+vc     b128 vs andante_return/vn2  refbar 1  4 notes as written          F4 Eb4 C#4 Bb3 ~ F#5 E5 D5 B4
+vc     b132 vs andante_return/vn2  refbar 1  5 notes as written          Ab4 F4 Eb4 C4 Eb4 ~ D5 B4 A4 F#4 A4
+vc     b132 vs andante_return/vn2  refbar 2  4 notes backwards+inverted  Ab4 F4 Eb4 C4 ~ F#4 A4 B4 D5
+cl1    b113 vs andante_return/va   refbar 2  4 notes as written          Eb5 Ab5 F5 Eb5 ~ A3 D4 B3 A3
+cl1    b116 vs andante_return/va   refbar 1  4 notes as written          Ab5 F5 Eb5 C5 ~ D4 B3 A3 F#3
+cl1    b116 vs andante_return/va   refbar 2  4 notes backwards+inverted  Ab5 F5 Eb5 C5 ~ F#3 A3 B3 D4
+fg2    b124 vs andante_return/va   refbar 2  4 notes as written          F3 Eb3 C3 Eb3 ~ B3 A3 F#3 A3
+vn1    b131 vs andante_return/va   refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#4 E4 D4 B3
+vn1    b132 vs andante_return/va   refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B3 A3 F#3 A3
+vn2    b131 vs andante_return/va   refbar 1  4 notes as written          G5 F5 Eb5 C5 ~ F#4 E4 D4 B3
+vn2    b132 vs andante_return/va   refbar 2  4 notes as written          F5 Eb5 C5 Eb5 ~ B3 A3 F#3 A3
+va     b123 vs andante_return/va   refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#4 E4 D4 B3
+va     b126 vs andante_return/va   refbar 3  4 notes backwards           Eb4 F4 Ab4 Eb4 ~ A3 B3 D4 A3
+va     b138 vs andante_return/va   refbar 2  4 notes backwards           C#4 Bb3 C#4 Eb4 ~ A3 F#3 A3 B3
+va     b154 vs andante_return/va   refbar 2  4 notes backwards           Ab4 F4 Ab4 Bb4 ~ A3 F#3 A3 B3
+vc     b123 vs andante_return/va   refbar 1  4 notes as written          C5 Bb4 Ab4 F4 ~ F#4 E4 D4 B3
+vc     b128 vs andante_return/va   refbar 1  4 notes as written          F4 Eb4 C#4 Bb3 ~ F#4 E4 D4 B3
+vc     b132 vs andante_return/va   refbar 1  5 notes as written          Ab4 F4 Eb4 C4 Eb4 ~ D4 B3 A3 F#3 A3
+vc     b132 vs andante_return/va   refbar 2  4 notes backwards+inverted  Ab4 F4 Eb4 C4 ~ F#3 A3 B3 D4
+fl1    b162 vs moderato_mosso/fl1  refbar 5  4 notes as written          C6 Bb5 Ab5 G5 ~ F#6 E6 D6 C#6  (stepwise)
+fl1    b166 vs moderato_mosso/fl1  refbar 1  4 notes as written          Eb5 F5 G5 Ab5 ~ A4 B4 C#5 D5  (stepwise)
+fl1    b167 vs moderato_mosso/fl1  refbar 6  4 notes as written          C#6 C6 Bb5 Ab5 ~ D6 C#6 B5 A5  (stepwise)
+fl1    b162 vs moderato_mosso/fl1  refbar 1  4 notes inverted            C6 Bb5 Ab5 G5 ~ A4 B4 C#5 D5  (stepwise)
+fl1    b166 vs moderato_mosso/fl1  refbar 5  4 notes inverted            Eb5 F5 G5 Ab5 ~ F#6 E6 D6 C#6  (stepwise)
+fl1    b167 vs moderato_mosso/fl1  refbar 1  4 notes inverted            C#6 C6 Bb5 Ab5 ~ C#5 D5 E5 F#5  (stepwise)
+fl1    b162 vs moderato_mosso/fl1  refbar 3  4 notes backwards           C6 Bb5 Ab5 G5 ~ B5 A5 G5 F#5  (stepwise)
+fl1    b166 vs moderato_mosso/fl1  refbar 8  4 notes backwards           Eb5 F5 G5 Ab5 ~ A5 B5 C#6 D6  (stepwise)
+fl1    b167 vs moderato_mosso/fl1  refbar 3  4 notes backwards           C#6 C6 Bb5 Ab5 ~ D6 C#6 B5 A5  (stepwise)
+fl1    b162 vs moderato_mosso/fl1  refbar 8  4 notes backwards+inverted  C6 Bb5 Ab5 G5 ~ A5 B5 C#6 D6  (stepwise)
+fl1    b164 vs moderato_mosso/fl1  refbar 2  5 notes backwards+inverted  Ab5 Eb5 F5 G5 Ab5 ~ F#5 B5 A5 G5 F#5
+fl1    b166 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  Eb5 F5 G5 Ab5 ~ B5 A5 G5 F#5  (stepwise)
+fl1    b167 vs moderato_mosso/fl1  refbar 7  4 notes backwards+inverted  C#6 C6 Bb5 Ab5 ~ C#6 D6 E6 F#6  (stepwise)
+fl2    b162 vs moderato_mosso/fl1  refbar 5  4 notes as written          C6 Bb5 Ab5 G5 ~ F#6 E6 D6 C#6  (stepwise)
+fl2    b162 vs moderato_mosso/fl1  refbar 1  4 notes inverted            C6 Bb5 Ab5 G5 ~ A4 B4 C#5 D5  (stepwise)
+fl2    b162 vs moderato_mosso/fl1  refbar 3  4 notes backwards           C6 Bb5 Ab5 G5 ~ B5 A5 G5 F#5  (stepwise)
+fl2    b162 vs moderato_mosso/fl1  refbar 8  4 notes backwards+inverted  C6 Bb5 Ab5 G5 ~ A5 B5 C#6 D6  (stepwise)
+ob1    b142 vs moderato_mosso/fl1  refbar 1  4 notes as written          Bb4 C5 D5 Eb5 ~ A4 B4 C#5 D5  (stepwise)
+ob1    b143 vs moderato_mosso/fl1  refbar 6  4 notes as written          Ab5 G5 F5 Eb5 ~ D6 C#6 B5 A5  (stepwise)
+ob1    b142 vs moderato_mosso/fl1  refbar 5  4 notes inverted            Bb4 C5 D5 Eb5 ~ F#6 E6 D6 C#6  (stepwise)
+ob1    b143 vs moderato_mosso/fl1  refbar 1  4 notes inverted            Ab5 G5 F5 Eb5 ~ C#5 D5 E5 F#5  (stepwise)
+ob1    b142 vs moderato_mosso/fl1  refbar 8  4 notes backwards           Bb4 C5 D5 Eb5 ~ A5 B5 C#6 D6  (stepwise)
+ob1    b143 vs moderato_mosso/fl1  refbar 3  4 notes backwards           Ab5 G5 F5 Eb5 ~ D6 C#6 B5 A5  (stepwise)
+ob1    b142 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  Bb4 C5 D5 Eb5 ~ B5 A5 G5 F#5  (stepwise)
+ob1    b143 vs moderato_mosso/fl1  refbar 7  4 notes backwards+inverted  Ab5 G5 F5 Eb5 ~ C#6 D6 E6 F#6  (stepwise)
+cl1    b142 vs moderato_mosso/fl1  refbar 3  5 notes as written          G4 Ab4 Bb4 G4 Eb4 ~ C#6 D6 E6 C#6 A5
+cl1    b146 vs moderato_mosso/fl1  refbar 1  4 notes as written          Eb4 F4 G4 Ab4 ~ A4 B4 C#5 D5  (stepwise)
+cl1    b147 vs moderato_mosso/fl1  refbar 6  4 notes as written          C#5 C5 Bb4 Ab4 ~ D6 C#6 B5 A5  (stepwise)
+cl1    b166 vs moderato_mosso/fl1  refbar 1  4 notes as written          Eb4 F4 G4 Ab4 ~ A4 B4 C#5 D5  (stepwise)
+cl1    b167 vs moderato_mosso/fl1  refbar 6  4 notes as written          C#5 C5 Bb4 Ab4 ~ D6 C#6 B5 A5  (stepwise)
+cl1    b146 vs moderato_mosso/fl1  refbar 5  4 notes inverted            Eb4 F4 G4 Ab4 ~ F#6 E6 D6 C#6  (stepwise)
+cl1    b147 vs moderato_mosso/fl1  refbar 1  4 notes inverted            C#5 C5 Bb4 Ab4 ~ C#5 D5 E5 F#5  (stepwise)
+cl1    b147 vs moderato_mosso/fl1  refbar 1  5 notes inverted            C#5 C5 Bb4 Ab4 C#5 ~ F#5 G5 A5 B5 F#5
+cl1    b166 vs moderato_mosso/fl1  refbar 5  4 notes inverted            Eb4 F4 G4 Ab4 ~ F#6 E6 D6 C#6  (stepwise)
+cl1    b167 vs moderato_mosso/fl1  refbar 1  4 notes inverted            C#5 C5 Bb4 Ab4 ~ C#5 D5 E5 F#5  (stepwise)
+cl1    b146 vs moderato_mosso/fl1  refbar 8  4 notes backwards           Eb4 F4 G4 Ab4 ~ A5 B5 C#6 D6  (stepwise)
+cl1    b147 vs moderato_mosso/fl1  refbar 3  4 notes backwards           C#5 C5 Bb4 Ab4 ~ D6 C#6 B5 A5  (stepwise)
+cl1    b163 vs moderato_mosso/fl1  refbar 3  4 notes backwards           Bb4 Ab4 Eb4 F4 ~ F#5 E5 B4 C#5
+cl1    b166 vs moderato_mosso/fl1  refbar 8  4 notes backwards           Eb4 F4 G4 Ab4 ~ A5 B5 C#6 D6  (stepwise)
+cl1    b167 vs moderato_mosso/fl1  refbar 3  4 notes backwards           C#5 C5 Bb4 Ab4 ~ D6 C#6 B5 A5  (stepwise)
+cl1    b146 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  Eb4 F4 G4 Ab4 ~ B5 A5 G5 F#5  (stepwise)
+cl1    b147 vs moderato_mosso/fl1  refbar 7  4 notes backwards+inverted  C#5 C5 Bb4 Ab4 ~ C#6 D6 E6 F#6  (stepwise)
+cl1    b164 vs moderato_mosso/fl1  refbar 2  5 notes backwards+inverted  Ab4 Eb4 F4 G4 Ab4 ~ F#5 B5 A5 G5 F#5
+cl1    b166 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  Eb4 F4 G4 Ab4 ~ B5 A5 G5 F#5  (stepwise)
+cl1    b167 vs moderato_mosso/fl1  refbar 7  4 notes backwards+inverted  C#5 C5 Bb4 Ab4 ~ C#6 D6 E6 F#6  (stepwise)
+fg1    b122 vs moderato_mosso/fl1  refbar 1  5 notes as written          Ab3 Bb3 C4 C#4 Eb4 ~ A4 B4 C#5 D5 E5  (stepwise)
+fg1    b124 vs moderato_mosso/fl1  refbar 3  4 notes as written          Bb3 C4 C#4 Eb4 ~ E5 F#5 G5 A5  (stepwise)
+fg1    b130 vs moderato_mosso/fl1  refbar 1  4 notes as written          G3 Ab3 Bb3 C4 ~ C#5 D5 E5 F#5  (stepwise)
+fg1    b157 vs moderato_mosso/fl1  refbar 5  4 notes as written          F4 Eb4 C#4 C4 ~ F#6 E6 D6 C#6  (stepwise)
+fg1    b122 vs moderato_mosso/fl1  refbar 5  5 notes inverted            Ab3 Bb3 C4 C#4 Eb4 ~ F#6 E6 D6 C#6 B5  (stepwise)
+fg1    b130 vs moderato_mosso/fl1  refbar 6  4 notes inverted            G3 Ab3 Bb3 C4 ~ D6 C#6 B5 A5  (stepwise)
+fg1    b157 vs moderato_mosso/fl1  refbar 1  4 notes inverted            F4 Eb4 C#4 C4 ~ A4 B4 C#5 D5  (stepwise)
+fg1    b122 vs moderato_mosso/fl1  refbar 8  5 notes backwards           Ab3 Bb3 C4 C#4 Eb4 ~ A5 B5 C#6 D6 E6  (stepwise)
+fg1    b130 vs moderato_mosso/fl1  refbar 7  4 notes backwards           G3 Ab3 Bb3 C4 ~ C#6 D6 E6 F#6  (stepwise)
+fg1    b157 vs moderato_mosso/fl1  refbar 3  4 notes backwards           F4 Eb4 C#4 C4 ~ B5 A5 G5 F#5  (stepwise)
+fg1    b122 vs moderato_mosso/fl1  refbar 3  5 notes backwards+inverted  Ab3 Bb3 C4 C#4 Eb4 ~ B5 A5 G5 F#5 E5  (stepwise)
+fg1    b124 vs moderato_mosso/fl1  refbar 4  4 notes backwards+inverted  Bb3 C4 C#4 Eb4 ~ E6 D6 C#6 B5  (stepwise)
+fg1    b130 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  G3 Ab3 Bb3 C4 ~ D6 C#6 B5 A5  (stepwise)
+fg1    b157 vs moderato_mosso/fl1  refbar 8  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ A5 B5 C#6 D6  (stepwise)
+fg2    b156 vs moderato_mosso/fl1  refbar 1  4 notes as written          C3 C#3 Eb3 F3 ~ C#5 D5 E5 F#5  (stepwise)
+fg2    b156 vs moderato_mosso/fl1  refbar 6  4 notes inverted            C3 C#3 Eb3 F3 ~ D6 C#6 B5 A5  (stepwise)
+fg2    b128 vs moderato_mosso/fl1  refbar 4  4 notes backwards           C3 Eb3 C#3 C3 ~ C#6 E6 D6 C#6
+fg2    b156 vs moderato_mosso/fl1  refbar 7  4 notes backwards           C3 C#3 Eb3 F3 ~ C#6 D6 E6 F#6  (stepwise)
+fg2    b156 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  C3 C#3 Eb3 F3 ~ D6 C#6 B5 A5  (stepwise)
+hn1    b157 vs moderato_mosso/fl1  refbar 5  4 notes as written          F4 Eb4 C#4 C4 ~ F#6 E6 D6 C#6  (stepwise)
+hn1    b157 vs moderato_mosso/fl1  refbar 1  4 notes inverted            F4 Eb4 C#4 C4 ~ A4 B4 C#5 D5  (stepwise)
+hn1    b157 vs moderato_mosso/fl1  refbar 3  4 notes backwards           F4 Eb4 C#4 C4 ~ B5 A5 G5 F#5  (stepwise)
+hn1    b157 vs moderato_mosso/fl1  refbar 8  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ A5 B5 C#6 D6  (stepwise)
+hn2    b135 vs moderato_mosso/fl1  refbar 1  4 notes as written          F3 G3 Ab3 Bb3 ~ B4 C#5 D5 E5  (stepwise)  LENGTHS AGREE
+hn2    b135 vs moderato_mosso/fl1  refbar 5  4 notes inverted            F3 G3 Ab3 Bb3 ~ E6 D6 C#6 B5  (stepwise)
+hn2    b135 vs moderato_mosso/fl1  refbar 7  4 notes backwards           F3 G3 Ab3 Bb3 ~ B5 C#6 D6 E6  (stepwise)
+hn2    b134 vs moderato_mosso/fl1  refbar 4  5 notes backwards+inverted  Ab3 F3 G3 Ab3 Bb3 ~ C#6 E6 D6 C#6 B5
+hn2    b135 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  F3 G3 Ab3 Bb3 ~ A5 G5 F#5 E5  (stepwise)
+hn3    b155 vs moderato_mosso/fl1  refbar 2  4 notes inverted            C#4 Eb4 Bb3 Ab3 ~ C#5 B4 E5 F#5
+vn1    b152 vs moderato_mosso/fl1  refbar 1  4 notes as written          Bb4 C5 D5 Eb5 ~ A4 B4 C#5 D5  (stepwise)
+vn1    b155 vs moderato_mosso/fl1  refbar 5  4 notes as written          F6 Eb6 C#6 C6 ~ F#6 E6 D6 C#6  (stepwise)
+vn1    b162 vs moderato_mosso/fl1  refbar 5  4 notes as written          C6 Bb5 Ab5 G5 ~ F#6 E6 D6 C#6  (stepwise)
+vn1    b152 vs moderato_mosso/fl1  refbar 5  4 notes inverted            Bb4 C5 D5 Eb5 ~ F#6 E6 D6 C#6  (stepwise)
+vn1    b155 vs moderato_mosso/fl1  refbar 1  4 notes inverted            F6 Eb6 C#6 C6 ~ A4 B4 C#5 D5  (stepwise)
+vn1    b162 vs moderato_mosso/fl1  refbar 1  4 notes inverted            C6 Bb5 Ab5 G5 ~ A4 B4 C#5 D5  (stepwise)
+vn1    b152 vs moderato_mosso/fl1  refbar 8  4 notes backwards           Bb4 C5 D5 Eb5 ~ A5 B5 C#6 D6  (stepwise)
+vn1    b152 vs moderato_mosso/fl1  refbar 2  4 notes backwards           C5 D5 Eb5 G5 ~ B4 C#5 D5 F#5
+vn1    b155 vs moderato_mosso/fl1  refbar 3  4 notes backwards           F6 Eb6 C#6 C6 ~ B5 A5 G5 F#5  (stepwise)
+vn1    b162 vs moderato_mosso/fl1  refbar 3  4 notes backwards           C6 Bb5 Ab5 G5 ~ B5 A5 G5 F#5  (stepwise)
+vn1    b152 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  Bb4 C5 D5 Eb5 ~ B5 A5 G5 F#5  (stepwise)
+vn1    b155 vs moderato_mosso/fl1  refbar 8  4 notes backwards+inverted  F6 Eb6 C#6 C6 ~ A5 B5 C#6 D6  (stepwise)
+vn1    b162 vs moderato_mosso/fl1  refbar 8  4 notes backwards+inverted  C6 Bb5 Ab5 G5 ~ A5 B5 C#6 D6  (stepwise)
+vn2    b152 vs moderato_mosso/fl1  refbar 1  4 notes as written          Bb3 C4 D4 Eb4 ~ A4 B4 C#5 D5  (stepwise)
+vn2    b155 vs moderato_mosso/fl1  refbar 5  4 notes as written          F5 Eb5 C#5 C5 ~ F#6 E6 D6 C#6  (stepwise)
+vn2    b162 vs moderato_mosso/fl1  refbar 5  4 notes as written          C5 Bb4 Ab4 G4 ~ F#6 E6 D6 C#6  (stepwise)
+vn2    b152 vs moderato_mosso/fl1  refbar 5  4 notes inverted            Bb3 C4 D4 Eb4 ~ F#6 E6 D6 C#6  (stepwise)
+vn2    b155 vs moderato_mosso/fl1  refbar 1  4 notes inverted            F5 Eb5 C#5 C5 ~ A4 B4 C#5 D5  (stepwise)
+vn2    b162 vs moderato_mosso/fl1  refbar 1  4 notes inverted            C5 Bb4 Ab4 G4 ~ A4 B4 C#5 D5  (stepwise)
+vn2    b152 vs moderato_mosso/fl1  refbar 8  4 notes backwards           Bb3 C4 D4 Eb4 ~ A5 B5 C#6 D6  (stepwise)
+vn2    b152 vs moderato_mosso/fl1  refbar 2  4 notes backwards           C4 D4 Eb4 G4 ~ B4 C#5 D5 F#5
+vn2    b155 vs moderato_mosso/fl1  refbar 3  4 notes backwards           F5 Eb5 C#5 C5 ~ B5 A5 G5 F#5  (stepwise)
+vn2    b162 vs moderato_mosso/fl1  refbar 3  4 notes backwards           C5 Bb4 Ab4 G4 ~ B5 A5 G5 F#5  (stepwise)
+vn2    b152 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  Bb3 C4 D4 Eb4 ~ B5 A5 G5 F#5  (stepwise)
+vn2    b155 vs moderato_mosso/fl1  refbar 8  4 notes backwards+inverted  F5 Eb5 C#5 C5 ~ A5 B5 C#6 D6  (stepwise)
+vn2    b162 vs moderato_mosso/fl1  refbar 8  4 notes backwards+inverted  C5 Bb4 Ab4 G4 ~ A5 B5 C#6 D6  (stepwise)
+va     b152 vs moderato_mosso/fl1  refbar 1  4 notes as written          Bb3 C4 D4 Eb4 ~ A4 B4 C#5 D5  (stepwise)
+va     b152 vs moderato_mosso/fl1  refbar 5  4 notes inverted            Bb3 C4 D4 Eb4 ~ F#6 E6 D6 C#6  (stepwise)
+va     b152 vs moderato_mosso/fl1  refbar 8  4 notes backwards           Bb3 C4 D4 Eb4 ~ A5 B5 C#6 D6  (stepwise)
+va     b152 vs moderato_mosso/fl1  refbar 2  4 notes backwards           C4 D4 Eb4 G4 ~ B4 C#5 D5 F#5
+va     b163 vs moderato_mosso/fl1  refbar 3  4 notes backwards           Bb4 Ab4 Eb4 F4 ~ F#5 E5 B4 C#5
+va     b141 vs moderato_mosso/fl1  refbar 2  5 notes backwards+inverted  Eb4 Bb3 C4 D4 Eb4 ~ F#5 B5 A5 G5 F#5
+va     b152 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  Bb3 C4 D4 Eb4 ~ B5 A5 G5 F#5  (stepwise)
+vc     b126 vs moderato_mosso/fl1  refbar 5  4 notes as written          Eb4 C#4 C4 Bb3 ~ E6 D6 C#6 B5  (stepwise)
+vc     b157 vs moderato_mosso/fl1  refbar 5  4 notes as written          F4 Eb4 C#4 C4 ~ F#6 E6 D6 C#6  (stepwise)
+vc     b126 vs moderato_mosso/fl1  refbar 1  4 notes inverted            Eb4 C#4 C4 Bb3 ~ B4 C#5 D5 E5  (stepwise)
+vc     b157 vs moderato_mosso/fl1  refbar 1  4 notes inverted            F4 Eb4 C#4 C4 ~ A4 B4 C#5 D5  (stepwise)
+vc     b126 vs moderato_mosso/fl1  refbar 4  4 notes backwards           Eb4 C#4 C4 Bb3 ~ E6 D6 C#6 B5  (stepwise)
+vc     b157 vs moderato_mosso/fl1  refbar 3  4 notes backwards           F4 Eb4 C#4 C4 ~ B5 A5 G5 F#5  (stepwise)
+vc     b126 vs moderato_mosso/fl1  refbar 7  4 notes backwards+inverted  Eb4 C#4 C4 Bb3 ~ B5 C#6 D6 E6  (stepwise)
+vc     b157 vs moderato_mosso/fl1  refbar 8  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ A5 B5 C#6 D6  (stepwise)
+cb     b122 vs moderato_mosso/fl1  refbar 2  4 notes as written          C#2 C2 Bb1 Eb2 ~ D5 C#5 B4 E5
+cb     b156 vs moderato_mosso/fl1  refbar 1  4 notes as written          C2 C#2 Eb2 F2 ~ C#5 D5 E5 F#5  (stepwise)
+cb     b156 vs moderato_mosso/fl1  refbar 6  4 notes inverted            C2 C#2 Eb2 F2 ~ D6 C#6 B5 A5  (stepwise)
+cb     b156 vs moderato_mosso/fl1  refbar 7  4 notes backwards           C2 C#2 Eb2 F2 ~ C#6 D6 E6 F#6  (stepwise)
+cb     b117 vs moderato_mosso/fl1  refbar 4  4 notes backwards+inverted  Eb2 C2 D2 Eb2 ~ C#6 E6 D6 C#6
+cb     b156 vs moderato_mosso/fl1  refbar 3  4 notes backwards+inverted  C2 C#2 Eb2 F2 ~ D6 C#6 B5 A5  (stepwise)
+cbpz   b126 vs moderato_mosso/fl1  refbar 4  5 notes backwards           Ab1 C2 Eb2 C#2 C2 ~ A5 C#6 E6 D6 C#6
+fl1    b162 vs moderato_mosso/ob1  refbar 5  4 notes as written          C6 Bb5 Ab5 G5 ~ F#5 E5 D5 C#5  (stepwise)
+fl1    b167 vs moderato_mosso/ob1  refbar 6  4 notes as written          C#6 C6 Bb5 Ab5 ~ D5 C#5 B4 A4  (stepwise)
+fl1    b166 vs moderato_mosso/ob1  refbar 5  4 notes inverted            Eb5 F5 G5 Ab5 ~ F#5 E5 D5 C#5  (stepwise)
+fl1    b166 vs moderato_mosso/ob1  refbar 8  4 notes backwards           Eb5 F5 G5 Ab5 ~ A4 B4 C#5 D5  (stepwise)
+fl1    b162 vs moderato_mosso/ob1  refbar 8  4 notes backwards+inverted  C6 Bb5 Ab5 G5 ~ A4 B4 C#5 D5  (stepwise)
+fl1    b167 vs moderato_mosso/ob1  refbar 7  4 notes backwards+inverted  C#6 C6 Bb5 Ab5 ~ C#5 D5 E5 F#5  (stepwise)
+fl2    b162 vs moderato_mosso/ob1  refbar 5  4 notes as written          C6 Bb5 Ab5 G5 ~ F#5 E5 D5 C#5  (stepwise)
+fl2    b162 vs moderato_mosso/ob1  refbar 8  4 notes backwards+inverted  C6 Bb5 Ab5 G5 ~ A4 B4 C#5 D5  (stepwise)
+ob1    b143 vs moderato_mosso/ob1  refbar 6  4 notes as written          Ab5 G5 F5 Eb5 ~ D5 C#5 B4 A4  (stepwise)
+ob1    b142 vs moderato_mosso/ob1  refbar 5  4 notes inverted            Bb4 C5 D5 Eb5 ~ F#5 E5 D5 C#5  (stepwise)
+ob1    b142 vs moderato_mosso/ob1  refbar 8  4 notes backwards           Bb4 C5 D5 Eb5 ~ A4 B4 C#5 D5  (stepwise)
+ob1    b143 vs moderato_mosso/ob1  refbar 7  4 notes backwards+inverted  Ab5 G5 F5 Eb5 ~ C#5 D5 E5 F#5  (stepwise)
+cl1    b147 vs moderato_mosso/ob1  refbar 6  4 notes as written          C#5 C5 Bb4 Ab4 ~ D5 C#5 B4 A4  (stepwise)
+cl1    b167 vs moderato_mosso/ob1  refbar 6  4 notes as written          C#5 C5 Bb4 Ab4 ~ D5 C#5 B4 A4  (stepwise)
+cl1    b146 vs moderato_mosso/ob1  refbar 5  4 notes inverted            Eb4 F4 G4 Ab4 ~ F#5 E5 D5 C#5  (stepwise)
+cl1    b166 vs moderato_mosso/ob1  refbar 5  4 notes inverted            Eb4 F4 G4 Ab4 ~ F#5 E5 D5 C#5  (stepwise)
+cl1    b146 vs moderato_mosso/ob1  refbar 8  4 notes backwards           Eb4 F4 G4 Ab4 ~ A4 B4 C#5 D5  (stepwise)
+cl1    b166 vs moderato_mosso/ob1  refbar 8  4 notes backwards           Eb4 F4 G4 Ab4 ~ A4 B4 C#5 D5  (stepwise)
+cl1    b147 vs moderato_mosso/ob1  refbar 7  4 notes backwards+inverted  C#5 C5 Bb4 Ab4 ~ C#5 D5 E5 F#5  (stepwise)
+cl1    b167 vs moderato_mosso/ob1  refbar 7  4 notes backwards+inverted  C#5 C5 Bb4 Ab4 ~ C#5 D5 E5 F#5  (stepwise)
+fg1    b157 vs moderato_mosso/ob1  refbar 5  4 notes as written          F4 Eb4 C#4 C4 ~ F#5 E5 D5 C#5  (stepwise)
+fg1    b122 vs moderato_mosso/ob1  refbar 5  5 notes inverted            Ab3 Bb3 C4 C#4 Eb4 ~ F#5 E5 D5 C#5 B4  (stepwise)
+fg1    b130 vs moderato_mosso/ob1  refbar 6  4 notes inverted            G3 Ab3 Bb3 C4 ~ D5 C#5 B4 A4  (stepwise)
+fg1    b122 vs moderato_mosso/ob1  refbar 8  5 notes backwards           Ab3 Bb3 C4 C#4 Eb4 ~ A4 B4 C#5 D5 E5  (stepwise)
+fg1    b130 vs moderato_mosso/ob1  refbar 7  4 notes backwards           G3 Ab3 Bb3 C4 ~ C#5 D5 E5 F#5  (stepwise)
+fg1    b157 vs moderato_mosso/ob1  refbar 8  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ A4 B4 C#5 D5  (stepwise)
+fg2    b156 vs moderato_mosso/ob1  refbar 6  4 notes inverted            C3 C#3 Eb3 F3 ~ D5 C#5 B4 A4  (stepwise)
+fg2    b156 vs moderato_mosso/ob1  refbar 7  4 notes backwards           C3 C#3 Eb3 F3 ~ C#5 D5 E5 F#5  (stepwise)
+hn1    b157 vs moderato_mosso/ob1  refbar 5  4 notes as written          F4 Eb4 C#4 C4 ~ F#5 E5 D5 C#5  (stepwise)
+hn1    b157 vs moderato_mosso/ob1  refbar 8  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ A4 B4 C#5 D5  (stepwise)
+hn2    b135 vs moderato_mosso/ob1  refbar 5  4 notes inverted            F3 G3 Ab3 Bb3 ~ E5 D5 C#5 B4  (stepwise)
+hn2    b135 vs moderato_mosso/ob1  refbar 7  4 notes backwards           F3 G3 Ab3 Bb3 ~ B4 C#5 D5 E5  (stepwise)
+vn1    b155 vs moderato_mosso/ob1  refbar 5  4 notes as written          F6 Eb6 C#6 C6 ~ F#5 E5 D5 C#5  (stepwise)
+vn1    b162 vs moderato_mosso/ob1  refbar 5  4 notes as written          C6 Bb5 Ab5 G5 ~ F#5 E5 D5 C#5  (stepwise)
+vn1    b152 vs moderato_mosso/ob1  refbar 5  4 notes inverted            Bb4 C5 D5 Eb5 ~ F#5 E5 D5 C#5  (stepwise)
+vn1    b152 vs moderato_mosso/ob1  refbar 8  4 notes backwards           Bb4 C5 D5 Eb5 ~ A4 B4 C#5 D5  (stepwise)
+vn1    b155 vs moderato_mosso/ob1  refbar 8  4 notes backwards+inverted  F6 Eb6 C#6 C6 ~ A4 B4 C#5 D5  (stepwise)
+vn1    b162 vs moderato_mosso/ob1  refbar 8  4 notes backwards+inverted  C6 Bb5 Ab5 G5 ~ A4 B4 C#5 D5  (stepwise)
+vn2    b155 vs moderato_mosso/ob1  refbar 5  4 notes as written          F5 Eb5 C#5 C5 ~ F#5 E5 D5 C#5  (stepwise)
+vn2    b162 vs moderato_mosso/ob1  refbar 5  4 notes as written          C5 Bb4 Ab4 G4 ~ F#5 E5 D5 C#5  (stepwise)
+vn2    b152 vs moderato_mosso/ob1  refbar 5  4 notes inverted            Bb3 C4 D4 Eb4 ~ F#5 E5 D5 C#5  (stepwise)
+vn2    b152 vs moderato_mosso/ob1  refbar 8  4 notes backwards           Bb3 C4 D4 Eb4 ~ A4 B4 C#5 D5  (stepwise)
+vn2    b155 vs moderato_mosso/ob1  refbar 8  4 notes backwards+inverted  F5 Eb5 C#5 C5 ~ A4 B4 C#5 D5  (stepwise)
+vn2    b162 vs moderato_mosso/ob1  refbar 8  4 notes backwards+inverted  C5 Bb4 Ab4 G4 ~ A4 B4 C#5 D5  (stepwise)
+va     b152 vs moderato_mosso/ob1  refbar 5  4 notes inverted            Bb3 C4 D4 Eb4 ~ F#5 E5 D5 C#5  (stepwise)
+va     b152 vs moderato_mosso/ob1  refbar 8  4 notes backwards           Bb3 C4 D4 Eb4 ~ A4 B4 C#5 D5  (stepwise)
+vc     b126 vs moderato_mosso/ob1  refbar 5  4 notes as written          Eb4 C#4 C4 Bb3 ~ E5 D5 C#5 B4  (stepwise)
+vc     b157 vs moderato_mosso/ob1  refbar 5  4 notes as written          F4 Eb4 C#4 C4 ~ F#5 E5 D5 C#5  (stepwise)
+vc     b126 vs moderato_mosso/ob1  refbar 7  4 notes backwards+inverted  Eb4 C#4 C4 Bb3 ~ B4 C#5 D5 E5  (stepwise)
+vc     b157 vs moderato_mosso/ob1  refbar 8  4 notes backwards+inverted  F4 Eb4 C#4 C4 ~ A4 B4 C#5 D5  (stepwise)
+cb     b156 vs moderato_mosso/ob1  refbar 6  4 notes inverted            C2 C#2 Eb2 F2 ~ D5 C#5 B4 A4  (stepwise)
+cb     b156 vs moderato_mosso/ob1  refbar 7  4 notes backwards           C2 C#2 Eb2 F2 ~ C#5 D5 E5 F#5  (stepwise)
+fl1    b166 vs moderato_mosso/cl1  refbar 9  4 notes as written          Eb5 F5 G5 Ab5 ~ E4 F#4 Ab4 A4  (stepwise)
+fl1    b162 vs moderato_mosso/cl1  refbar 9  4 notes inverted            C6 Bb5 Ab5 G5 ~ E4 F#4 Ab4 A4  (stepwise)
+fl1    b167 vs moderato_mosso/cl1  refbar 9  4 notes inverted            C#6 C6 Bb5 Ab5 ~ Ab4 A4 B4 C#5  (stepwise)
+fl1    b162 vs moderato_mosso/cl1  refbar 11 4 notes backwards           C6 Bb5 Ab5 G5 ~ F#5 E5 D5 C#5  (stepwise)
+fl1    b167 vs moderato_mosso/cl1  refbar 11 4 notes backwards           C#6 C6 Bb5 Ab5 ~ A5 Ab5 F#5 E5  (stepwise)
+fl1    b164 vs moderato_mosso/cl1  refbar 10 5 notes backwards+inverted  Ab5 Eb5 F5 G5 Ab5 ~ C#5 F#5 E5 D5 C#5
+fl1    b166 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  Eb5 F5 G5 Ab5 ~ F#5 E5 D5 C#5  (stepwise)
+fl2    b162 vs moderato_mosso/cl1  refbar 9  4 notes inverted            C6 Bb5 Ab5 G5 ~ E4 F#4 Ab4 A4  (stepwise)
+fl2    b162 vs moderato_mosso/cl1  refbar 11 4 notes backwards           C6 Bb5 Ab5 G5 ~ F#5 E5 D5 C#5  (stepwise)
+ob1    b142 vs moderato_mosso/cl1  refbar 9  4 notes as written          Bb4 C5 D5 Eb5 ~ E4 F#4 Ab4 A4  (stepwise)
+ob1    b143 vs moderato_mosso/cl1  refbar 9  4 notes inverted            Ab5 G5 F5 Eb5 ~ Ab4 A4 B4 C#5  (stepwise)
+ob1    b143 vs moderato_mosso/cl1  refbar 11 4 notes backwards           Ab5 G5 F5 Eb5 ~ A5 Ab5 F#5 E5  (stepwise)
+ob1    b142 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  Bb4 C5 D5 Eb5 ~ F#5 E5 D5 C#5  (stepwise)
+cl1    b142 vs moderato_mosso/cl1  refbar 11 5 notes as written          G4 Ab4 Bb4 G4 Eb4 ~ Ab5 A5 B5 Ab5 E5
+cl1    b146 vs moderato_mosso/cl1  refbar 9  4 notes as written          Eb4 F4 G4 Ab4 ~ E4 F#4 Ab4 A4  (stepwise)
+cl1    b166 vs moderato_mosso/cl1  refbar 9  4 notes as written          Eb4 F4 G4 Ab4 ~ E4 F#4 Ab4 A4  (stepwise)
+cl1    b147 vs moderato_mosso/cl1  refbar 9  4 notes inverted            C#5 C5 Bb4 Ab4 ~ Ab4 A4 B4 C#5  (stepwise)
+cl1    b147 vs moderato_mosso/cl1  refbar 9  5 notes inverted            C#5 C5 Bb4 Ab4 C#5 ~ C#5 D5 E5 F#5 C#5
+cl1    b167 vs moderato_mosso/cl1  refbar 9  4 notes inverted            C#5 C5 Bb4 Ab4 ~ Ab4 A4 B4 C#5  (stepwise)
+cl1    b147 vs moderato_mosso/cl1  refbar 11 4 notes backwards           C#5 C5 Bb4 Ab4 ~ A5 Ab5 F#5 E5  (stepwise)
+cl1    b163 vs moderato_mosso/cl1  refbar 11 4 notes backwards           Bb4 Ab4 Eb4 F4 ~ C#5 B4 F#4 Ab4
+cl1    b167 vs moderato_mosso/cl1  refbar 11 4 notes backwards           C#5 C5 Bb4 Ab4 ~ A5 Ab5 F#5 E5  (stepwise)
+cl1    b146 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  Eb4 F4 G4 Ab4 ~ F#5 E5 D5 C#5  (stepwise)
+cl1    b164 vs moderato_mosso/cl1  refbar 10 5 notes backwards+inverted  Ab4 Eb4 F4 G4 Ab4 ~ C#5 F#5 E5 D5 C#5
+cl1    b166 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  Eb4 F4 G4 Ab4 ~ F#5 E5 D5 C#5  (stepwise)
+fg1    b122 vs moderato_mosso/cl1  refbar 9  5 notes as written          Ab3 Bb3 C4 C#4 Eb4 ~ E4 F#4 Ab4 A4 B4  (stepwise)
+fg1    b124 vs moderato_mosso/cl1  refbar 11 4 notes as written          Bb3 C4 C#4 Eb4 ~ B4 C#5 D5 E5  (stepwise)
+fg1    b130 vs moderato_mosso/cl1  refbar 9  4 notes as written          G3 Ab3 Bb3 C4 ~ Ab4 A4 B4 C#5  (stepwise)
+fg1    b157 vs moderato_mosso/cl1  refbar 9  4 notes inverted            F4 Eb4 C#4 C4 ~ E4 F#4 Ab4 A4  (stepwise)
+fg1    b157 vs moderato_mosso/cl1  refbar 11 4 notes backwards           F4 Eb4 C#4 C4 ~ F#5 E5 D5 C#5  (stepwise)
+fg1    b122 vs moderato_mosso/cl1  refbar 11 5 notes backwards+inverted  Ab3 Bb3 C4 C#4 Eb4 ~ F#5 E5 D5 C#5 B4  (stepwise)
+fg1    b124 vs moderato_mosso/cl1  refbar 12 4 notes backwards+inverted  Bb3 C4 C#4 Eb4 ~ B5 A5 Ab5 F#5  (stepwise)
+fg1    b130 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  G3 Ab3 Bb3 C4 ~ A5 Ab5 F#5 E5  (stepwise)
+fg2    b156 vs moderato_mosso/cl1  refbar 9  4 notes as written          C3 C#3 Eb3 F3 ~ Ab4 A4 B4 C#5  (stepwise)
+fg2    b128 vs moderato_mosso/cl1  refbar 12 4 notes backwards           C3 Eb3 C#3 C3 ~ Ab5 B5 A5 Ab5
+fg2    b156 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  C3 C#3 Eb3 F3 ~ A5 Ab5 F#5 E5  (stepwise)
+hn1    b157 vs moderato_mosso/cl1  refbar 9  4 notes inverted            F4 Eb4 C#4 C4 ~ E4 F#4 Ab4 A4  (stepwise)
+hn1    b157 vs moderato_mosso/cl1  refbar 11 4 notes backwards           F4 Eb4 C#4 C4 ~ F#5 E5 D5 C#5  (stepwise)
+hn2    b135 vs moderato_mosso/cl1  refbar 9  4 notes as written          F3 G3 Ab3 Bb3 ~ F#4 Ab4 A4 B4  (stepwise)  LENGTHS AGREE
+hn2    b134 vs moderato_mosso/cl1  refbar 12 5 notes backwards+inverted  Ab3 F3 G3 Ab3 Bb3 ~ Ab5 B5 A5 Ab5 F#5
+hn2    b135 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  F3 G3 Ab3 Bb3 ~ E5 D5 C#5 B4  (stepwise)
+hn3    b155 vs moderato_mosso/cl1  refbar 10 4 notes inverted            C#4 Eb4 Bb3 Ab3 ~ Ab4 F#4 B4 C#5
+vn1    b152 vs moderato_mosso/cl1  refbar 9  4 notes as written          Bb4 C5 D5 Eb5 ~ E4 F#4 Ab4 A4  (stepwise)
+vn1    b155 vs moderato_mosso/cl1  refbar 9  4 notes inverted            F6 Eb6 C#6 C6 ~ E4 F#4 Ab4 A4  (stepwise)
+vn1    b162 vs moderato_mosso/cl1  refbar 9  4 notes inverted            C6 Bb5 Ab5 G5 ~ E4 F#4 Ab4 A4  (stepwise)
+vn1    b152 vs moderato_mosso/cl1  refbar 10 4 notes backwards           C5 D5 Eb5 G5 ~ F#4 Ab4 A4 C#5
+vn1    b155 vs moderato_mosso/cl1  refbar 11 4 notes backwards           F6 Eb6 C#6 C6 ~ F#5 E5 D5 C#5  (stepwise)
+vn1    b162 vs moderato_mosso/cl1  refbar 11 4 notes backwards           C6 Bb5 Ab5 G5 ~ F#5 E5 D5 C#5  (stepwise)
+vn1    b152 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  Bb4 C5 D5 Eb5 ~ F#5 E5 D5 C#5  (stepwise)
+vn2    b152 vs moderato_mosso/cl1  refbar 9  4 notes as written          Bb3 C4 D4 Eb4 ~ E4 F#4 Ab4 A4  (stepwise)
+vn2    b155 vs moderato_mosso/cl1  refbar 9  4 notes inverted            F5 Eb5 C#5 C5 ~ E4 F#4 Ab4 A4  (stepwise)
+vn2    b162 vs moderato_mosso/cl1  refbar 9  4 notes inverted            C5 Bb4 Ab4 G4 ~ E4 F#4 Ab4 A4  (stepwise)
+vn2    b152 vs moderato_mosso/cl1  refbar 10 4 notes backwards           C4 D4 Eb4 G4 ~ F#4 Ab4 A4 C#5
+vn2    b155 vs moderato_mosso/cl1  refbar 11 4 notes backwards           F5 Eb5 C#5 C5 ~ F#5 E5 D5 C#5  (stepwise)
+vn2    b162 vs moderato_mosso/cl1  refbar 11 4 notes backwards           C5 Bb4 Ab4 G4 ~ F#5 E5 D5 C#5  (stepwise)
+vn2    b152 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  Bb3 C4 D4 Eb4 ~ F#5 E5 D5 C#5  (stepwise)
+va     b152 vs moderato_mosso/cl1  refbar 9  4 notes as written          Bb3 C4 D4 Eb4 ~ E4 F#4 Ab4 A4  (stepwise)
+va     b152 vs moderato_mosso/cl1  refbar 10 4 notes backwards           C4 D4 Eb4 G4 ~ F#4 Ab4 A4 C#5
+va     b163 vs moderato_mosso/cl1  refbar 11 4 notes backwards           Bb4 Ab4 Eb4 F4 ~ C#5 B4 F#4 Ab4
+va     b141 vs moderato_mosso/cl1  refbar 10 5 notes backwards+inverted  Eb4 Bb3 C4 D4 Eb4 ~ C#5 F#5 E5 D5 C#5
+va     b152 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  Bb3 C4 D4 Eb4 ~ F#5 E5 D5 C#5  (stepwise)
+vc     b126 vs moderato_mosso/cl1  refbar 9  4 notes inverted            Eb4 C#4 C4 Bb3 ~ F#4 Ab4 A4 B4  (stepwise)
+vc     b157 vs moderato_mosso/cl1  refbar 9  4 notes inverted            F4 Eb4 C#4 C4 ~ E4 F#4 Ab4 A4  (stepwise)
+vc     b126 vs moderato_mosso/cl1  refbar 12 4 notes backwards           Eb4 C#4 C4 Bb3 ~ B5 A5 Ab5 F#5  (stepwise)
+vc     b157 vs moderato_mosso/cl1  refbar 11 4 notes backwards           F4 Eb4 C#4 C4 ~ F#5 E5 D5 C#5  (stepwise)
+cb     b122 vs moderato_mosso/cl1  refbar 10 4 notes as written          C#2 C2 Bb1 Eb2 ~ A4 Ab4 F#4 B4
+cb     b156 vs moderato_mosso/cl1  refbar 9  4 notes as written          C2 C#2 Eb2 F2 ~ Ab4 A4 B4 C#5  (stepwise)
+cb     b117 vs moderato_mosso/cl1  refbar 12 4 notes backwards+inverted  Eb2 C2 D2 Eb2 ~ Ab5 B5 A5 Ab5
+cb     b156 vs moderato_mosso/cl1  refbar 11 4 notes backwards+inverted  C2 C#2 Eb2 F2 ~ A5 Ab5 F#5 E5  (stepwise)
+cbpz   b126 vs moderato_mosso/cl1  refbar 12 5 notes backwards           Ab1 C2 Eb2 C#2 C2 ~ E5 Ab5 B5 A5 Ab5
+fl1    b162 vs moderato_mosso/fg1  refbar 3  4 notes as written          C6 Bb5 Ab5 G5 ~ B3 A3 G3 F#3  (stepwise)
+fl1    b166 vs moderato_mosso/fg1  refbar 2  4 notes as written          Eb5 F5 G5 Ab5 ~ D3 E3 F#3 G3  (stepwise)
+fl1    b162 vs moderato_mosso/fg1  refbar 2  4 notes inverted            C6 Bb5 Ab5 G5 ~ D3 E3 F#3 G3  (stepwise)
+fl1    b166 vs moderato_mosso/fg1  refbar 3  4 notes inverted            Eb5 F5 G5 Ab5 ~ B3 A3 G3 F#3  (stepwise)
+fl1    b167 vs moderato_mosso/fg1  refbar 2  4 notes inverted            C#6 C6 Bb5 Ab5 ~ C#3 D3 E3 F#3  (stepwise)
+fl1    b162 vs moderato_mosso/fg1  refbar 12 4 notes backwards           C6 Bb5 Ab5 G5 ~ F#3 E3 D3 C#3  (stepwise)
+fl1    b167 vs moderato_mosso/fg1  refbar 12 4 notes backwards           C#6 C6 Bb5 Ab5 ~ A3 Ab3 F#3 E3  (stepwise)
+fl1    b166 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  Eb5 F5 G5 Ab5 ~ F#3 E3 D3 C#3  (stepwise)
+fl1    b167 vs moderato_mosso/fg1  refbar 11 4 notes backwards+inverted  C#6 C6 Bb5 Ab5 ~ C#3 D3 E3 F#3  (stepwise)
+fl2    b162 vs moderato_mosso/fg1  refbar 3  4 notes as written          C6 Bb5 Ab5 G5 ~ B3 A3 G3 F#3  (stepwise)
+fl2    b162 vs moderato_mosso/fg1  refbar 2  4 notes inverted            C6 Bb5 Ab5 G5 ~ D3 E3 F#3 G3  (stepwise)
+fl2    b162 vs moderato_mosso/fg1  refbar 12 4 notes backwards           C6 Bb5 Ab5 G5 ~ F#3 E3 D3 C#3  (stepwise)
+ob1    b142 vs moderato_mosso/fg1  refbar 2  4 notes as written          Bb4 C5 D5 Eb5 ~ D3 E3 F#3 G3  (stepwise)
+ob1    b142 vs moderato_mosso/fg1  refbar 3  4 notes inverted            Bb4 C5 D5 Eb5 ~ B3 A3 G3 F#3  (stepwise)
+ob1    b143 vs moderato_mosso/fg1  refbar 2  4 notes inverted            Ab5 G5 F5 Eb5 ~ C#3 D3 E3 F#3  (stepwise)
+ob1    b143 vs moderato_mosso/fg1  refbar 12 4 notes backwards           Ab5 G5 F5 Eb5 ~ A3 Ab3 F#3 E3  (stepwise)
+ob1    b142 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  Bb4 C5 D5 Eb5 ~ F#3 E3 D3 C#3  (stepwise)
+ob1    b143 vs moderato_mosso/fg1  refbar 11 4 notes backwards+inverted  Ab5 G5 F5 Eb5 ~ C#3 D3 E3 F#3  (stepwise)
+cl1    b146 vs moderato_mosso/fg1  refbar 2  4 notes as written          Eb4 F4 G4 Ab4 ~ D3 E3 F#3 G3  (stepwise)
+cl1    b166 vs moderato_mosso/fg1  refbar 2  4 notes as written          Eb4 F4 G4 Ab4 ~ D3 E3 F#3 G3  (stepwise)
+cl1    b146 vs moderato_mosso/fg1  refbar 3  4 notes inverted            Eb4 F4 G4 Ab4 ~ B3 A3 G3 F#3  (stepwise)
+cl1    b147 vs moderato_mosso/fg1  refbar 2  4 notes inverted            C#5 C5 Bb4 Ab4 ~ C#3 D3 E3 F#3  (stepwise)
+cl1    b166 vs moderato_mosso/fg1  refbar 3  4 notes inverted            Eb4 F4 G4 Ab4 ~ B3 A3 G3 F#3  (stepwise)
+cl1    b167 vs moderato_mosso/fg1  refbar 2  4 notes inverted            C#5 C5 Bb4 Ab4 ~ C#3 D3 E3 F#3  (stepwise)
+cl1    b147 vs moderato_mosso/fg1  refbar 12 4 notes backwards           C#5 C5 Bb4 Ab4 ~ A3 Ab3 F#3 E3  (stepwise)
+cl1    b167 vs moderato_mosso/fg1  refbar 12 4 notes backwards           C#5 C5 Bb4 Ab4 ~ A3 Ab3 F#3 E3  (stepwise)
+cl1    b146 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  Eb4 F4 G4 Ab4 ~ F#3 E3 D3 C#3  (stepwise)
+cl1    b147 vs moderato_mosso/fg1  refbar 11 4 notes backwards+inverted  C#5 C5 Bb4 Ab4 ~ C#3 D3 E3 F#3  (stepwise)
+cl1    b166 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  Eb4 F4 G4 Ab4 ~ F#3 E3 D3 C#3  (stepwise)
+cl1    b167 vs moderato_mosso/fg1  refbar 11 4 notes backwards+inverted  C#5 C5 Bb4 Ab4 ~ C#3 D3 E3 F#3  (stepwise)
+fg1    b122 vs moderato_mosso/fg1  refbar 2  5 notes as written          Ab3 Bb3 C4 C#4 Eb4 ~ D3 E3 F#3 G3 A3  (stepwise)
+fg1    b124 vs moderato_mosso/fg1  refbar 2  4 notes as written          Bb3 C4 C#4 Eb4 ~ B2 C#3 D3 E3  (stepwise)
+fg1    b130 vs moderato_mosso/fg1  refbar 2  4 notes as written          G3 Ab3 Bb3 C4 ~ C#3 D3 E3 F#3  (stepwise)
+fg1    b130 vs moderato_mosso/fg1  refbar 2  5 notes as written          G3 Ab3 Bb3 C4 Bb3 ~ F#3 G3 A3 B3 A3  (stepwise)
+fg1    b144 vs moderato_mosso/fg1  refbar 2  4 notes as written          Bb3 C4 Bb3 Ab3 ~ A3 B3 A3 G3  (stepwise)
+fg1    b157 vs moderato_mosso/fg1  refbar 3  4 notes as written          F4 Eb4 C#4 C4 ~ B3 A3 G3 F#3  (stepwise)
+fg1    b122 vs moderato_mosso/fg1  refbar 3  5 notes inverted            Ab3 Bb3 C4 C#4 Eb4 ~ B3 A3 G3 F#3 E3  (stepwise)
+fg1    b157 vs moderato_mosso/fg1  refbar 2  4 notes inverted            F4 Eb4 C#4 C4 ~ D3 E3 F#3 G3  (stepwise)
+fg1    b124 vs moderato_mosso/fg1  refbar 11 4 notes backwards           Bb3 C4 C#4 Eb4 ~ B2 C#3 D3 E3  (stepwise)
+fg1    b130 vs moderato_mosso/fg1  refbar 11 5 notes backwards           G3 Ab3 Bb3 C4 Bb3 ~ C#3 D3 E3 F#3 E3  (stepwise)
+fg1    b144 vs moderato_mosso/fg1  refbar 11 4 notes backwards           Bb3 C4 Bb3 Ab3 ~ E3 F#3 E3 D3  (stepwise)
+fg1    b157 vs moderato_mosso/fg1  refbar 12 4 notes backwards           F4 Eb4 C#4 C4 ~ F#3 E3 D3 C#3  (stepwise)
+fg1    b122 vs moderato_mosso/fg1  refbar 12 5 notes backwards+inverted  Ab3 Bb3 C4 C#4 Eb4 ~ F#3 E3 D3 C#3 B2  (stepwise)
+fg1    b124 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  Bb3 C4 C#4 Eb4 ~ B3 A3 Ab3 F#3  (stepwise)
+fg1    b130 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  G3 Ab3 Bb3 C4 ~ A3 Ab3 F#3 E3  (stepwise)
+fg2    b156 vs moderato_mosso/fg1  refbar 2  4 notes as written          C3 C#3 Eb3 F3 ~ C#3 D3 E3 F#3  (stepwise)
+fg2    b120 vs moderato_mosso/fg1  refbar 2  4 notes inverted            G3 F3 Eb3 F3 ~ G3 A3 B3 A3  (stepwise)
+fg2    b156 vs moderato_mosso/fg1  refbar 11 4 notes backwards           C3 C#3 Eb3 F3 ~ C#3 D3 E3 F#3  (stepwise)
+fg2    b120 vs moderato_mosso/fg1  refbar 11 4 notes backwards+inverted  G3 F3 Eb3 F3 ~ D3 E3 F#3 E3  (stepwise)
+fg2    b156 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  C3 C#3 Eb3 F3 ~ A3 Ab3 F#3 E3  (stepwise)
+hn1    b134 vs moderato_mosso/fg1  refbar 3  4 notes as written          C4 Bb3 C4 C#4 ~ F#3 E3 F#3 G3  (stepwise)
+hn1    b157 vs moderato_mosso/fg1  refbar 3  4 notes as written          F4 Eb4 C#4 C4 ~ B3 A3 G3 F#3  (stepwise)
+hn1    b157 vs moderato_mosso/fg1  refbar 2  4 notes inverted            F4 Eb4 C#4 C4 ~ D3 E3 F#3 G3  (stepwise)
+hn1    b134 vs moderato_mosso/fg1  refbar 12 4 notes backwards           C4 Bb3 C4 C#4 ~ C#3 B2 C#3 D3  (stepwise)
+hn1    b157 vs moderato_mosso/fg1  refbar 12 4 notes backwards           F4 Eb4 C#4 C4 ~ F#3 E3 D3 C#3  (stepwise)
+hn2    b135 vs moderato_mosso/fg1  refbar 2  4 notes as written          F3 G3 Ab3 Bb3 ~ B2 C#3 D3 E3  (stepwise)
+hn2    b135 vs moderato_mosso/fg1  refbar 3  5 notes inverted            F3 G3 Ab3 Bb3 Ab3 ~ A3 G3 F#3 E3 F#3  (stepwise)
+hn2    b135 vs moderato_mosso/fg1  refbar 11 4 notes backwards           F3 G3 Ab3 Bb3 ~ B2 C#3 D3 E3  (stepwise)
+hn2    b135 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  F3 G3 Ab3 Bb3 ~ B3 A3 Ab3 F#3  (stepwise)
+hn2    b135 vs moderato_mosso/fg1  refbar 12 5 notes backwards+inverted  F3 G3 Ab3 Bb3 Ab3 ~ E3 D3 C#3 B2 C#3  (stepwise)
+vn1    b152 vs moderato_mosso/fg1  refbar 2  4 notes as written          Bb4 C5 D5 Eb5 ~ D3 E3 F#3 G3  (stepwise)
+vn1    b155 vs moderato_mosso/fg1  refbar 3  4 notes as written          F6 Eb6 C#6 C6 ~ B3 A3 G3 F#3  (stepwise)
+vn1    b162 vs moderato_mosso/fg1  refbar 3  4 notes as written          C6 Bb5 Ab5 G5 ~ B3 A3 G3 F#3  (stepwise)
+vn1    b152 vs moderato_mosso/fg1  refbar 3  4 notes inverted            Bb4 C5 D5 Eb5 ~ B3 A3 G3 F#3  (stepwise)
+vn1    b155 vs moderato_mosso/fg1  refbar 2  4 notes inverted            F6 Eb6 C#6 C6 ~ D3 E3 F#3 G3  (stepwise)
+vn1    b162 vs moderato_mosso/fg1  refbar 2  4 notes inverted            C6 Bb5 Ab5 G5 ~ D3 E3 F#3 G3  (stepwise)
+vn1    b155 vs moderato_mosso/fg1  refbar 12 4 notes backwards           F6 Eb6 C#6 C6 ~ F#3 E3 D3 C#3  (stepwise)
+vn1    b162 vs moderato_mosso/fg1  refbar 12 4 notes backwards           C6 Bb5 Ab5 G5 ~ F#3 E3 D3 C#3  (stepwise)
+vn1    b152 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  Bb4 C5 D5 Eb5 ~ F#3 E3 D3 C#3  (stepwise)
+vn2    b152 vs moderato_mosso/fg1  refbar 2  4 notes as written          Bb3 C4 D4 Eb4 ~ D3 E3 F#3 G3  (stepwise)
+vn2    b155 vs moderato_mosso/fg1  refbar 3  4 notes as written          F5 Eb5 C#5 C5 ~ B3 A3 G3 F#3  (stepwise)
+vn2    b162 vs moderato_mosso/fg1  refbar 3  4 notes as written          C5 Bb4 Ab4 G4 ~ B3 A3 G3 F#3  (stepwise)
+vn2    b152 vs moderato_mosso/fg1  refbar 3  4 notes inverted            Bb3 C4 D4 Eb4 ~ B3 A3 G3 F#3  (stepwise)
+vn2    b155 vs moderato_mosso/fg1  refbar 2  4 notes inverted            F5 Eb5 C#5 C5 ~ D3 E3 F#3 G3  (stepwise)
+vn2    b162 vs moderato_mosso/fg1  refbar 2  4 notes inverted            C5 Bb4 Ab4 G4 ~ D3 E3 F#3 G3  (stepwise)
+vn2    b155 vs moderato_mosso/fg1  refbar 12 4 notes backwards           F5 Eb5 C#5 C5 ~ F#3 E3 D3 C#3  (stepwise)
+vn2    b162 vs moderato_mosso/fg1  refbar 12 4 notes backwards           C5 Bb4 Ab4 G4 ~ F#3 E3 D3 C#3  (stepwise)
+vn2    b152 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  Bb3 C4 D4 Eb4 ~ F#3 E3 D3 C#3  (stepwise)
+va     b134 vs moderato_mosso/fg1  refbar 3  4 notes as written          C4 Bb3 C4 C#4 ~ F#3 E3 F#3 G3  (stepwise)
+va     b152 vs moderato_mosso/fg1  refbar 2  4 notes as written          Bb3 C4 D4 Eb4 ~ D3 E3 F#3 G3  (stepwise)
+va     b152 vs moderato_mosso/fg1  refbar 3  4 notes inverted            Bb3 C4 D4 Eb4 ~ B3 A3 G3 F#3  (stepwise)
+va     b134 vs moderato_mosso/fg1  refbar 12 4 notes backwards           C4 Bb3 C4 C#4 ~ C#3 B2 C#3 D3  (stepwise)
+va     b152 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  Bb3 C4 D4 Eb4 ~ F#3 E3 D3 C#3  (stepwise)
+vc     b126 vs moderato_mosso/fg1  refbar 3  4 notes as written          Eb4 C#4 C4 Bb3 ~ A3 G3 F#3 E3  (stepwise)
+vc     b157 vs moderato_mosso/fg1  refbar 3  4 notes as written          F4 Eb4 C#4 C4 ~ B3 A3 G3 F#3  (stepwise)
+vc     b126 vs moderato_mosso/fg1  refbar 2  4 notes inverted            Eb4 C#4 C4 Bb3 ~ B2 C#3 D3 E3  (stepwise)
+vc     b157 vs moderato_mosso/fg1  refbar 2  4 notes inverted            F4 Eb4 C#4 C4 ~ D3 E3 F#3 G3  (stepwise)
+vc     b126 vs moderato_mosso/fg1  refbar 12 4 notes backwards           Eb4 C#4 C4 Bb3 ~ B3 A3 Ab3 F#3  (stepwise)
+vc     b157 vs moderato_mosso/fg1  refbar 12 4 notes backwards           F4 Eb4 C#4 C4 ~ F#3 E3 D3 C#3  (stepwise)
+vc     b126 vs moderato_mosso/fg1  refbar 11 4 notes backwards+inverted  Eb4 C#4 C4 Bb3 ~ B2 C#3 D3 E3  (stepwise)
+cb     b156 vs moderato_mosso/fg1  refbar 2  4 notes as written          C2 C#2 Eb2 F2 ~ C#3 D3 E3 F#3  (stepwise)
+cb     b156 vs moderato_mosso/fg1  refbar 11 4 notes backwards           C2 C#2 Eb2 F2 ~ C#3 D3 E3 F#3  (stepwise)
+cb     b156 vs moderato_mosso/fg1  refbar 12 4 notes backwards+inverted  C2 C#2 Eb2 F2 ~ A3 Ab3 F#3 E3  (stepwise)

@@ -1,0 +1,18 @@
+FAILURES
+0
+REMARKS (explain or fix)
+14
+bar 21 eighth 3: semitone rub G4 vn1 against Ab4 hn1
+bar 99 eighth 4: semitone rub G4 vn2 against Ab4 hn1
+bar 99 eighth 4: semitone rub G5 fl2 against Ab5 ob1
+bar 99 eighth 4: semitone rub G5 vn1 against Ab5 ob1
+bar 100 eighth 1: semitone rub G4 vn2 against Ab4 hn1
+bar 100 eighth 4: semitone rub G4 vn2 against Ab4 hn1
+bar 102 eighth 3: semitone rub G4 vn1 against Ab4 hn1
+bar 103 eighth 3: semitone rub G4 vn1 against Ab4 hn1
+bar 105 eighth 1: semitone rub G4 vn1 against Ab4 hn1
+bar 106 eighth 1: semitone rub G4 vn1 against Ab4 hn1
+bar 115 eighth 1: semitone rub C4 hn4 against C#4 vc
+bar 115 eighth 1: semitone rub C4 va against C#4 vc
+bar 152 eighth 6: semitone rub D4 va against Eb4 hn3
+bar 152 eighth 6: semitone rub D4 vn2 against Eb4 hn3

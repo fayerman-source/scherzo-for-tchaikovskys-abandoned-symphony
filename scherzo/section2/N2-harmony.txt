@@ -1,0 +1,110 @@
+Top line, bass and all pitches sounding within each beat
+1 bass G2 top D5 {C# D G} | bass D5 top Eb5 {D Eb}
+2 bass G2 top D5 {C# D G} | bass Eb2 top G5 {Eb G Bb}
+3 bass D2 top G5 {D F# G} | bass Bb1 top Bb5 {A Bb}
+4 bass C2 top G5 {C Eb G} | bass D2 top A4 {D F# A}
+5 bass D2 top A5 {D Eb A} | bass A1 top D5 {C# D A}
+6 bass D2 top A5 {D Eb A} | bass F#2 top A4 {D F# A}
+7 bass F2 top C6 {C F G} | bass C2 top F5 {C E F}
+8 bass F2 top Eb5 {C Eb F A} | bass Bb1 top Bb4 {D Bb}
+9 bass D2 top Eb4 {C D Eb F#} | bass F#2 top A4 {C D F# A}
+10 bass G2 top C#4 {C# G Bb} | bass G3 top D6 {C# D G Bb}
+11 bass F2 top G4 {Eb F G A} | bass A1 top C5 {C Eb F A}
+12 bass Bb1 top E4 {D E Bb} | bass Bb3 top F5 {D E F Bb}
+13 bass G2 top Eb5 {Eb G Bb} | bass Eb2 top D5 {D Eb G Bb}
+14 bass C2 top G4 {C Eb G} | bass G3 top F4 {C Eb F G}
+15 bass F2 top D4 {D F Bb} | bass F1 top C4 {C Eb F A}
+16 bass Bb1 top Bb3 {D F Bb} | bass Eb5 top Eb5 {Eb}
+17 bass C2 top Eb5 {C Eb G} | bass D2 top A5 {C D F# A}
+18 bass Eb2 top C#5 {C# Eb G Bb} | bass D2 top D6 {C# D G Bb}
+19 bass C2 top Eb6 {C D Eb G} | bass D2 top C6 {C D F# A Bb}
+20 bass G5 top G5 {G} | bass Ab1 top Ab5 {Eb Ab B}
+21 bass Ab3 top Ab4 {Eb G Ab B} | bass Ab3 top Ab4 {Eb Ab B}
+22 bass G4 top G4 {G} | silence
+23 bass G2 top D5 {C# D G} | bass D5 top Eb5 {D Eb}
+24 bass G2 top D5 {C# D G} | bass Eb2 top G5 {Eb G}
+25 bass D2 top G5 {D F# G} | bass Bb1 top Bb5 {F# G A Bb}
+26 bass C2 top G5 {C Eb G A Bb} | bass D2 top A4 {D F# A}
+27 bass D2 top A5 {D Eb A} | bass A1 top D5 {C# D A}
+28 bass B2 top D6 {D G Ab B} | bass G2 top G5 {D F# G}
+29 bass D3 top C6 {C D Bb} | bass D2 top A5 {C D F# A}
+30 bass D2 top Eb6 {C D Eb G} | bass D2 top C6 {C D F# A Bb}
+31 bass E4 top G5 {E F# G} | bass A3 top D5 {C D A}
+32 bass G2 top G5 {D E F# G B} | bass F#2 top B5 {C D F# A B}
+33 bass G2 top D6 {C# D G B} | bass D2 top E6 {D E B}
+34 bass A1 top C6 {C E A B} | bass B1 top D6 {D G B}
+35 bass C2 top A5 {C E Ab A} | bass C2 top E6 {C D E A}
+36 bass D2 top D6 {D G B} | bass D2 top D6 {C C# D F# A}
+37 bass Eb2 top Ab6 {Eb G Ab Bb} | bass Eb2 top Bb6 {D Eb G Bb}
+38 bass Eb2 top Eb6 {D Eb F# Bb} | bass G2 top C7 {C Eb G Bb}
+39 bass Eb2 top Bb6 {Eb F# G Bb} | bass C2 top Eb7 {C D Eb G}
+40 bass D2 top C7 {C D F# A Bb} | silence
+41 silence | silence
+42 bass G5 top G5 {G} | silence
+43 bass G4 top D5 {C# D G} | bass D5 top Eb5 {D Eb}
+44 bass G2 top D6 {C# D G} | bass F2 top Bb5 {F A Bb}
+45 bass Eb2 top G5 {C# Eb G} | bass D2 top D5 {C D F#}
+46 bass G1 top G4 {G Bb} | bass G4 top D5 {C# D G}
+47 bass Eb2 top G5 {Eb G Bb} | bass Bb4 top G5 {G Bb}
+48 silence | bass G5 top D6 {C# D G}
+49 bass G6 top G6 {G} | silence
+50 silence | bass G1 top D5 {D G Bb}
+51 silence | silence
+52 bass Bb1 top D4 {D E F Bb} | bass F2 top F#3 {F F#}
+53 bass Bb1 top D4 {D E F Bb} | bass Bb2 top Bb5 {C# F# Bb}
+54 bass Bb1 top Eb4 {C Eb F A Bb} | bass C4 top D4 {C D}
+55 bass Eb2 top F#4 {Eb F# Bb} | bass C2 top A4 {C F A}
+56 bass F3 top C6 {C F F#} | bass C3 top F5 {C E F}
+57 bass F3 top C6 {C F F#} | bass B1 top Ab5 {D F Ab B}
+58 bass G3 top D6 {D G Ab} | bass D3 top G5 {D F# G}
+59 bass G1 top Ab5 {D F G Ab B} | bass D5 top D6 {D}
+60 bass C2 top G5 {C C# F# G} | bass G2 top C5 {C G Ab B}
+61 bass C2 top G5 {C C# F# G} | bass C3 top G4 {C Eb G}
+62 bass C2 top C6 {C Eb F B} | bass D4 top G5 {D Eb F G}
+63 bass F2 top Ab5 {C D F Ab} | bass G1 top G5 {D F G B}
+64 bass C2 top G3 {C F# G} | bass C5 top G5 {C C# G}
+65 bass F2 top C4 {C F B} | bass F5 top C6 {C F F#}
+66 bass Eb2 top G5 {C Eb F# G} | bass Eb2 top D6 {C D Eb G Ab}
+67 bass Eb2 top D6 {C# D Eb G} | bass Eb2 top Eb6 {C# Eb G}
+68 bass D2 top A6 {D Eb F# A} | bass D2 top D6 {C# D F# A}
+69 bass D2 top A6 {C D Eb F# A} | bass D2 top A5 {C D F# A}
+70 bass D2 top D7 {D F# G A Bb} | bass D2 top Bb6 {D F# A Bb}
+71 bass D2 top C7 {C D F# A} | bass D2 top D6 {C D F# A}
+72 bass D2 top C5 {C D A Bb} | bass D2 top F#5 {D E F#}
+73 bass D2 top Eb7 {C D Eb F# G A Bb} | bass D2 top Eb7 {C D Eb F# A}
+74 bass D3 top D3 {D} | bass D3 top D3 {D}
+75 bass C#3 top F#4 {C C# D F# A} | bass D3 top Eb5 {C D Eb F# A}
+76 bass D3 top F#4 {C C# D F# A} | bass D3 top Eb5 {C D Eb F# A}
+77 bass C#3 top Eb5 {C C# D Eb F# A} | silence
+78 silence | bass D3 top D3 {D}
+79 bass G2 top D5 {C# D G} | bass D5 top Eb5 {D Eb}
+80 bass G2 top D5 {C# D G} | bass Eb2 top G5 {Eb G}
+81 bass D2 top G5 {D F# G} | bass Bb1 top Bb5 {A Bb}
+82 bass C2 top G5 {C Eb G} | bass D2 top A4 {D A}
+83 bass D2 top A5 {D Eb A} | bass A1 top D5 {C# D A}
+84 bass D2 top A5 {D Eb A} | bass F#2 top A4 {D F# A}
+85 bass F2 top C6 {C F G} | bass C2 top F5 {C E F}
+86 bass B2 top D6 {D G Ab B} | bass G2 top G5 {F# G}
+87 bass D3 top C6 {C D Bb} | bass D2 top A5 {C D F# A}
+88 bass D2 top Eb6 {C D Eb G} | bass D2 top C6 {C D F# A Bb}
+89 bass Eb4 top G5 {Eb F G} | bass A4 top D5 {C D A}
+90 bass C2 top Eb5 {C Eb G B} | bass D2 top A5 {D F# A}
+91 bass Eb2 top C#5 {C# Eb G Bb} | bass D2 top D6 {D F# A}
+92 bass C2 top Ab5 {C Eb Ab} | bass D2 top D6 {D G Bb}
+93 bass D2 top F#5 {C D F# A} | bass Eb2 top Bb5 {Eb G Bb}
+94 bass C2 top C6 {C Eb G} | bass C2 top Bb5 {C Eb G Bb}
+95 bass A1 top Eb5 {C Eb A} | bass D2 top D5 {C D A}
+96 bass D2 top Bb4 {D G Bb} | bass D2 top A4 {D F# A}
+97 bass G1 top G4 {D G Bb} | bass G4 top D5 {D G Bb}
+98 bass C2 top Eb7 {C D Eb G} | bass D2 top C7 {C D F# A Bb}
+99 bass G4 top G6 {G} | bass Ab1 top G6 {Eb G Ab B}
+100 bass Ab1 top G6 {Eb G Ab B} | bass Ab1 top G6 {Eb G Ab B}
+101 bass Ab1 top G5 {Eb G Ab B} | bass Ab1 top Ab4 {Eb Ab B}
+102 bass Ab1 top Ab4 {Eb G Ab B} | bass Ab1 top Ab4 {Eb Ab B}
+103 bass Ab1 top Ab4 {Eb G Ab B} | bass Ab1 top Eb4 {Eb Ab B}
+104 bass Ab1 top D5 {C# D Eb G Ab B} | bass Ab1 top Eb6 {D Eb Ab B}
+105 bass Ab1 top Ab4 {Eb G Ab B} | bass Ab1 top Ab4 {Eb G Ab B}
+106 bass Ab1 top Ab4 {Eb G Ab B} | bass Ab1 top Ab4 {Eb Ab B}
+107 bass Ab1 top Ab4 {Eb Ab B} | bass Ab1 top Ab4 {Eb Ab B}
+108 bass Ab1 top Ab4 {Eb Ab B} | bass Ab1 top Ab4 {Eb Ab B}
+109 bass Ab1 top Ab4 {Eb Ab B} | bass Ab1 top Ab4 {Eb Ab B}

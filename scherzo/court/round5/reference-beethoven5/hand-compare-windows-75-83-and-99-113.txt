@@ -1,0 +1,141 @@
+75-83 vn1    b80  vs reprise_theme_arco/vc    3 notes as written          C#5 D5 G4 ~ F#3 G3 C3
+75-83 vn1    b80  vs reprise_theme_arco/vc    3 notes inverted            G4 Eb5 D5 ~ D4 F#3 G3
+75-83 vn1    b82  vs reprise_theme_arco/vc    3 notes backwards           A5 Bb5 G5 ~ D4 Eb4 C4
+75-83 fl1    b76  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          Eb5 D5 Eb5 ~ D3 C#3 D3
+75-83 fl1    b76  vs reprise_theme_bassoon_pizz/fg1   4 notes inverted            Eb5 D5 Eb5 D5 ~ C#3 D3 C#3 D3
+75-83 fl1    b76  vs reprise_theme_bassoon_pizz/fg1   4 notes backwards           Eb5 D5 Eb5 D5 ~ D3 C#3 D3 C#3
+75-83 fl1    b76  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  Eb5 D5 Eb5 ~ C#3 D3 C#3
+75-83 cl1    b77  vs reprise_theme_bassoon_pizz/fg1   4 notes as written          C#4 D4 C#4 D4 ~ C#3 D3 C#3 D3
+75-83 cl1    b77  vs reprise_theme_bassoon_pizz/fg1   3 notes inverted            C#4 D4 C#4 ~ D3 C#3 D3
+75-83 cl1    b77  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards           C#4 D4 C#4 ~ C#3 D3 C#3
+75-83 cl1    b77  vs reprise_theme_bassoon_pizz/fg1   4 notes backwards+inverted  C#4 D4 C#4 D4 ~ D3 C#3 D3 C#3
+75-83 fg1    b76  vs reprise_theme_bassoon_pizz/fg1   4 notes as written          C#3 D3 C#3 D3 ~ C#3 D3 C#3 D3
+75-83 fg1    b76  vs reprise_theme_bassoon_pizz/fg1   3 notes inverted            C#3 D3 C#3 ~ D3 C#3 D3
+75-83 fg1    b76  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards           C#3 D3 C#3 ~ C#3 D3 C#3
+75-83 fg1    b76  vs reprise_theme_bassoon_pizz/fg1   4 notes backwards+inverted  C#3 D3 C#3 D3 ~ D3 C#3 D3 C#3
+75-83 timp   b75  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          D3 Eb3 D3 ~ C#3 D3 C#3
+75-83 timp   b75  vs reprise_theme_bassoon_pizz/fg1   3 notes inverted            D3 Eb3 D3 ~ D3 C#3 D3
+75-83 timp   b75  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards           D3 Eb3 D3 ~ C#3 D3 C#3
+75-83 timp   b75  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  D3 Eb3 D3 ~ C3 B2 C3
+75-83 vn1    b80  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          D5 C#5 D5 ~ D3 C#3 D3
+75-83 vn1    b80  vs reprise_theme_bassoon_pizz/fg1   3 notes inverted            G4 Eb5 D5 ~ D4 F#3 G3
+75-83 vn1    b80  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards           D5 C#5 D5 ~ C3 B2 C3
+75-83 vn1    b80  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  D5 C#5 D5 ~ C#3 D3 C#3
+75-83 vcpz   b81  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          Eb3 D3 Bb2 ~ C3 B2 G2
+75-83 vcpz   b80  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  G3 Eb3 D3 ~ G2 B2 C3
+75-83 cbpz   b81  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          Eb2 D2 Bb1 ~ C3 B2 G2
+75-83 cbpz   b80  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  G2 Eb2 D2 ~ G2 B2 C3
+75-83 fl1    b76  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          Eb5 D5 Eb5 ~ D3 C#3 D3
+75-83 fl1    b76  vs reprise_theme_bassoon_pizz/vcpz  4 notes inverted            Eb5 D5 Eb5 D5 ~ C#3 D3 C#3 D3
+75-83 fl1    b76  vs reprise_theme_bassoon_pizz/vcpz  4 notes backwards           Eb5 D5 Eb5 D5 ~ D3 C#3 D3 C#3
+75-83 fl1    b76  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  Eb5 D5 Eb5 ~ C#3 D3 C#3
+75-83 cl1    b77  vs reprise_theme_bassoon_pizz/vcpz  4 notes as written          C#4 D4 C#4 D4 ~ C#3 D3 C#3 D3
+75-83 cl1    b77  vs reprise_theme_bassoon_pizz/vcpz  3 notes inverted            C#4 D4 C#4 ~ D3 C#3 D3
+75-83 cl1    b77  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards           C#4 D4 C#4 ~ C#3 D3 C#3
+75-83 cl1    b77  vs reprise_theme_bassoon_pizz/vcpz  4 notes backwards+inverted  C#4 D4 C#4 D4 ~ D3 C#3 D3 C#3
+75-83 fg1    b76  vs reprise_theme_bassoon_pizz/vcpz  4 notes as written          C#3 D3 C#3 D3 ~ C#3 D3 C#3 D3
+75-83 fg1    b76  vs reprise_theme_bassoon_pizz/vcpz  3 notes inverted            C#3 D3 C#3 ~ D3 C#3 D3
+75-83 fg1    b76  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards           C#3 D3 C#3 ~ C#3 D3 C#3
+75-83 fg1    b76  vs reprise_theme_bassoon_pizz/vcpz  4 notes backwards+inverted  C#3 D3 C#3 D3 ~ D3 C#3 D3 C#3
+75-83 timp   b75  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          D3 Eb3 D3 ~ C#3 D3 C#3
+75-83 timp   b75  vs reprise_theme_bassoon_pizz/vcpz  3 notes inverted            D3 Eb3 D3 ~ D3 C#3 D3
+75-83 timp   b75  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards           D3 Eb3 D3 ~ C#3 D3 C#3
+75-83 timp   b75  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  D3 Eb3 D3 ~ C3 B2 C3
+75-83 vn1    b80  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          D5 C#5 D5 ~ D3 C#3 D3
+75-83 vn1    b80  vs reprise_theme_bassoon_pizz/vcpz  3 notes inverted            G4 Eb5 D5 ~ D4 F#3 G3
+75-83 vn1    b80  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards           D5 C#5 D5 ~ C3 B2 C3
+75-83 vn1    b80  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  D5 C#5 D5 ~ C#3 D3 C#3
+75-83 vcpz   b81  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          Eb3 D3 Bb2 ~ C3 B2 G2
+75-83 vcpz   b80  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  G3 Eb3 D3 ~ G2 B2 C3
+75-83 cbpz   b81  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          Eb2 D2 Bb1 ~ C3 B2 G2
+75-83 cbpz   b80  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  G2 Eb2 D2 ~ G2 B2 C3
+75-83 fl1    b76  vs transition_held/vc    3 notes as written          Eb5 D5 Eb5 ~ G2 F#2 G2
+75-83 fl1    b76  vs transition_held/vc    3 notes inverted            Eb5 D5 Eb5 ~ G2 Ab2 G2
+75-83 fl1    b76  vs transition_held/vc    3 notes backwards           Eb5 D5 Eb5 ~ G2 F#2 G2
+75-83 fl1    b76  vs transition_held/vc    3 notes backwards+inverted  Eb5 D5 Eb5 ~ G2 Ab2 G2
+75-83 cl1    b77  vs transition_held/vc    3 notes as written          C#4 D4 C#4 ~ G2 Ab2 G2
+75-83 cl1    b77  vs transition_held/vc    3 notes inverted            C#4 D4 C#4 ~ G2 F#2 G2
+75-83 cl1    b77  vs transition_held/vc    3 notes backwards           C#4 D4 C#4 ~ G2 Ab2 G2
+75-83 cl1    b77  vs transition_held/vc    3 notes backwards+inverted  C#4 D4 C#4 ~ G2 F#2 G2
+75-83 fg1    b76  vs transition_held/vc    3 notes as written          C#3 D3 C#3 ~ G2 Ab2 G2
+75-83 fg1    b76  vs transition_held/vc    3 notes inverted            C#3 D3 C#3 ~ G2 F#2 G2
+75-83 fg1    b76  vs transition_held/vc    3 notes backwards           C#3 D3 C#3 ~ G2 Ab2 G2
+75-83 fg1    b76  vs transition_held/vc    3 notes backwards+inverted  C#3 D3 C#3 ~ G2 F#2 G2
+75-83 timp   b75  vs transition_held/vc    3 notes as written          D3 Eb3 D3 ~ G2 Ab2 G2
+75-83 timp   b75  vs transition_held/vc    3 notes inverted            D3 Eb3 D3 ~ G2 F#2 G2
+75-83 timp   b75  vs transition_held/vc    3 notes backwards           D3 Eb3 D3 ~ G2 Ab2 G2
+75-83 timp   b75  vs transition_held/vc    3 notes backwards+inverted  D3 Eb3 D3 ~ G2 F#2 G2
+75-83 vn1    b80  vs transition_held/vc    4 notes as written          Eb5 D5 C#5 D5 ~ Ab2 G2 F#2 G2
+75-83 vn1    b80  vs transition_held/vc    4 notes inverted            Eb5 D5 C#5 D5 ~ F#2 G2 Ab2 G2
+75-83 vn1    b80  vs transition_held/vc    4 notes backwards           Eb5 D5 C#5 D5 ~ Ab2 G2 F#2 G2
+75-83 vn1    b80  vs transition_held/vc    3 notes backwards+inverted  Eb5 D5 C#5 ~ F#2 G2 Ab2
+75-83 vn1    b80  vs transition_vn1/vn1   4 notes as written          D5 G4 Eb5 D5 ~ D5 G4 Eb5 D5
+75-83 vn1    b83  vs transition_vn1/vn1   3 notes inverted            G5 Eb5 C5 ~ Ab4 C5 Eb5
+75-83 vn1    b82  vs transition_vn1/vn1   4 notes backwards           A5 Bb5 G5 Eb5 ~ D5 Eb5 C5 Ab4
+99-113 picc   b99  vs reprise_second_theme/vcpz  3 notes inverted            Eb7 D7 C7 ~ B2 C3 D3
+99-113 picc   b99  vs reprise_second_theme/vcpz  3 notes backwards           Eb7 D7 C7 ~ Eb3 D3 C3
+99-113 fl1    b99  vs reprise_second_theme/vcpz  3 notes inverted            Eb6 D6 C6 ~ B2 C3 D3
+99-113 fl1    b99  vs reprise_second_theme/vcpz  3 notes backwards           Eb6 D6 C6 ~ Eb3 D3 C3
+99-113 fl2    b99  vs reprise_second_theme/vcpz  3 notes inverted            Eb6 D6 C6 ~ B2 C3 D3
+99-113 fl2    b99  vs reprise_second_theme/vcpz  3 notes backwards           Eb6 D6 C6 ~ Eb3 D3 C3
+99-113 cl1    b99  vs reprise_second_theme/vcpz  3 notes inverted            Eb5 D5 C5 ~ B2 C3 D3
+99-113 cl1    b99  vs reprise_second_theme/vcpz  3 notes backwards           Eb5 D5 C5 ~ Eb3 D3 C3
+99-113 cl2    b99  vs reprise_second_theme/vcpz  3 notes inverted            Eb5 D5 C5 ~ B2 C3 D3
+99-113 cl2    b99  vs reprise_second_theme/vcpz  3 notes backwards           Eb5 D5 C5 ~ Eb3 D3 C3
+99-113 vn1    b99  vs reprise_second_theme/vcpz  3 notes inverted            Eb6 D6 C6 ~ B2 C3 D3
+99-113 vn1    b99  vs reprise_second_theme/vcpz  3 notes backwards           Eb6 D6 C6 ~ Eb3 D3 C3
+99-113 vn2    b99  vs reprise_second_theme/vcpz  3 notes inverted            Eb5 D5 C5 ~ B2 C3 D3
+99-113 vn2    b99  vs reprise_second_theme/vcpz  3 notes backwards           Eb5 D5 C5 ~ Eb3 D3 C3
+99-113 fl1    b106 vs reprise_theme_arco/vc    3 notes as written          D6 Eb6 Ab5 ~ F#3 G3 C3
+99-113 vn1    b105 vs reprise_theme_arco/vc    3 notes as written          C#5 D5 G4 ~ F#3 G3 C3
+99-113 picc   b99  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          C7 Bb6 A6 ~ D3 C3 B2
+99-113 picc   b99  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  Eb7 D7 C7 ~ B2 C3 D3
+99-113 fl1    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          C6 Bb5 A5 ~ D3 C3 B2
+99-113 fl1    b100 vs reprise_theme_bassoon_pizz/fg1   3 notes inverted            G6 D6 Eb6 ~ G2 C3 B2
+99-113 fl1    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  Eb6 D6 C6 ~ B2 C3 D3
+99-113 fl2    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          C6 Bb5 A5 ~ D3 C3 B2
+99-113 fl2    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  Eb6 D6 C6 ~ B2 C3 D3
+99-113 ob1    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes inverted            G5 F#5 Ab5 ~ C#3 D3 C3
+99-113 cl1    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          C5 Bb4 A4 ~ D3 C3 B2
+99-113 cl1    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes inverted            Bb4 A4 Eb5 ~ F#3 G3 C#3
+99-113 cl1    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards           Bb4 A4 Eb5 ~ G2 F#2 C3
+99-113 cl1    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  Eb5 D5 C5 ~ B2 C3 D3
+99-113 cl2    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          C5 Bb4 A4 ~ D3 C3 B2
+99-113 cl2    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes inverted            Bb4 A4 B4 ~ C#3 D3 C3
+99-113 cl2    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  Eb5 D5 C5 ~ B2 C3 D3
+99-113 vn1    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          C6 Bb5 A5 ~ D3 C3 B2
+99-113 vn1    b107 vs reprise_theme_bassoon_pizz/fg1   3 notes inverted            Ab4 G4 Ab4 ~ C#3 D3 C#3
+99-113 vn1    b107 vs reprise_theme_bassoon_pizz/fg1   3 notes backwards           Ab4 G4 Ab4 ~ C3 B2 C3
+99-113 vn1    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  Eb6 D6 C6 ~ B2 C3 D3
+99-113 vn2    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes as written          C5 Bb4 A4 ~ D3 C3 B2
+99-113 vn2    b99  vs reprise_theme_bassoon_pizz/fg1   3 notes backwards+inverted  Eb5 D5 C5 ~ B2 C3 D3
+99-113 picc   b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          C7 Bb6 A6 ~ D3 C3 B2
+99-113 picc   b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  Eb7 D7 C7 ~ B2 C3 D3
+99-113 fl1    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          C6 Bb5 A5 ~ D3 C3 B2
+99-113 fl1    b100 vs reprise_theme_bassoon_pizz/vcpz  3 notes inverted            G6 D6 Eb6 ~ G2 C3 B2
+99-113 fl1    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  Eb6 D6 C6 ~ B2 C3 D3
+99-113 fl2    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          C6 Bb5 A5 ~ D3 C3 B2
+99-113 fl2    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  Eb6 D6 C6 ~ B2 C3 D3
+99-113 ob1    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes inverted            G5 F#5 Ab5 ~ C#3 D3 C3
+99-113 cl1    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          C5 Bb4 A4 ~ D3 C3 B2
+99-113 cl1    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes inverted            Bb4 A4 Eb5 ~ F#3 G3 C#3
+99-113 cl1    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards           Bb4 A4 Eb5 ~ G2 F#2 C3
+99-113 cl1    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  Eb5 D5 C5 ~ B2 C3 D3
+99-113 cl2    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          C5 Bb4 A4 ~ D3 C3 B2
+99-113 cl2    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes inverted            Bb4 A4 B4 ~ C#3 D3 C3
+99-113 cl2    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  Eb5 D5 C5 ~ B2 C3 D3
+99-113 vn1    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          C6 Bb5 A5 ~ D3 C3 B2
+99-113 vn1    b107 vs reprise_theme_bassoon_pizz/vcpz  3 notes inverted            Ab4 G4 Ab4 ~ C#3 D3 C#3
+99-113 vn1    b107 vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards           Ab4 G4 Ab4 ~ C3 B2 C3
+99-113 vn1    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  Eb6 D6 C6 ~ B2 C3 D3
+99-113 vn2    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes as written          C5 Bb4 A4 ~ D3 C3 B2
+99-113 vn2    b99  vs reprise_theme_bassoon_pizz/vcpz  3 notes backwards+inverted  Eb5 D5 C5 ~ B2 C3 D3
+99-113 vn1    b107 vs transition_held/vc    3 notes as written          Ab4 G4 Ab4 ~ G2 F#2 G2
+99-113 vn1    b107 vs transition_held/vc    3 notes inverted            Ab4 G4 Ab4 ~ G2 Ab2 G2
+99-113 vn1    b107 vs transition_held/vc    3 notes backwards           Ab4 G4 Ab4 ~ G2 F#2 G2
+99-113 vn1    b107 vs transition_held/vc    3 notes backwards+inverted  Ab4 G4 Ab4 ~ G2 Ab2 G2
+99-113 fl1    b99  vs transition_vn1/vn1   3 notes backwards+inverted  Bb5 A5 G6 ~ E5 F5 G4
+99-113 cl1    b99  vs transition_vn1/vn1   3 notes backwards+inverted  Bb4 A4 Eb5 ~ D5 Eb5 A4
+99-113 cl2    b99  vs transition_vn1/vn1   3 notes backwards           A4 B4 B3 ~ D6 E6 E5
+99-113 vn1    b105 vs transition_vn1/vn1   3 notes backwards           G4 D5 Eb5 ~ A4 E5 F5
+99-113 vn1    b107 vs transition_vn1/vn1   3 notes backwards+inverted  Eb5 Ab4 G4 ~ A4 E5 F5

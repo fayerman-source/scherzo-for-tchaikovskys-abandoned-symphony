@@ -1,0 +1,19 @@
+Top line, bass and all pitches sounding within each beat
+1 bass G2 top D5 {C# D G} | bass G4 top Eb5 {C D Eb G}
+2 bass G2 top D5 {C# D G} | bass Eb2 top G5 {Eb G Bb}
+3 bass D2 top G5 {D F# G} | bass Bb1 top Bb5 {D G A Bb}
+4 bass C2 top G5 {C Eb G} | bass D2 top A4 {D F# A}
+5 bass G2 top D5 {C# D G} | bass D4 top Eb5 {C D Eb G}
+6 bass G2 top D5 {C# D G} | bass Eb2 top G5 {Eb G Bb}
+7 bass D2 top G5 {D F# G} | bass C2 top C6 {C Eb G Bb}
+8 bass F2 top A5 {C F A} | bass Bb1 top D5 {D F Bb}
+9 bass Bb2 top F5 {D F Bb} | bass F3 top A5 {F A}
+10 bass A3 top C6 {C A} | bass Bb3 top D6 {D Bb}
+11 bass C3 top Eb6 {C D Eb G} | bass D3 top C6 {C D F# A Bb}
+12 bass C#3 top Ab5 {C# F Ab} | bass C#3 top Ab4 {C# F Ab}
+13 bass C#3 top Ab4 {C# F Ab} | bass C#3 top C#5 {C# F Ab}
+14 bass C#3 top C#5 {C# F Ab} | silence
+15 bass G2 top D5 {C# D G} | bass G4 top Eb5 {C D Eb G}
+16 bass G2 top D5 {C# D G} | bass F2 top Bb5 {D F G A Bb}
+17 bass Eb2 top G5 {C# Eb G Bb} | bass D2 top D5 {C D F# A}
+18 bass G1 top G4 {D G} | bass G1 top G5 {D G Bb}

@@ -1,0 +1,35 @@
+# podium.py: where each part is heard from
+part   metres  degrees right  degrees up  left ear louder by (dB)  left ear earlier by (ms)
+hn1       5.8           -77          -3                     3.0                     0.68
+hn3       6.5           -77          -3                     3.3                     0.77
+vn1       3.1           -70         -11                     9.0                     0.61
+hn2       5.8           -63          -3                     5.0                     0.73
+hn4       6.5           -63          -3                     2.5                     0.68
+bd        8.0           -62           0                     1.2                     0.61
+cym       8.0           -54           0                     5.0                     0.63
+picc      5.5           -48          -3                     7.5                     0.52
+tri       8.0           -47           0                     7.0                     0.39
+fl1       5.5           -33          -3                     5.5                     0.32
+timp      8.0           -31           0                     1.5                     0.36
+vn2       3.1           -25         -11                     4.1                     0.27
+vn2pz     3.1           -25         -11                     3.0                     0.34
+fl2       5.5           -25          -3                     4.3                     0.23
+cl1       6.8           -23          -1                     2.8                     0.20
+cl2       6.8           -16          -1                     1.8                     0.14
+tp1       8.0           -14           0                     2.9                     0.14
+tp2       8.0            -8           0                     0.9                     0.02
+tb1       8.0             7           0                     0.5                    -0.00
+fg1       6.8            11          -1                    -1.9                    -0.14
+tb2       8.0            14           0                    -2.0                    -0.11
+fg2       6.8            18          -1                    -2.6                    -0.29
+ob1       5.5            18          -3                    -2.5                    -0.18
+va        3.1            18         -11                    -2.5                    -0.18
+vapz      3.1            18         -11                    -1.5                    -0.23
+tb3       8.0            20           0                    -2.0                    -0.23
+ob2       5.5            26          -3                    -3.6                    -0.20
+tu        8.0            35           0                    -2.4                    -0.41
+vc        3.1            58         -11                    -4.6                    -0.61
+vcpz      3.1            58         -11                    -3.0                    -0.68
+cb        6.3            70          -3                    -2.1                    -0.70
+cbpz      6.3            70          -3                    -1.1                    -0.84
+every part seated more than 12 degrees to one side is louder in the ear of that side: TRUE

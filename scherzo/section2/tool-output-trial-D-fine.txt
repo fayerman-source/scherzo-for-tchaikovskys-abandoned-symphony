@@ -1,0 +1,80 @@
+PIECE section2/trial-D.py: 'Trial: theme D in A-flat major, then the runner and the chase against it', 20 bars 6/8, 16 lines, 217 line notes
+
+================ REFERENCE lensky_intro: MIDI, 3 tracks, 55 notes, 19 s; 2 lines, 55 line notes
+
+### lensky_intro: shared runs of >= 3 intervals WITH matching length ratios
+none
+
+### lensky_intro: shared runs of >= 5 intervals, rhythm ignored
+none
+
+================ REFERENCE lensky_voice: MIDI, 2 tracks, 117 notes, 138 s; 1 lines, 117 line notes
+
+### lensky_voice: shared runs of >= 3 intervals WITH matching length ratios
+none
+
+### lensky_voice: shared runs of >= 5 intervals, rhythm ignored
+none
+
+================ REFERENCE mozart40_i_bars1-10: MIDI, 2 tracks, 46 notes, 11 s; 1 lines, 46 line notes
+
+### mozart40_i_bars1-10: shared runs of >= 3 intervals WITH matching length ratios
+none
+
+### mozart40_i_bars1-10: shared runs of >= 5 intervals, rhythm ignored
+none
+
+================ REFERENCE op72no10_A_opening: MIDI, 3 tracks, 191 notes, 42 s; 2 lines, 191 line notes
+
+### op72no10_A_opening: shared runs of >= 3 intervals WITH matching length ratios
+none
+
+### op72no10_A_opening: shared runs of >= 5 intervals, rhythm ignored
+none
+
+================ REFERENCE op72no10_B_neighbour: MIDI, 2 tracks, 99 notes, 22 s; 1 lines, 99 line notes
+
+### op72no10_B_neighbour: shared runs of >= 3 intervals WITH matching length ratios
+none
+
+### op72no10_B_neighbour: shared runs of >= 5 intervals, rhythm ignored
+none
+
+================ REFERENCE op72no10_C_middle: MIDI, 2 tracks, 14 notes, 15 s; 1 lines, 14 line notes
+
+### op72no10_C_middle: shared runs of >= 3 intervals WITH matching length ratios
+none
+
+### op72no10_C_middle: shared runs of >= 5 intervals, rhythm ignored
+none
+
+================ REFERENCE op72no10_D_sixfour: MIDI, 3 tracks, 41 notes, 10 s; 2 lines, 41 line notes
+
+### op72no10_D_sixfour: shared runs of >= 3 intervals WITH matching length ratios
+groups by class: scale run: 1 (longest 4)
+
+-- scale run: 1 distinct runs, longest 3 shown
+  * 4 intervals / 5 notes: -1 +0 -2 -1   ratios 3 1/3 1 1
+      piece TUTTI-top bar 15 8th 6 -> bar 16 8th 6 [ioi]: G5 F#5 F#5 E5 Eb5
+      piece TUTTI-top bar 15 8th 6 -> bar 16 8th 6 [len]: G5 F#5 F#5 E5 Eb5
+      ref   track 2 'vn2' [top] file bar 2 (0:02.3) -> file bar 3 (0:03.5): A5 Ab5 Ab5 F#5 F5
+      ref   track 2 'vn2' [top] file bar 6 (0:07.3) -> file bar 7 (0:08.5): E5 Eb5 Eb5 C#5 C5
+
+### op72no10_D_sixfour: shared runs of >= 5 intervals, rhythm ignored
+none
+
+================ REFERENCE sym1_scherzo_main: MIDI, 3 tracks, 70 notes, 10 s; 2 lines, 70 line notes
+
+### sym1_scherzo_main: shared runs of >= 3 intervals WITH matching length ratios
+none
+
+### sym1_scherzo_main: shared runs of >= 5 intervals, rhythm ignored
+none
+
+================ REFERENCE sym1_scherzo_trio: MIDI, 2 tracks, 20 notes, 16 s; 1 lines, 20 line notes
+
+### sym1_scherzo_trio: shared runs of >= 3 intervals WITH matching length ratios
+none
+
+### sym1_scherzo_trio: shared runs of >= 5 intervals, rhythm ignored
+none

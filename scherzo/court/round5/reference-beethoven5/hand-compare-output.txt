@@ -1,0 +1,32 @@
+
+===== b5_reprise_second_theme.py
+
+===== b5_reprise_theme_arco.py
+
+===== b5_reprise_theme_bassoon_pizz.py
+  theme, late form  bars 34-42 vs fg1: 4 notes as written          D6 C#6 D6 C6  ~  D3 C#3 D3 C3  lengths differ  (stepwise)
+  theme, late form  bars 34-42 vs vcpz: 4 notes as written          D6 C#6 D6 C6  ~  D3 C#3 D3 C3  lengths differ  (stepwise)
+
+===== b5_transition_held.py
+  theme             bars 1-4 vs vc: 4 notes as written          Eb5 D5 C#5 D5  ~  Ab2 G2 F#2 G2  lengths differ  (stepwise)
+  theme             bars 1-4 vs vc: 4 notes inverted            Eb5 D5 C#5 D5  ~  F#2 G2 Ab2 G2  lengths differ  (stepwise)
+  theme             bars 1-4 vs vc: 4 notes backwards           Eb5 D5 C#5 D5  ~  Ab2 G2 F#2 G2  lengths differ  (stepwise)
+  answer            bars 5-8 vs vc: 4 notes as written          C#5 D5 Eb5 D5  ~  F#2 G2 Ab2 G2  lengths differ  (stepwise)
+  answer            bars 5-8 vs vc: 4 notes inverted            C#5 D5 Eb5 D5  ~  Ab2 G2 F#2 G2  lengths differ  (stepwise)
+  answer            bars 5-8 vs vc: 4 notes backwards+inverted  C#5 D5 Eb5 D5  ~  Ab2 G2 F#2 G2  lengths differ  (stepwise)
+
+===== b5_transition_timp.py
+
+===== b5_transition_vn1.py
+  theme             bars 1-4 vs vn1: 4 notes as written          D5 G4 Eb5 D5  ~  D5 G4 Eb5 D5  lengths differ
+  theme             bars 1-4 vs vn1: 4 notes as written          D5 G4 Eb5 D5  ~  D5 G4 Eb5 D5  lengths differ
+  theme             bars 1-4 vs vn1: 4 notes backwards           A5 Bb5 G5 Eb5  ~  D5 Eb5 C5 Ab4  lengths differ
+  answer            bars 5-8 vs vn1: 4 notes inverted            F5 C6 E5 F5  ~  D5 G4 Eb5 D5  lengths differ
+  answer            bars 5-8 vs vn1: 4 notes inverted            F5 C6 E5 F5  ~  D5 G4 Eb5 D5  lengths differ
+  song              bars 9-16 vs vn1: 5 notes inverted            D4 A4 C#4 D4 G4  ~  D5 G4 Eb5 D5 A4  lengths differ
+  song              bars 9-16 vs vn1: 4 notes inverted            F4 C5 E4 F4  ~  D5 G4 Eb5 D5  lengths differ
+  song, violins     bars 17-22 vs vn1: 4 notes inverted            D5 A5 C#5 D5  ~  D5 G4 Eb5 D5  lengths differ
+  song, violins     bars 17-22 vs vn1: 4 notes inverted            D5 A5 C#5 D5  ~  D5 G4 Eb5 D5  lengths differ
+  song, horns       bars 34-40 vs vn1: 5 notes inverted            G4 D5 F#4 G4 C5  ~  D5 G4 Eb5 D5 A4  lengths differ
+  song, horns       bars 34-40 vs vn1: 4 notes inverted            G4 D5 F#4 G4  ~  D5 G4 Eb5 D5  lengths differ
+  theme, late form  bars 34-42 vs vn1: 4 notes as written          G5 B5 D6 C#6  ~  Ab4 C5 Eb5 D5  lengths differ

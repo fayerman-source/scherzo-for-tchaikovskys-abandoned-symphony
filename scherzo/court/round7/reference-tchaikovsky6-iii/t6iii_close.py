@@ -1,0 +1,33 @@
+TITLE='REFERENCE (not our music): Tchaikovsky, Symphony no. 6, Op. 74, III, the closing bars, 338-347'
+IDEA="Read by eye from Eulenburgs kleine Partitur-Ausgabe no. 479, Leipzig/Wien, Ernst Eulenburg, plate E.E. 3892 (Internet Archive item symphonieno60000unse; leaf = print page + 8), print pp. 182-184 (the print marks 340 on p. 183). fff. Bars 338-341: a scale falling four octaves in quavers, G to G: 338 flutes, piccolo, clarinets, trumpets and all violins and violas (strings bow every quaver twice, as semiquavers; typed as quavers), 339 the same an octave lower with E, E-flat; 340-341 bassoons, trombones, tuba, cellos, basses, again with E, E-flat the second time. Quaver chords of G major over it, with the bass drum on each (338-340, 342-344); NO cymbals in these bars (their last stroke is bar 315-316). 342-344: quaver chords falling G, D, G, D, G, D through three octaves. 345-347: G major held low (nothing above G3; violins on the open G), kettledrum roll, three triplet quavers, one quaver; flutes, piccolo, oboes, trumpets, bass drum silent in 345-347. Typed: flute 1, violins 1 (top notes of chords), cellos (lowest notes of chords). Read twice, whole page and enlarged; these three lines read with confidence, except cellos 345-347 (read B2 with D3; typed B2). Not read with confidence: violas' two notes in 345-347; clarinets' note there (read as sounding D3)."
+TIME='4/4'; KEY=r'g \major'; TEMPO=152; BEAT='4'; BARS=10
+P={
+'fl1':[r"g'''8\fff g'''8 fs'''8 e'''8 d'''8 c'''8 b''8 a''8",
+  r"g''8 fs''8 e''8 ef''8 d''8 c''8 b'8 a'8",
+  r"g'8 r8 r4 d''8 r8 r4",
+  r"g''8 r8 r4 d'''8 r8 r4",
+  r"g'''8 r8 g'''8 r8 r4 g'''8 r8",
+  r"r4 g'''8 r8 r4 d'''8 r8",
+  r"g''8 r8 d''8 r8 g'8 r8 r4",
+  'R','R','R'],
+'vn1':[r"r8 g'''8\fff fs'''8 e'''8 d'''8 c'''8 b''8 a''8",
+  r"g''8 fs''8 e''8 ef''8 d''8 c''8 b'8 a'8",
+  r"g'8 r8 r4 d''8 r8 r4",
+  r"g''8 r8 r4 d'''8 r8 r4",
+  r"g'''8 r8 g'''8 r8 r4 g'''8 r8",
+  r"r4 g'''8 r8 r4 d'''8 r8",
+  r"g''8 r8 d''8 r8 g'8 r8 d'8 r8",
+  r"g1~",
+  r"g2. \tuplet 3/2 { g8 g8 g8 }",
+  r"g8 r8 r4 r2"],
+'vc':[r"g8\fff g'8 fs'8 e'8 d'8 c'8 b8 a8",
+  r"g8 fs'8 e'8 ef'8 d'8 c'8 b8 a8",
+  r"g8 g'8 fs'8 e'8 d'8 c'8 b8 a8",
+  r"g8 fs8 e8 ef8 d8 c8 b,8 a,8",
+  r"g,8 r8 g,8 r8 r4 g,8 r8",
+  r"r4 g,8 r8 r4 g,8 r8",
+  r"g,8 r8 g,8 r8 g,8 r8 g,8 r8",
+  r"b,1~",
+  r"b,2. \tuplet 3/2 { b,8 b,8 b,8 }",
+  r"b,8 r8 r4 r2"],
+}
