@@ -43,7 +43,7 @@ That is the aim. Where the record falls short of it, the sections "What went wro
 
 Every agent is *modelled on* a person from that person's own writing. None speaks as the person, and none may invent a quotation.
 
-One thing the goal does not say and the record does: the composer agent was told to write in Tchaikovsky's manner, from a rule book made of his own letters (`scherzo/people/TCHAIKOVSKY.md`). The judges hear that manner in places and say so. Whether that serves the goal is an open question in the log.
+One thing the goal does not say and the record does: the composer agent was told to write in Tchaikovsky's manner, from a rule book made of his own letters (`scherzo/people/TCHAIKOVSKY.md`). The judges find that manner in the score in places and say so. Whether that serves the goal is an open question in the log.
 
 ## The music
 
@@ -128,7 +128,7 @@ A demand binds the composer when five of the nine make it. That rule is ours, no
 
 - **Borrowing we missed.** The first borrowing check was made from memory and passed the theme. A later check against printed scores found three places in draft 2 too close to existing music: a join shared with Tchaikovsky's Op. 72 no. 10 (a piano piece that a later completion of this symphony used as its scherzo, and the one piece we ruled out from the start), a figure from Lensky's aria in *Eugene Onegin*, and a descent like one in Mozart's Symphony no. 40. Draft 2 was withheld. The place the court had praised most was written again with other notes, and the court marked the result lower. See `scherzo/court/round3/borrowing-from-printed-scores.md`.
 - **What is still shared.** The theme's first two notes, C-sharp and D, are also the first two notes of the second theme of Op. 72 no. 10. Two notes, a leading note and its resolution, were ruled to stand. Four bass notes in bars 10 to 12 match that same theme. We do not call either a recovery of anything.
-- **Blind, but alike.** "Blind" means the agents were not shown each other's work or told whose theme was whose. They are still the same kind of model, trained on the same music, which is the likeliest reason both for the own-theme votes and for the near-borrowings.
+- **Blind, but alike.** "Blind" means the agents were not shown each other's work or told whose theme was whose. They are still the same kind of model, with one training behind them all, which is the likeliest reason both for the own-theme votes and for the near-borrowings.
 - **Nine equal marks.** Every mark was 8 in round 3, 7 in round 4, 6 in round 6, and 7 for the whole in rounds 8 and 9. The nine agents are built the same way, so we do not count this as nine independent proofs.
 - **Briefs that led the judges.** In rounds 3, 4, 6, 7, 8 and 9 the builder's brief or its reasons leaned or told the judges too much. The decision log names each one.
 - **Borrowing found late.** Checks against printed scores found four notes of the theme at the same pitches in Beethoven's Fifth (the court let them stand as a common shape), the first four notes of a theme of Tchaikovsky's Sixth in bar 31 (changed), and five slow notes of a Mendelssohn scherzo a tone lower in the trio (let stand). Still not compared: the passagework of Op. 72 no. 10.
