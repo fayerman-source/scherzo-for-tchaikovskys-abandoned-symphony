@@ -8,7 +8,7 @@ Tchaikovsky abandoned a symphony in E-flat and said he had destroyed it. This re
 
 The music is new. It is not by Tchaikovsky, it is not a reconstruction, and it uses none of his sketches. No agent is modelled on him, and nobody claims he would have written it this way: he gave that music up.
 
-- **Listen:** [the whole scherzo](scherzo/whole/sound/Scherzo,%20whole,%20draft%201,%20VSCO%20samples,%20top%20notes%20mended.mp3?raw=true), 3 minutes 27 seconds of music (GitHub offers the file as a download)
+- **Listen:** [the whole scherzo](docs/scherzo-whole-vsco.mp3?raw=true), 3 minutes 27 seconds of music (GitHub offers the file as a download)
 - **Read:** [the engraved score, page 1 of 15](scherzo/section7/N8-page1.png)
 - **See:** [how it was built, on one page](scherzo/whole/diagram/how-it-was-built.png)
 - **Open:** clone the repository and open `scherzo/page2/index.html` in a browser. It is one file with score, sound, five cases and the votes inside, and needs no network. It was built before round 9, so it still calls the last four mends unjudged; the vote table below is the later word
@@ -69,7 +69,7 @@ Nine judge agents accepted it on paper, 9 to 0, unheard. The agents cannot hear.
 | `DECISIONS.md` | The decisions on the music and the court, in order, with our mistakes. A public edition: its first lines say what is left out |
 | `docs/` | Two pictures of the newest page, and the notice for the fonts inside the pages |
 
-Listen: [`Scherzo, whole, draft 1, VSCO samples, top notes mended.mp3`](scherzo/whole/sound/Scherzo,%20whole,%20draft%201,%20VSCO%20samples,%20top%20notes%20mended.mp3?raw=true). Read along: [`scherzo/section7/N8-page1.png`](scherzo/section7/N8-page1.png) to `N8-page15.png`. Or open [`scherzo/page2/index.html`](scherzo/page2/index.html), which has both.
+Listen: [`docs/scherzo-whole-vsco.mp3`](docs/scherzo-whole-vsco.mp3?raw=true), a copy of `scherzo/whole/sound/Scherzo, whole, draft 1, VSCO samples, top notes mended.mp3` under a name without commas. Read along: [`scherzo/section7/N8-page1.png`](scherzo/section7/N8-page1.png) to `N8-page15.png`. Or open [`scherzo/page2/index.html`](scherzo/page2/index.html), which has both.
 
 ## One objection, followed from the source to the note
 
