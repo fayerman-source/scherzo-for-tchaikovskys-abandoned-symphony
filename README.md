@@ -8,7 +8,7 @@ Tchaikovsky abandoned a symphony in E-flat and said he had destroyed it. This re
 
 The music is new. It is not by Tchaikovsky, it is not a reconstruction, and it uses none of his sketches. No agent is modelled on him, and nobody claims he would have written it this way: he gave that music up.
 
-- **Listen:** [the whole scherzo](scherzo/whole/sound/Scherzo,%20whole,%20draft%201,%20VSCO%20samples,%20top%20notes%20mended.mp3), 3 minutes 27 seconds of music (GitHub offers the file as a download)
+- **Listen:** [the whole scherzo](scherzo/whole/sound/Scherzo,%20whole,%20draft%201,%20VSCO%20samples,%20top%20notes%20mended.mp3?raw=true), 3 minutes 27 seconds of music (GitHub offers the file as a download)
 - **Read:** [the engraved score, page 1 of 15](scherzo/section7/N8-page1.png)
 - **See:** [how it was built, on one page](scherzo/whole/diagram/how-it-was-built.png)
 - **Open:** clone the repository and open `scherzo/page2/index.html` in a browser. It is one file with score, sound, five cases and the votes inside, and needs no network. It was built before round 9, so it still calls the last four mends unjudged; the vote table below is the later word
@@ -27,7 +27,7 @@ Anybody can ask a model for music. What is different here is in the files.
 | 9 to 0 | the last vote, on paper and unheard: the agents cannot hear. Nine agents of one kind agreeing is weak evidence, and "What went wrong" below says why |
 | Our mistakes | on the record: the sections "What went wrong" and "Limits" below, and `DECISIONS.md`. Separate checking agents found many of them |
 
-No model was trained for this. Each agent is a general model given a file built from sources, and each objection has to say whether it rests on a quotation (QUOTED) or on our step from one (INFERRED).
+No model was trained for this. Each agent is a general model given a file built from sources. Each objection has to say whether it rests on a quotation (QUOTED) or on our step from one (INFERRED).
 
 ![Five cases, each one objection followed to the notes it changed](docs/cases.png)
 
@@ -43,7 +43,7 @@ That is the aim. Where the record falls short of it, the sections "What went wro
 
 Every agent is *modelled on* a person from that person's own writing. None speaks as the person, and none may invent a quotation.
 
-One thing the goal does not say and the record does: the composer agent was told to write in Tchaikovsky's manner, from a rule book made of his own letters (`scherzo/people/TCHAIKOVSKY.md`). The judges hear that manner in places and say so. Whether that serves the goal is an open question in the log.
+The record says one thing the goal does not. The composer agent was told to write in Tchaikovsky's manner, from a rule book made of Tchaikovsky's own letters (`scherzo/people/TCHAIKOVSKY.md`). The judges find that manner in the score in places and say so. Whether that serves the goal was an open question in the log. The owner has since ruled that it stays.
 
 ## The music
 
@@ -69,7 +69,7 @@ Nine judge agents accepted it on paper, 9 to 0, unheard. The agents cannot hear.
 | `DECISIONS.md` | The decisions on the music and the court, in order, with our mistakes. A public edition: its first lines say what is left out |
 | `docs/` | Two pictures of the newest page, and the notice for the fonts inside the pages |
 
-Listen: [`Scherzo, whole, draft 1, VSCO samples, top notes mended.mp3`](scherzo/whole/sound/Scherzo,%20whole,%20draft%201,%20VSCO%20samples,%20top%20notes%20mended.mp3). Read along: [`scherzo/section7/N8-page1.png`](scherzo/section7/N8-page1.png) to `N8-page15.png`. Or open [`scherzo/page2/index.html`](scherzo/page2/index.html), which has both.
+Listen: [`Scherzo, whole, draft 1, VSCO samples, top notes mended.mp3`](scherzo/whole/sound/Scherzo,%20whole,%20draft%201,%20VSCO%20samples,%20top%20notes%20mended.mp3?raw=true). Read along: [`scherzo/section7/N8-page1.png`](scherzo/section7/N8-page1.png) to `N8-page15.png`. Or open [`scherzo/page2/index.html`](scherzo/page2/index.html), which has both.
 
 ## One objection, followed from the source to the note
 
@@ -83,7 +83,7 @@ It is at line 4635 of `primary/chaikovsky-taneev-letters-1916-ocr.txt`. The scan
 
 **2. The rule.** `scherzo/people/TANEYEV.md`, section 3, records it as QUOTED: he loves Bach's part-writing. Applying that to a bar of this scherzo is marked INFERRED, by the agent itself, every time.
 
-**3. The objection.** In bars 35 and 36 of draft 3 the first violins and the double basses both stepped from C to D, an octave apart twice running, which strict part-writing forbids. Round 4, `scherzo/court/round4/verdict-TANEYEV.md`, on draft 3:
+**3. The objection.** In bars 35 and 36 of draft 3 the first violins and the double basses both stepped from C to D, an octave apart twice running. Strict part-writing forbids that. Round 4, `scherzo/court/round4/verdict-TANEYEV.md`, on draft 3:
 
 > **35–36, must be mended.** Chase and bass move C to D in consecutive octaves, *forte*; new. Remedy: bar 36 begins G, B, D, rising (part-writing: §3 QUOTED; applied here, INFERRED).
 
@@ -126,12 +126,22 @@ A demand binds the composer when five of the nine make it. That rule is ours, no
 
 ## What went wrong, and what we did
 
-- **Borrowing we missed.** The first borrowing check was made from memory and passed the theme. A later check against printed scores found three places in draft 2 too close to existing music: a join shared with Tchaikovsky's Op. 72 no. 10 (a piano piece that a later completion of this symphony used as its scherzo, and the one piece we ruled out from the start), a figure from Lensky's aria in *Eugene Onegin*, and a descent like one in Mozart's Symphony no. 40. Draft 2 was withheld. The place the court had praised most was written again with other notes, and the court marked the result lower. See `scherzo/court/round3/borrowing-from-printed-scores.md`.
+- **Borrowing we missed.** The first borrowing check was made from memory and passed the theme. A later check against printed scores found three places in draft 2 too close to existing music:
+  - a join shared with Tchaikovsky's Op. 72 no. 10, the one piece we ruled out from the start (a later completion of this symphony used that piano piece as its scherzo);
+  - a figure from Lensky's aria in *Eugene Onegin*;
+  - a descent like one in Mozart's Symphony no. 40.
+
+  Draft 2 was withheld. The place the court had praised most was written again with other notes, and the court marked the result lower. See `scherzo/court/round3/borrowing-from-printed-scores.md`.
 - **What is still shared.** The theme's first two notes, C-sharp and D, are also the first two notes of the second theme of Op. 72 no. 10. Two notes, a leading note and its resolution, were ruled to stand. Four bass notes in bars 10 to 12 match that same theme. We do not call either a recovery of anything.
-- **Blind, but alike.** "Blind" means the agents were not shown each other's work or told whose theme was whose. They are still the same kind of model, trained on the same music, which is the likeliest reason both for the own-theme votes and for the near-borrowings.
+- **Blind, but alike.** "Blind" means the agents were not shown each other's work or told whose theme was whose. They are still the same kind of model, with one training behind them all, which is the likeliest reason both for the own-theme votes and for the near-borrowings.
 - **Nine equal marks.** Every mark was 8 in round 3, 7 in round 4, 6 in round 6, and 7 for the whole in rounds 8 and 9. The nine agents are built the same way, so we do not count this as nine independent proofs.
 - **Briefs that led the judges.** In rounds 3, 4, 6, 7, 8 and 9 the builder's brief or its reasons leaned or told the judges too much. The decision log names each one.
-- **Borrowing found late.** Checks against printed scores found four notes of the theme at the same pitches in Beethoven's Fifth (the court let them stand as a common shape), the first four notes of a theme of Tchaikovsky's Sixth in bar 31 (changed), and five slow notes of a Mendelssohn scherzo a tone lower in the trio (let stand). Still not compared: the passagework of Op. 72 no. 10.
+- **Borrowing found late.** Checks against printed scores found three more:
+  - four notes of the theme at the same pitches in Beethoven's Fifth (the court let them stand as a common shape);
+  - the first four notes of a theme of Tchaikovsky's Sixth in bar 31 (changed);
+  - five slow notes of a Mendelssohn scherzo, a tone lower, in the trio (let stand).
+
+  Still not compared: the passagework of Op. 72 no. 10.
 - **Silent notes.** A sampler gives no sound, and no error, for a key outside a patch. Twelve notes of the first recording of the whole were silent. They were found by measuring, counted, and mended in a new file; the reports are in `scherzo/whole/sound/`.
 - **Miscounts.** Separate checking agents found errors in the builder's tallies in rounds 1 to 4, 7, 8 and 9. Each is corrected in place, with the correction marked.
 
@@ -162,9 +172,9 @@ The engraver needs LilyPond. The player needs `sfizz` and the sample libraries, 
 
 ## State of the code
 
-The three commands above run from this copy. The code is not tidy. The scripts were written by the builder session for its own use: long lines, short names, few comments beyond the head of each file. Before each release the newest page is put through `scherzo/page3/test.py` (1,522 checks at the last run, 28 December 2026), among them that every quotation on the page stands word for word in the file named beside it. That test does not run from this copy, for the reason below.
+The three commands above run from this copy. The code is not tidy. The scripts were written by the builder session for its own use: long lines, short names, few comments beyond the head of each file. Before each release the newest page is put through `scherzo/page3/test.py` (1,524 checks at the run of 29 December 2026). One of them is that every quotation on the page stands word for word in the file named beside it. That test does not run from this copy, for the reason below.
 
-Two things do not run from this copy. The page builders (`scherzo/page*/src/build.py`) and their tests read the private working tree: the unedited decision log and recordings not held here. And the newest page as built (the one in the pictures above) is not included yet, because it also holds recordings made with two sample libraries whose terms for publishing we have not settled. Its sources are here to read; `scherzo/page2/index.html` is the page to open.
+Two things do not run from this copy. The page builders (`scherzo/page*/src/build.py`) and their tests read the private working tree: the unedited decision log and recordings not held here. And the newest page as built (the one in the pictures above) is not included yet. It also holds recordings made with two sample libraries whose terms for publishing we have not settled. Its sources are here to read; `scherzo/page2/index.html` is the page to open.
 
 ## Licence
 
@@ -174,4 +184,4 @@ Not yet chosen. Until a licence file is added, all rights are reserved.
 
 The idea of AI agents composing as composer and critic comes from Dan Price's AI-composed symphony: [his write-up](https://danprice.ai/blog/opus-symphony). No code or text of his is used here.
 
-The recordings of the whole are played with VSCO 2 Community Edition by Versilian Studios (CC0), with piccolo, triangle, cymbals, bass drum and 11 top notes of the first violins from the Sonatina Symphonic Orchestra sample library by Mattias Westlund (Creative Commons Sampling Plus 1.0). The recording of the first minute uses Sonatina alone. The podium recording uses ear measurements of the KEMAR dummy head (Gardner and Martin, MIT Media Lab, 1994). The player is sfizz (BSD 2-Clause licence) with a small patch of ours, `build/sfizz-1.2.3-our-patch.diff`. The fonts inside the pages are named in `docs/FONTS.md`.
+The recordings of the whole are played with VSCO 2 Community Edition by Versilian Studios (CC0). Piccolo, triangle, cymbals, bass drum and 11 top notes of the first violins come from the Sonatina Symphonic Orchestra sample library by Mattias Westlund (Creative Commons Sampling Plus 1.0). Of the two recordings of the first minute, one uses Sonatina alone and one uses VSCO. The podium recording uses ear measurements of the KEMAR dummy head (Gardner and Martin, MIT Media Lab, 1994). The player is sfizz (BSD 2-Clause licence) with a small patch of ours, `build/sfizz-1.2.3-our-patch.diff`. The fonts inside the pages are named in `docs/FONTS.md`.

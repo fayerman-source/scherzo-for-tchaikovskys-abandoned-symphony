@@ -57,7 +57,7 @@ CASES = [
    dict(k='Answer', h='The same agent, after the mending',
         quote=('**35–36, octaves:** met. The chase falls a fourth while the bass rises.', C + 'round4/mending/answer-TANEYEV.md'), t='Its vote stands.'),
   ]),
- dict(id='trap', bars=(20, 22), who='Siloti and four more', title='A joke nobody could hear: bars 20 to 22',
+ dict(id='trap', bars=(20, 22), who='Siloti and four more', title='A joke that stayed on paper: bars 20 to 22',
   line='The orchestra lands a semitone off, on purpose. Five judges said the miss was on paper only. This is the one demand of round 4 that bound the composer by count of voices. Later an outside listener could not hear it either, and the bars were changed once more.',
   steps=[
    dict(k='Source', h='Siloti to Tchaikovsky, 7/19 August 1893',
@@ -123,7 +123,7 @@ CASES = [
           + Q('No single cure has five voices, so the nine are asked once more, on this stretch only, reading each other', R7) + '. The builder\'s own count of this round was recounted by a separate agent: ' + Q('three claims were wrong or stretched', R7) + '.'),
    dict(k='Argument', h='The judge modelled on Balakirev, against its own cure',
         quote=('And my own patch has a white thread (§1, *Fatum*, QUOTED; INFERRED here): bar 8 closes into B-flat, and bar 27 is bar 5 over again. **I move**, from B to C.', C + 'round7/conference/BALAKIREV.md'),
-        t='Until then the nine had always judged alone. Now each read all nine verdicts, had to give the strongest argument against itself, and answered one other judge by name. This one had asked for old bars in a new order (cure B). It gave that up for the order two others had asked for: '
+        t='Since round 2 the nine had judged alone. Now each read all nine verdicts, had to give the strongest argument against itself, and answered one other judge by name. This one had asked for old bars in a new order (cure B). It gave that up for the order two others had asked for: '
           + Q('the theme first, the song where it stands', C + 'round7/conference/BALAKIREV.md') + '.'),
    dict(k='Argument', h='The judge modelled on Cui, who had voted to accept',
         quote=('**I move.** "Right length" was true of the whole, not of this order.', C + 'round7/conference/CUI.md'),
@@ -223,7 +223,7 @@ MISTAKES = [
   ('seven statements wrong or overstated', LOG)),
  ('Our part-writing tool cannot see across rests. It passed a fifth at bars 171 to 172 that the composer\'s own mend had made; the judge modelled on Taneyev found it by reading voice against voice (case 5).',
   ('A LIMIT OF OUR TOOL', LOG)),
- ('The agents are one kind of model, trained on the same music. That is the likeliest reason both for the own-theme votes in round 1 and for the near-borrowings.',
+ ('The agents are one kind of model, with one training behind them all. That is the likeliest reason both for the own-theme votes in round 1 and for the near-borrowings.',
   ('five of six composer-judges voted for their own theme without knowing it was theirs', LOG)),
  ("Found late, and about the theme itself: a check against the printed score of Beethoven's Fifth Symphony showed that four notes of our theme's first bar (D, G, E-flat, D) stand at the same pitches in his first violins. They are in the quiet passage that joins his scherzo to his finale. His are spread over three bars of 3/4 with rests; ours are one bar of 6/8. Nobody found it from memory in five rounds. The court was asked with the printed page in front of it: the theme stands, nine of nine, as a common shape in another rhythm. All nine had read the builder's reasons first, so that agreement is weak.",
   ('four notes of our theme', LOG)),
@@ -266,7 +266,7 @@ LIMITS = [
 KEY = [
  ('The agents cannot hear. They judged from the notes, a harmony print-out and the engraved page, and accepted the whole scherzo on paper, 9 to 0, unheard.',
   ('WHAT MAY BE SAID: nine judge agents, each alone, accepted the written score on paper, 9 to 0, unheard', LOG)),
- ('Nine to nothing is not nine independent votes. The nine judges are one kind of model, trained on the same music. Their marks were equal round after round, and in rounds 3, 4, 6, 7, 8 and 9 the builder\'s brief or its reasons led them.',
+ ('Nine to nothing is not nine independent votes. The nine judges are one kind of model, with one training behind them all. Their marks were equal round after round, and in rounds 3, 4, 6, 7, 8 and 9 the builder\'s brief or its reasons led them.',
   ('The builder does not count them as nine independent proofs.', C + 'round3/RESULT.md')),
  ('Borrowing: the first check was made from memory and passed the theme. Later checks against printed scores found places close to existing music. Some bars were changed. Bar 31 was changed by the builder\'s ruling after the court had let it stand. Other places the court let stand. Still not compared: the passagework of Op. 72 no. 10; and Symphony no. 1 and Mozart were read from piano arrangements only.',
   ('OUR MISTAKE: the round-1 borrowing check was from memory and passed theme J', LOG)),
